@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 怎么看DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？
+# 如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？
 
-> 来源：知乎热榜 · 排名：第 1 位 · 热度：1772 万热度 · 分类：问答 · 更新：2026-11-29T03:00:08+08:00
+> 来源：知乎热榜 · 排名：第 1 位 · 热度：765 万热度 · 分类：问答 · 更新：2026-11-29T08:30:17+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“怎么看DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？”位列第 1 位，公开热度指标为 1772 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？”位列第 1 位，公开热度指标为 765 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：11 月 26 日至 27 日，DeepSeek 集中更新了 DeepEP-Ascend、DeepGEMM-Ascend、FlashMLA、DeepSelect 等多个开源项目。 在华为昇腾 950 上：BF16 矩阵乘法达到理论计算峰值的 99.8%；FP8 矩阵乘法达到 99.5%；稀疏 Attention Prefill 达到 98.5%，Decode 达到 86.1%；MoE Dispatch 达到物理有效载荷带宽上限的 90%～95%。 与此同时，DeepEP-Ascend V1.1 还进一步完善了梯度归约、冗余专家负载均衡、跨域通信和异常恢复
+来源公开摘要显示：11月27日凌晨，22岁的小蒋在社交平台更新了一条视频，这是他七年来第一次主动面对镜头。 视频里，小蒋说，他想让更多人看到校园霸凌的危害，希望校园霸凌在萌芽阶段就被重视，让正义早点实现。 七年前，小蒋曾是湖南吉首市二中的一名初二学生，在一场一人对十五人的校园围殴中，他刺伤霸凌者后被羁押336天，最终，法院还了他一个公道：正当防卫、无罪释放。 2023年，吉首市人民检察院作出国家赔偿决定，赔偿小蒋22万余元，并承诺为其消除影响、恢复名誉、赔礼道歉。 11月20日，吉首市人民检察院在小蒋的老家张贴《公告》，为小蒋消除影响、恢复名誉。 11月27日凌晨，小蒋在
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [循环歌单|《人类进化史の小曲》Human Legacy“人类智慧的巅峰”](wu-gu-feng-deng.md)
-- [日本拟调整“老人”定义](liu-shen-wu-zhu.md)
-- [司机送还遗失手机收100元乘客报警](qi-shang-ba-xia.md)
-- [英语科目何去何从](ba-mian-ling-long.md)
+- [狗熊岭决战](wu-gu-feng-deng.md)
+- [30万亿市场大调整：大额存单10万能买](liu-shen-wu-zhu.md)
+- [户籍工作人员把刘招男改成刘照嫣](qi-shang-ba-xia.md)
+- [霍启山获铜紫荆霍震霆满脸骄傲](ba-mian-ling-long.md)
 
 ## 站内推荐
 
-- [安徽、上海等地借助 AI 抓贪官，具体是怎么抓的？有哪些优点和局限性？该如何应对不断变化的作案手法？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [7秒半的视频做1年？陶阿狗君的幕后有多离谱？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [vibe知识大赏：人体战争01——甲流保卫战](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [曝芒果要推新综艺“浪妹”](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [男子失明36年 种20亩地养21头猪](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [曝一大厂裁员谈判时用信号干扰器防员工录音，录音能通过技术手段恢复正常吗？碰到这种情况员工如何维权？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [《绝区零》挽昼EP | Triple Threat](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [老楼换电梯 居民爬楼犯难](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [张凯丽删除92岁母亲肾摘除手术视频](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [证监会严肃查处南京路宝宝总](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [金狮大赏获奖名单](http://www.daogukj.com/7394302)
+- [霍启刚第一次公开追求郭晶晶全过程](http://www.daogukj.com/7394302)
 - [【独家】《凡人修仙传之慕兰之战》第26集【总第202集】](http://www.movie.hkepx.cn/movie/0790865.htm)
-- [伞兵录完后会友期直播嗓子哑了](http://www.play.hengshemaoyi.cn/kongbu/0080064.htm)
-- [安徽、上海等地借助 AI 抓贪官，具体是怎么抓的？有哪些优点和局限性？该如何应对不断变化的作案手法？](http://www.movie.hkepx.cn/xiju/6065240.htm)
-- [如何解决近未来太阳系内战太空设定里地球太过强大的问题？](http://www.play.hengshemaoyi.cn/xiju/2853367.htm)
-- [绵竹辟谣“多次违停也要去烤肉店”](http://www.daogukj.com/thgdlrxk/)
-- [南开大学几代学者攒 80 年藏 120 万只「臭大姐」标本，研究这类昆虫有哪些实际价值？](http://www.play.hengshemaoyi.cn/kongbu/8970893.htm)
-- [巴航天员为何只在中国空间站待几天](http://www.daogukj.com/qqvbmaen/)
+- [【绝区零】挽昼+知更鸟综合测评：虚狩+结使级强者！三合一超级加倍！武器对比+技能解读+驱动盘选择+影画提升！](http://www.play.hengshemaoyi.cn/kongbu/0080064.htm)
+- [曝一大厂裁员谈判时用信号干扰器防员工录音，录音能通过技术手段恢复正常吗？碰到这种情况员工如何维权？](http://www.movie.hkepx.cn/xiju/6065240.htm)
+- [如何评价美国一名16岁高中生使用GPT-Astra6.2推翻三位专业数学研究者提出的猜想？](http://www.play.hengshemaoyi.cn/xiju/2853367.htm)
+- [杨紫回复了刘涛](http://www.daogukj.com/thgdlrxk/)
+- [“有些缘分命中注定”](http://www.play.hengshemaoyi.cn/kongbu/8970893.htm)
+- [芒果台的《后会友期》第七期上播出后，为什么网友的观感和观察室嘉宾反差如此之大？](http://www.daogukj.com/qqvbmaen/)
 - [霍启山娜然宣布恋情](http://www.movie.hkepx.cn/xiju/4761615.htm)
-- [司机送还遗失手机收100元乘客报警](http://www.play.hengshemaoyi.cn/kongbu/9689170.htm)
-- [新疆一高速公路发生泥石流？假的](http://www.play.hengshemaoyi.cn/kongbu/5422446.htm)
-- [歼-35A被“护送” 歼-10C：我沉默哈](http://www.daogukj.com/6313812)
-- [《绝区零》挽昼EP | Triple Threat](http://www.daogukj.com/wczbkkvt/)
-- [老版《西游记》里车迟国一战，为什么孙悟空会不认得三清雕像？](http://www.movie.hkepx.cn/movie/7868565.htm)
-- [曝寡姐美队卷入私密录像风波](http://www.play.hengshemaoyi.cn/xiju/1049247.htm)
-- [冰雪旅游全域升温燃动冬日文旅](http://www.movie.hkepx.cn/xiju/9222700.htm)
-- [为什么很少看到青海IP](http://www.movie.hkepx.cn/xiju/4060100.htm)
-- [循环歌单|《人类进化史の小曲》Human Legacy“人类智慧的巅峰”](http://www.play.hengshemaoyi.cn/xiju/9225996.htm)
-- [血压130/81mmHg不再算正常了吗](http://www.daogukj.com/jjlkzcvz/)
-- [柳岩时隔一年半更新动态](http://www.play.hengshemaoyi.cn/kongbu/7887783.htm)
-- [王安宇王楚然抽象开团秒跟](http://www.play.hengshemaoyi.cn/xiju/9323332.htm)
-- [乌克兰男性为躲征召和岳母结婚](http://www.daogukj.com/drcaefzl/)
-- [国乒职业生涯不再单行道](http://www.movie.hkepx.cn/movie/8281256.htm)
-- [销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？](http://www.daogukj.com/rrxeunix/)
-- [曝柳岩取关厉娜](http://www.play.hengshemaoyi.cn/xiju/6790584.htm)
-- [女生回应酒吧蹦迪偶遇于东来](http://www.daogukj.com/qekijaaa/)
-- [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](http://www.play.hengshemaoyi.cn/xiju/1871248.htm)
+- [户籍工作人员把刘招男改成刘照嫣](http://www.play.hengshemaoyi.cn/kongbu/9689170.htm)
+- [「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？](http://www.play.hengshemaoyi.cn/kongbu/5422446.htm)
+- [每台车亏3.2万 小米汽车由盈转亏](http://www.daogukj.com/6313812)
+- [巨鳄生吞NPC？GTA6中把鳄鱼运到市中心到底多费劲！](http://www.daogukj.com/wczbkkvt/)
+- [起点现在算不算没落了?](http://www.movie.hkepx.cn/movie/7868565.htm)
+- [iPhoneDuo在人直播的时候坏了](http://www.play.hengshemaoyi.cn/xiju/1049247.htm)
+- [神23神24在轨交接](http://www.movie.hkepx.cn/xiju/9222700.htm)
+- [特朗普为何执意加码关税](http://www.movie.hkepx.cn/xiju/4060100.htm)
+- [狗熊岭决战](http://www.play.hengshemaoyi.cn/xiju/9225996.htm)
+- [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](http://www.daogukj.com/jjlkzcvz/)
+- [阿姨买120g金条藏鞋里寄网友被拦截](http://www.play.hengshemaoyi.cn/kongbu/7887783.htm)
+- [昌隆为徐若晗发声](http://www.play.hengshemaoyi.cn/xiju/9323332.htm)
+- [韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？](http://www.daogukj.com/drcaefzl/)
+- [如何看待省文科状元石松称同窗年薪百万，自己月光，普通人参加文科高考的出路是什么?](http://www.movie.hkepx.cn/movie/8281256.htm)
+- [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](http://www.daogukj.com/rrxeunix/)
+- [新疆一高速公路发生泥石流？假的](http://www.play.hengshemaoyi.cn/xiju/6790584.htm)
+- [宇树机器人杀进美国达人秀总决赛](http://www.daogukj.com/qekijaaa/)
+- [霍启山娜然正式官宣恋情](http://www.play.hengshemaoyi.cn/xiju/1871248.htm)
 - [“冰雪+”释放消费热动能](http://www.play.hengshemaoyi.cn/xiju/3176184.htm)
-- [董明珠直播中数次训斥员工，魏建军帮忙解围，怎样看待魏建军的处理和董明珠对员工的管理方式？](http://www.play.hengshemaoyi.cn/xiju/2566087.htm)
-- [实验猴价格飙涨至26万一只](http://www.movie.hkepx.cn/xiju/1488804.htm)
-- [厌蠢症这个词为啥让我生理不适？](http://www.movie.hkepx.cn/movie/2815069.htm)
-- [霍家三个儿媳三种国籍](http://www.daogukj.com/4880877)
-- [韩红在香港领取行政长官社区服务奖状](http://www.daogukj.com/gyblgzpw/)
-- [户籍工作人员把刘招男改成刘照嫣](http://www.daogukj.com/3742193)
-- [霍启山娜然正式官宣恋情](http://www.movie.hkepx.cn/xiju/8415908.htm)
-- [中国一旦解决EUV光刻机技术，高端芯片能实现白菜价吗？](http://www.daogukj.com/yhmvbvtt/)
-- [教中国造车的德国师傅利润只剩零头](http://www.movie.hkepx.cn/xiju/0383481.htm)
-- [《下一个是谁》第七季（6）](http://www.daogukj.com/4405323)
-- [vibe知识大赏：人体战争01——甲流保卫战](http://www.play.hengshemaoyi.cn/kongbu/8684139.htm)
-- [岳云鹏在开演唱会的场地办相声专场](http://www.daogukj.com/ydbbqbuc/)
-- [巴基斯坦总理天地通话秀中文](http://www.play.hengshemaoyi.cn/kongbu/1055666.htm)
-- [李思潼获金狮大赏最佳女主](http://www.daogukj.com/5927597)
-- [狗熊岭决战](http://www.daogukj.com/3691526)
-- [厉娜察觉被点煤气灯](http://www.movie.hkepx.cn/xiju/5241943.htm)
-- [女子将40万黄金放车顶开一路忘拿](http://www.play.hengshemaoyi.cn/kongbu/2908196.htm)
-- [刷新新地点~再三声明！选择中文和日文，无任何不良引导！！](http://www.play.hengshemaoyi.cn/kongbu/6143559.htm)
-- [司机捡手机要100元辛苦费 乘客报警](http://www.play.hengshemaoyi.cn/xiju/9656675.htm)
-- [如何看待女子称因年龄超 40 岁被酒店拒绝入住？预订平台没有醒目提示，这种规定合法吗？](http://www.play.hengshemaoyi.cn/kongbu/3750114.htm)
-- [李家超向霍启山颁授铜紫荆星章](http://www.daogukj.com/9555051)
-- [专家提醒冰箱里的肉别再泡水化冻](http://www.play.hengshemaoyi.cn/kongbu/3002013.htm)
+- [50余人摘走数百斤橘子，只留下一张10元纸币。警方称“没有违法事实”，果园主人一纸诉状把公安局告了。（编辑：1M）](http://www.play.hengshemaoyi.cn/xiju/2566087.htm)
+- [这次的国务院常务会议很不寻常](http://www.movie.hkepx.cn/xiju/1488804.htm)
+- [【纪录片】守护解放西·传承季 第2集 星城“奇幻夜”](http://www.movie.hkepx.cn/movie/2815069.htm)
+- [雷军说给小米1签字时非常感动](http://www.daogukj.com/4880877)
+- [两个人随便吃点就是一百多，为什么现在的烧烤这么贵？](http://www.daogukj.com/gyblgzpw/)
+- [司机送还遗失手机收100元乘客报警](http://www.daogukj.com/3742193)
+- [国考今日开考](http://www.movie.hkepx.cn/xiju/8415908.htm)
+- [【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....](http://www.daogukj.com/yhmvbvtt/)
+- [纯稚](http://www.movie.hkepx.cn/xiju/0383481.htm)
+- [柳岩时隔一年半更新动态](http://www.daogukj.com/4405323)
+- [老楼换电梯 居民爬楼犯难](http://www.play.hengshemaoyi.cn/kongbu/8684139.htm)
+- [英语科目何去何从](http://www.daogukj.com/ydbbqbuc/)
+- [两京十五日史冠](http://www.play.hengshemaoyi.cn/kongbu/1055666.htm)
+- [金狮大赏获奖名单](http://www.daogukj.com/5927597)
+- [皇马1-2爆冷](http://www.daogukj.com/3691526)
+- [国考](http://www.movie.hkepx.cn/xiju/5241943.htm)
+- [专家提醒冰箱里的肉别再泡水化冻](http://www.play.hengshemaoyi.cn/kongbu/2908196.htm)
+- [根本没有这样的干员](http://www.play.hengshemaoyi.cn/kongbu/6143559.htm)
+- [马斯克再画大饼](http://www.play.hengshemaoyi.cn/xiju/9656675.htm)
+- [巴基斯坦总理天地通话秀中文](http://www.play.hengshemaoyi.cn/kongbu/3750114.htm)
+- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，对此你怎么看？](http://www.daogukj.com/9555051)
+- [今天是彭德怀同志逝世52周年](http://www.play.hengshemaoyi.cn/kongbu/3002013.htm)
 
 </details>
 
 ## 原始来源
 
-- [怎么看DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？](https://www.zhihu.com/question/2110027159284863346)
+- [如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？](https://www.zhihu.com/question/2109260610127009780)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 4f1d036c9802268f0e67 -->
+<!-- content-fingerprint: b168be670d62ce38203e -->
