@@ -1,12 +1,12 @@
 [热点索引](README.md)
 
-# 中国大使分享美国人用三蹦子接娃视频
+# 湖南首例艾滋病病毒感染者现状
 
-> 来源：今日头条热榜 · 排名：第 1 位 · 热度：35874420 · 更新：2026-12-02T11:29:53+08:00
+> 来源：今日头条热榜 · 排名：第 1 位 · 热度：27967763 · 分类：新事件上榜 · 更新：2026-12-03T11:02:25+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“中国大使分享美国人用三蹦子接娃视频”位列第 1 位，公开热度指标为 35874420。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“湖南首例艾滋病病毒感染者现状”位列第 1 位，公开热度指标为 27967763，榜单分类为“新事件上榜”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
 今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
@@ -14,85 +14,85 @@
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`今日头条热榜` `实时热搜` `热点资讯` `新事件上榜`
 
 ## 相关热点
 
-- [怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼，超过40万人在婚礼上争夺免费食物?](si-hai-wei-jia.md)
-- [当领域展开变成跨维度会怎么样？](wu-gu-feng-deng.md)
-- [金正恩亲切拥抱献花儿童](liu-shen-wu-zhu.md)
-- [女性心梗的典型症状不是胸痛](qi-shang-ba-xia.md)
+- [颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？](si-hai-wei-jia.md)
+- [李白：62年酸爽人生，留下近1000首诗词，里面居然隐藏了3条对职场人的建议？](wu-gu-feng-deng.md)
+- [金正恩访问天津 夜游海河](liu-shen-wu-zhu.md)
+- [iOS输入法 文字恐怖谷](qi-shang-ba-xia.md)
 
 ## 站内推荐
 
-- [“中餐”申遗成功 带你解码中式生活](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wan-zi-qian-hong.md)
-- [金正恩访华孩童演唱《北京欢迎你》](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/cao-mu-jie-bing.md)
-- [世界泳联公布反兴奋剂检测数据，中国游泳队被检测次数超美俄之和，如何评价这一情况？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/han-dan-xue-bu.md)
-- [天降硫酸，丧尸炸弹，尸体风火轮，当倒霉快递员遇上丧尸爆发，结局早已注定！《生化危机：爆发夜》](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/qu-chang-bu-duan.md)
-- [加里奥主W成数值怪了？实战效果及两个天阶符文](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jin-shang-tian-hua.md)
+- [“中国创新”出海记](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wan-zi-qian-hong.md)
+- [微短剧推行「凡播必审」「全量人审」审核制度，落地执行会遇到哪些实际问题？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/cao-mu-jie-bing.md)
+- [沈晓明被查 湖南省委表态](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/han-dan-xue-bu.md)
+- [月起薪达1.8万元！这类人才急缺](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/qu-chang-bu-duan.md)
+- [五月天大电影](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jin-shang-tian-hua.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [结婚31年才懂别想改变对方](http://www.daogukj.com/dycpetil/)
-- [两亿把对抗路告诉你 带雾行千山的曹操到底有多逆天？！](http://www.movie.hkepx.cn/movie/5655338.htm)
-- [“股神”巴菲特去世](http://www.play.hengshemaoyi.cn/kongbu/2822370.htm)
-- [三甲医生回应巴菲特一天喝5罐可乐](http://www.daogukj.com/3221972)
-- [孙坚发长文夸唐嫣值得被爱](http://www.movie.hkepx.cn/movie/8631365.htm)
-- [第一视角感受歼-35舰载战斗机降落](http://www.movie.hkepx.cn/xiju/3338351.htm)
-- [国台办：沈伯洋是外部势力安插的棋子](http://www.play.hengshemaoyi.cn/xiju/8991079.htm)
-- [股神巴菲特去世，如何评价他的一生？他给这个世界留下了什么？](http://www.daogukj.com/vmuhfhdx/)
-- [巴菲特曾重仓比亚迪获利超40倍](http://www.movie.hkepx.cn/xiju/7746644.htm)
-- [世界泳联公布反兴奋剂检测数据，中国游泳队被检测次数超美俄之和，如何评价这一情况？](http://www.play.hengshemaoyi.cn/xiju/2337127.htm)
-- [黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？](http://www.play.hengshemaoyi.cn/xiju/2254604.htm)
-- [⚡逆 天 擎 天 柱⚡](http://www.daogukj.com/4437175)
-- [DeepSeek开源昇腾推理代码](http://www.daogukj.com/lclnvtmc/)
-- [巩俐首部剧集](http://www.play.hengshemaoyi.cn/xiju/2648323.htm)
-- [冯小刚女儿回应长相](http://www.play.hengshemaoyi.cn/kongbu/7137515.htm)
-- [后会友期也到了影视寒冬](http://www.daogukj.com/0713363)
-- [转转就「RTX5090 回收报价过低」一事道歉，承诺会全面整改回收业务，能挽回用户信任吗？](http://www.movie.hkepx.cn/xiju/6077524.htm)
-- [巴菲特曾说中国是彻底的经济奇迹](http://www.play.hengshemaoyi.cn/xiju/3417684.htm)
-- [怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼，超过40万人在婚礼上争夺免费食物?](http://www.daogukj.com/9378383)
-- [段永平回应巴菲特去世](http://www.movie.hkepx.cn/movie/3280477.htm)
-- [我都被@爆了！这道水流为啥自己扭成了螺旋？](http://www.movie.hkepx.cn/movie/9632113.htm)
-- [“蝙蝠侠再也没有管家了”](http://www.daogukj.com/6919034)
-- [中国航展主题曲《长空王者》发布](http://www.play.hengshemaoyi.cn/kongbu/7102338.htm)
-- [中央决定任职 省委书记为何还要选举](http://www.daogukj.com/ttcnrbsi/)
-- [金正恩：发展朝中关系作为最坚定战略](http://www.movie.hkepx.cn/movie/6836580.htm)
-- [他们哭着告别世少赛却让世界记住名字](http://www.daogukj.com/dfvjlhgg/)
-- [如何评价《假如超级英雄在中国长大》系列？](http://www.movie.hkepx.cn/movie/8186104.htm)
-- [儿子捧花等候退伍回家的爸爸](http://www.movie.hkepx.cn/movie/9874745.htm)
-- [中国46项非遗位居世界第一](http://www.daogukj.com/nkpmcahd/)
-- [京津冀开启“防艾接力”](http://www.play.hengshemaoyi.cn/kongbu/2951284.htm)
-- [世界足坛开始关注中国球员](http://www.play.hengshemaoyi.cn/xiju/9318342.htm)
-- [巴菲特三个孩子都没走父亲的路](http://www.movie.hkepx.cn/movie/4332345.htm)
-- [“中餐”申遗成功 带你解码中式生活](http://www.movie.hkepx.cn/movie/8953215.htm)
-- [巴菲特曾与四位华人买家共进午餐](http://www.daogukj.com/hhucwvns/)
-- [坏回暖的“大后果”来了](http://www.play.hengshemaoyi.cn/kongbu/6208363.htm)
-- [鱼在水里，它会口渴吗？](http://www.daogukj.com/lpvatlfx/)
-- [中国人的一日三餐为何成了非遗](http://www.daogukj.com/3115605)
-- [网传27年电脑数码国补全面取消，这消息可靠吗？若相关政策取消，会给市场以及消费者带来哪些持续影响？](http://www.movie.hkepx.cn/movie/1459959.htm)
-- [【印 度 王 子】你现在开心了吧！](http://www.daogukj.com/6281492)
-- [第二次人生](http://www.movie.hkepx.cn/xiju/4232291.htm)
-- [爸爸你一路走好吧，不孝子对你有亏欠，下辈再还你](http://www.play.hengshemaoyi.cn/kongbu/3884919.htm)
-- [金正恩：坚定支持一个中国政策](http://www.movie.hkepx.cn/movie/0376230.htm)
-- [你如何看待全球科研城市十强中国占六席，武汉稳居第八，东京、巴黎、芝加哥全部跌出前十？](http://www.movie.hkepx.cn/xiju/2775998.htm)
-- [等风热吻你亲密戏争议](http://www.daogukj.com/8542217)
-- [金正恩访华孩童演唱《北京欢迎你》](http://www.movie.hkepx.cn/xiju/2386261.htm)
-- [黄仁勋缺席华盛顿GTC](http://www.play.hengshemaoyi.cn/xiju/8572984.htm)
-- [王力宏子女近况惹人担忧](http://www.movie.hkepx.cn/movie/8948693.htm)
-- [金正恩亲切拥抱献花儿童](http://www.movie.hkepx.cn/movie/7516507.htm)
-- [究竟是我们高估了黎曼猜想的难度还是低估了ai？](http://www.daogukj.com/3234327)
-- [巴菲特每天 5 罐可乐、迈克尔·凯恩吸烟喝酒，但都活到了 90 多岁，是不是说明长寿大部分是基因决定？](http://www.play.hengshemaoyi.cn/kongbu/1262210.htm)
+- [男子买彩票中千万大奖瞒妻子12年](http://www.daogukj.com/dycpetil/)
+- [“鹅毛大雪”原来是真的](http://www.movie.hkepx.cn/movie/5655338.htm)
+- [秦始皇陵有新发现](http://www.play.hengshemaoyi.cn/kongbu/2822370.htm)
+- [唐湘龙：沈伯洋背景特殊需警惕](http://www.daogukj.com/3221972)
+- [如何看待中办、国办发文，探索延长义务教育年限，技工纳入高中教育，每天一节体育课，严禁下达升学指标？](http://www.movie.hkepx.cn/movie/8631365.htm)
+- [许飞所谓黑料的实际真相](http://www.movie.hkepx.cn/xiju/3338351.htm)
+- [全面推行中小学教师交流轮岗](http://www.play.hengshemaoyi.cn/xiju/8991079.htm)
+- [AI打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？](http://www.daogukj.com/vmuhfhdx/)
+- [男子中千万大奖瞒妻12年 法院判了](http://www.movie.hkepx.cn/xiju/7746644.htm)
+- [沈晓明被查 湖南省委表态](http://www.play.hengshemaoyi.cn/xiju/2337127.htm)
+- [12月2日国务院批准成立中国特种化工集团，特种化工包括什么？背后有哪些重要意义？](http://www.play.hengshemaoyi.cn/xiju/2254604.htm)
+- [“三大球”为何要单独改革](http://www.daogukj.com/4437175)
+- [中国男篮成绩滑落陷入低谷，问题是出在球员、教练还是理念上？](http://www.daogukj.com/lclnvtmc/)
+- [6名师范生已签协议6人坚持入编](http://www.play.hengshemaoyi.cn/xiju/2648323.htm)
+- [华为给鸿蒙 6 万员工加工资，并授予鸿蒙团队集体大功连，对此你怎么看？](http://www.play.hengshemaoyi.cn/kongbu/7137515.htm)
+- [谢娜被曝盗图 摄影师致歉](http://www.daogukj.com/0713363)
+- [如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想，几乎同时攻克了全体偶数「1+2」?](http://www.movie.hkepx.cn/xiju/6077524.htm)
+- [多名国乒球员相继赴海外联赛效力，背后有哪些原因？这一现象反映了中国乒乓球怎样的变化？](http://www.play.hengshemaoyi.cn/xiju/3417684.htm)
+- [颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？](http://www.daogukj.com/9378383)
+- [医生回应李一桐想去掉口角囊袋](http://www.movie.hkepx.cn/movie/3280477.htm)
+- [我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？](http://www.movie.hkepx.cn/movie/9632113.htm)
+- [尼泊尔泥石流3915人遇难](http://www.daogukj.com/6919034)
+- [残阵76人以一场大胜登顶联盟第一](http://www.play.hengshemaoyi.cn/kongbu/7102338.htm)
+- [孩子想买一双一千多元的鞋，说「同学都有」，家长应该拒绝、满足，还是借这个机会教他理解消费？](http://www.daogukj.com/ttcnrbsi/)
+- [悉尼华人一家四口24小时内相继离世](http://www.movie.hkepx.cn/movie/6836580.htm)
+- [篮协辟谣男篮某球员是教练干儿子](http://www.daogukj.com/dfvjlhgg/)
+- [朋友挽昼卡池十连五金，这是真吓哭了](http://www.movie.hkepx.cn/movie/8186104.htm)
+- [如果所有漫威英雄的超能力突然消失，谁最能靠自己的本事活下去？](http://www.movie.hkepx.cn/movie/9874745.htm)
+- [睡眠出现这些表现可能是血稠](http://www.daogukj.com/nkpmcahd/)
+- [巴菲特三个孩子都没有继承父亲的投资事业，而是选择了完全不同的人生道路，如何看待巴菲特的教育观？](http://www.play.hengshemaoyi.cn/kongbu/2951284.htm)
+- [代驾生涯迎来解气的一集](http://www.play.hengshemaoyi.cn/xiju/9318342.htm)
+- [许飞厉娜告密门时间线](http://www.movie.hkepx.cn/movie/4332345.htm)
+- [“中国创新”出海记](http://www.movie.hkepx.cn/movie/8953215.htm)
+- [金正恩在天津夜游海河](http://www.daogukj.com/hhucwvns/)
+- [小伙给女友送排骨花6万配送费](http://www.play.hengshemaoyi.cn/kongbu/6208363.htm)
+- [北京网络辟谣优秀作品：按键伤人](http://www.daogukj.com/lpvatlfx/)
+- [我国成功发射空间试验器组合体](http://www.daogukj.com/3115605)
+- [如何评价21.68万起售的方程豹鲨鱼皮卡，比亚迪入局，国内皮卡市场会变天吗？](http://www.movie.hkepx.cn/movie/1459959.htm)
+- [伊能静说东北人是真疼孩子](http://www.daogukj.com/6281492)
+- [女儿被爸爸打扮成了那个年代的“非主流”](http://www.movie.hkepx.cn/xiju/4232291.htm)
+- [摆摊卖烤冷面教程，演示一下我是怎么做的。](http://www.play.hengshemaoyi.cn/kongbu/3884919.htm)
+- [电脑界古筝计划，启动！](http://www.movie.hkepx.cn/movie/0376230.htm)
+- [《不完全燃烧》首曝PV | 原爆点](http://www.movie.hkepx.cn/xiju/2775998.htm)
+- [别人家小孩穿过的衣服能给自己孩子穿吗？](http://www.daogukj.com/8542217)
+- [微短剧推行「凡播必审」「全量人审」审核制度，落地执行会遇到哪些实际问题？](http://www.movie.hkepx.cn/xiju/2386261.htm)
+- [为什么巴菲特自己擅长选股，却建议普通人购买指数基金？他有什么方面最值得现在投资者学习？](http://www.play.hengshemaoyi.cn/xiju/8572984.htm)
+- [【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝！强烈推荐抽取！](http://www.movie.hkepx.cn/movie/8948693.htm)
+- [金正恩访问天津 夜游海河](http://www.movie.hkepx.cn/movie/7516507.htm)
+- [花5年种出菊花丛被路人指像花圈](http://www.daogukj.com/3234327)
+- [张雪峰公司现状曝光](http://www.play.hengshemaoyi.cn/kongbu/1262210.htm)
 
 </details>
 
 ## 原始来源
 
-- [中国大使分享美国人用三蹦子接娃视频](https://www.toutiao.com/trending/7713558445336756243/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713558445336756243%22%2C%22hot_board_impr_id%22%3A%22202612021129525A57DE737D082CC790DD%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
+- [湖南首例艾滋病病毒感染者现状](https://www.toutiao.com/trending/7714272137829450278/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714272137829450278%22%2C%22hot_board_impr_id%22%3A%22202612031102238E8F961077F21EB972D9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 6ad5b3ae5de6a0375021 -->
+<!-- content-fingerprint: 9ecb4df67dcea892fcf3 -->
