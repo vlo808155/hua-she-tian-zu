@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 专家：歼-35性能大大超过美国F-35
+# 手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？
 
-> 来源：今日头条热榜 · 排名：第 2 位 · 热度：78098750 · 更新：2026-12-06T04:46:09+08:00
+> 来源：知乎热榜 · 排名：第 2 位 · 热度：400 万热度 · 分类：问答 · 更新：2026-12-06T09:57:34+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“专家：歼-35性能大大超过美国F-35”位列第 2 位，公开热度指标为 78098750。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？”位列第 2 位，公开热度指标为 400 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：不少网友今天被手机上显示的天气预报直接惊呆了，今天“初冬”，明天“小阳春”，下周直接“入夏”？ 网友纷纷表示：“周日直冲31℃”“12月和30℃这俩数字还能放一起吗？”“我在南半球还是在北半球？”“要入夏了”“在冬天里过夏天”。 11月30日，查询苹果天气显示南方多地本周末（12月6日）最高气温将超30℃ ：上海31℃、长沙31℃、福州30℃、海宁30℃。此外，南昌、武汉、杭州等地预报最高气温也接近30℃。 据@中国天气最新消息：看了下中央气象台的最新预报，上海12月5日最高气温能达到26℃，12月6日最高气温24℃。这轮大回暖的趋势是在的，但具体气温数
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放，哪些细节值得关注？](jiu-niu-yi-mao.md)
-- [我确实拿这卡没办法【水无月菌】](shi-quan-shi-mei.md)
-- [世界最快高铁列车完成设计定型](bai-fa-bai-zhong.md)
-- [高铁时速400公里时代要来了](qian-jun-wan-ma.md)
+- [手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么](jiu-niu-yi-mao.md)
+- [世界最快高铁列车完成设计定型](shi-quan-shi-mei.md)
+- [天问二号首次成功开展小行星采样](bai-fa-bai-zhong.md)
+- [2026航展这些首秀有亿点震撼](qian-jun-wan-ma.md)
 
 ## 站内推荐
 
-- [小伙吃一次槟榔最终确诊口腔癌](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
-- [小老虎进村睡觉被相关部门带走救助](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
-- [如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
-- [巴菲特对成功的定义是「你爱的人是否也爱你」，如何理解这句话？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
-- [短途蹭饭商务座将成历史，高铁商务座起步价100千米算，有车次30元商务座将涨至约200元，有何影响？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
+- [如何评价《仙剑奇侠传四：重制版》售卖198元？这个定价高了低了？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
+- [坏回暖 反季开花](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
+- [“南天门计划”新机型可原地垂直起飞](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
+- [隧道事故起火半挂近30天4次一级风险](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
+- [独居女孩遇害 父亲：与主播工作无关](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [李乃文胡军内场“闹掰”](http://www.play.hengshemaoyi.cn/xiju/6874661.htm)
-- [曝江疏影结婚了](http://www.daogukj.com/ugtzcfro/)
-- [最帅保洁大叔入职4A级景区](http://www.play.hengshemaoyi.cn/xiju/6422082.htm)
-- [为什么王漫妮在上海当个柜员，都能当出优越感，觉得比公务员强？](http://www.daogukj.com/vcakiegu/)
-- [神舟二十三航天员着陆时为何连续喊发](http://www.movie.hkepx.cn/xiju/3609316.htm)
-- [业内：后续房价或全面上涨](http://www.play.hengshemaoyi.cn/xiju/1948351.htm)
-- [小伙吃一次槟榔最终确诊口腔癌](http://www.daogukj.com/0764598)
-- [赵丽颖 浪琴](http://www.play.hengshemaoyi.cn/xiju/3678982.htm)
-- [《情深深雨濛濛》梦萍扮演者近况](http://www.daogukj.com/4164218)
-- [如何看待 Anthropic 公开预训练 Loss 曲线，回应 OpenAI 的 AI 限速提案？](http://www.daogukj.com/8982602)
-- [父母给精神发育迟滞女儿留千万遗产](http://www.play.hengshemaoyi.cn/xiju/2812408.htm)
-- [这类粗粮会让血糖飙升](http://www.movie.hkepx.cn/xiju/4720013.htm)
-- [我确实拿这卡没办法【水无月菌】](http://www.daogukj.com/zaulbsuv/)
-- [想学量子力学，线性代数需要学成什么水平？](http://www.play.hengshemaoyi.cn/kongbu/7696282.htm)
-- [张凌赫获尖叫男演员奖](http://www.daogukj.com/gbkfzcnu/)
-- [马斯克回应“冯骥之问”](http://www.movie.hkepx.cn/movie/7973247.htm)
-- [跟妈妈同住一个月听见衰老](http://www.daogukj.com/bdilzxjd/)
-- [币圈继续崩盘](http://www.movie.hkepx.cn/xiju/6416942.htm)
-- [【虎纹章鱼】哈基米音乐官方实录来啦！！](http://www.daogukj.com/rioupnlf/)
-- [小老虎进村睡觉被相关部门带走救助](http://www.play.hengshemaoyi.cn/kongbu/0245274.htm)
-- [2029年全国高中将迎入学高峰](http://www.daogukj.com/4038825)
-- [逐玉年度剧王](http://www.movie.hkepx.cn/xiju/1465121.htm)
-- [国务院安委会对福建隧道火灾挂牌督办](http://www.play.hengshemaoyi.cn/xiju/3084582.htm)
-- [丽江罗马斗兽场被拆：与当地风貌不符](http://www.movie.hkepx.cn/movie/3433204.htm)
-- [如何评价《仙剑奇侠传四：重制版》售卖198元？这个定价高了低了？](http://www.play.hengshemaoyi.cn/xiju/4288267.htm)
-- [如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？](http://www.movie.hkepx.cn/movie/2806122.htm)
-- [《临阵突破》](http://www.movie.hkepx.cn/xiju/8259656.htm)
-- [《G T A : 上 海》](http://www.daogukj.com/1174569)
-- [世界最快高铁列车完成设计定型](http://www.movie.hkepx.cn/movie/6697492.htm)
-- [沈海高速隧道事故已致26人死亡](http://www.movie.hkepx.cn/xiju/5943289.htm)
-- [如何看待据路透社报道，试验33号卫星在今年十月完成了一次天基拦截器试验?](http://www.movie.hkepx.cn/movie/8569024.htm)
-- [你的宠物可能早已经被替换了！小心伪生物！](http://www.daogukj.com/pftujnfw/)
-- [沈海高速吉坑隧道火情处置最新通报](http://www.play.hengshemaoyi.cn/kongbu/7676167.htm)
-- [爱奇艺年度剧王《逐玉》](http://www.play.hengshemaoyi.cn/kongbu/3954411.htm)
-- [有参照物才知道万吨级导弹驱逐舰多大](http://www.movie.hkepx.cn/movie/7912436.htm)
-- [终于懂了亲人离世是一辈子的潮湿](http://www.play.hengshemaoyi.cn/xiju/8362039.htm)
-- [黄景瑜关晓彤同框](http://www.daogukj.com/acaxfgrw/)
-- [手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么](http://www.movie.hkepx.cn/xiju/9771788.htm)
-- [【独家】《凡人修仙传之慕兰之战》第27集【总第203集】](http://www.daogukj.com/8766336)
-- [为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？](http://www.movie.hkepx.cn/movie/9431364.htm)
-- [高市早苗长文回应高额化妆费](http://www.movie.hkepx.cn/xiju/8826039.htm)
-- [两人街头摆拍“殴打老人”被行拘](http://www.daogukj.com/8892908)
-- [年入百万老公月给两万](http://www.play.hengshemaoyi.cn/xiju/9494251.htm)
-- [PEL白小纯被指背后说坏话](http://www.movie.hkepx.cn/movie/0328456.htm)
-- [马斯克为在美遇袭身亡华人厨师发声](http://www.daogukj.com/8247088)
-- [22 岁女孩花 16.5 万做未备案磁波刀治抑郁离世，这类医疗乱象该如何监管？](http://www.play.hengshemaoyi.cn/xiju/8777016.htm)
-- [灭霸这个臭校尉，打个三国杀口糊一整把（2）](http://www.daogukj.com/8583894)
-- [【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】](http://www.daogukj.com/5838795)
-- [白鹿裙子被沈腾椅子压住了](http://www.daogukj.com/mrhwajew/)
-- [12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？](http://www.movie.hkepx.cn/movie/8871014.htm)
+- [南天门计划一战机可原地垂直起飞](http://www.play.hengshemaoyi.cn/xiju/6874661.htm)
+- [【难绷世界】2：专心“架狙”的骷髅](http://www.daogukj.com/ugtzcfro/)
+- [近期多位成功学大师集体坍塌](http://www.play.hengshemaoyi.cn/xiju/6422082.htm)
+- [“婆婆妈妈公司”火了](http://www.daogukj.com/vcakiegu/)
+- [【独家】《灵笼:落子无悔》前瞻PV](http://www.movie.hkepx.cn/xiju/3609316.htm)
+- [张雪峰离世后，武亮称压力很大，峰学蔚来或将更多拥抱 AI，公司能摆脱对张雪峰个人 IP 的依赖吗？](http://www.play.hengshemaoyi.cn/xiju/1948351.htm)
+- [如何评价《仙剑奇侠传四：重制版》售卖198元？这个定价高了低了？](http://www.daogukj.com/0764598)
+- [娃哈哈 9 年内参保人数骤降 99%，全国至少 6 家工厂暂停生产，娃哈哈衰落的根本原因是什么？](http://www.play.hengshemaoyi.cn/xiju/3678982.htm)
+- [历史总会在意想不到的地方，肘击你。](http://www.daogukj.com/4164218)
+- [沈海高速隧道事故客车货车被拖离](http://www.daogukj.com/8982602)
+- [混团世界杯中日对决悬念拉满](http://www.play.hengshemaoyi.cn/xiju/2812408.htm)
+- [你的宠物可能早已经被替换了！小心伪生物！](http://www.movie.hkepx.cn/xiju/4720013.htm)
+- [世界最快高铁列车完成设计定型](http://www.daogukj.com/zaulbsuv/)
+- [集体协商“谈”涨薪 全国总工会通报](http://www.play.hengshemaoyi.cn/kongbu/7696282.htm)
+- [沈腾尖叫之夜分配任务笑点炸裂](http://www.daogukj.com/gbkfzcnu/)
+- [22 岁女孩花 16.5 万做未备案磁波刀治抑郁离世，这类医疗乱象该如何监管？](http://www.movie.hkepx.cn/movie/7973247.htm)
+- [宝来与CC为何倒在同一个月](http://www.daogukj.com/bdilzxjd/)
+- [【纪录片】守护解放西·传承季 第3集 停！越界了](http://www.movie.hkepx.cn/xiju/6416942.htm)
+- [第一次听说大学可以降转](http://www.daogukj.com/rioupnlf/)
+- [坏回暖 反季开花](http://www.play.hengshemaoyi.cn/kongbu/0245274.htm)
+- [为什么简化汉字永远消失了“𦰩”这个部件？](http://www.daogukj.com/4038825)
+- [槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？](http://www.movie.hkepx.cn/xiju/1465121.htm)
+- [2627赛季英超联赛英超第14轮曼联 3:1 考文垂，如何评价这场比赛？](http://www.play.hengshemaoyi.cn/xiju/3084582.htm)
+- [杨鸣：进国家队得是同位置最好球员](http://www.movie.hkepx.cn/movie/3433204.htm)
+- [吉坑隧道起火现场示意图](http://www.play.hengshemaoyi.cn/xiju/4288267.htm)
+- [“南天门计划”新机型可原地垂直起飞](http://www.movie.hkepx.cn/movie/2806122.htm)
+- [南天门计划一战机原地垂直起飞](http://www.movie.hkepx.cn/xiju/8259656.htm)
+- [疑似港男怒吼内地酒店前台职员](http://www.daogukj.com/1174569)
+- [天问二号首次成功开展小行星采样](http://www.movie.hkepx.cn/movie/6697492.htm)
+- [王楚钦：中国队永远是最强的](http://www.movie.hkepx.cn/xiju/5943289.htm)
+- [田曦薇李一桐怎么了](http://www.movie.hkepx.cn/movie/8569024.htm)
+- [特朗普顺走台积电金铲](http://www.daogukj.com/pftujnfw/)
+- [怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。](http://www.play.hengshemaoyi.cn/kongbu/7676167.htm)
+- [南方近500站打破12月高温纪录](http://www.play.hengshemaoyi.cn/kongbu/3954411.htm)
+- [张凌赫点头回应田曦薇公主礼](http://www.movie.hkepx.cn/movie/7912436.htm)
+- [【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト](http://www.play.hengshemaoyi.cn/xiju/8362039.htm)
+- [鼠牛功夫高 虎兔胆气豪](http://www.daogukj.com/acaxfgrw/)
+- [伊朗：五艘油轮在霍尔木兹海峡爆炸](http://www.movie.hkepx.cn/xiju/9771788.htm)
+- [《情深深雨濛濛》梦萍扮演者近况](http://www.daogukj.com/8766336)
+- [上海马拉松](http://www.movie.hkepx.cn/movie/9431364.htm)
+- [《逐玉》尖叫之夜获年度剧王](http://www.movie.hkepx.cn/xiju/8826039.htm)
+- [英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？](http://www.daogukj.com/8892908)
+- [为什么户外圈爆火的纯羊毛速干衣，奥运会上的专业运动员几乎从来不穿？](http://www.play.hengshemaoyi.cn/xiju/9494251.htm)
+- [为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？](http://www.movie.hkepx.cn/movie/0328456.htm)
+- [我确实拿这卡没办法【水无月菌】](http://www.daogukj.com/8247088)
+- [“橘子”写成“桔子”算不算错](http://www.play.hengshemaoyi.cn/xiju/8777016.htm)
+- [拆解关于流感疫苗的常见谣言](http://www.daogukj.com/8583894)
+- [沈腾尖叫之夜落座就剥糖吃](http://www.daogukj.com/5838795)
+- [珠海航展迎来创办三十周年，它见证了中国防务体系怎样的跨越？你对珠海航展有哪些记忆？](http://www.daogukj.com/mrhwajew/)
+- [带着2026年的AI穿越回2008，它能帮我抓到凶手吗](http://www.movie.hkepx.cn/movie/8871014.htm)
 
 </details>
 
 ## 原始来源
 
-- [专家：歼-35性能大大超过美国F-35](https://www.toutiao.com/trending/7713203310610219571/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713203310610219571%22%2C%22hot_board_impr_id%22%3A%2220261206044607A777860B39F7A8388741%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22)
+- [手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？](https://www.zhihu.com/question/2111675083508937299)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: e028375c35b8bddaf8ac -->
+<!-- content-fingerprint: 06e5180c1023e73e1f5a -->
