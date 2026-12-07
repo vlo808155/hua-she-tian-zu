@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 四连冠！国乒8比1力克日本
+# 花：我想开了 专家：你不想
 
-> 来源：百度热搜 · 排名：第 1 位 · 热度：7809186 · 分类：金牌 · 更新：2026-12-07T02:45:51+08:00
+> 来源：百度热搜 · 排名：第 1 位 · 热度：7807930 · 分类：新 · 更新：2026-12-07T08:45:32+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“四连冠！国乒8比1力克日本”位列第 1 位，公开热度指标为 7809186，榜单分类为“金牌”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“花：我想开了 专家：你不想”位列第 1 位，公开热度指标为 7807930，榜单分类为“新”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-百度热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：近期，受“坏回暖”天气影响，上海、福建福州等地植物被气温波动“骗”开，反季开花。专家表示，反季开花是养分透支，会导致次年花量减少、植株抗性下降，果树可能降低坐果率面临减产。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯` `金牌`
+`百度热搜` `实时热搜` `热点资讯` `新`
 
 ## 相关热点
 
-- [赘婿出冠名权娶上亿千金](yi-xin-yi-yi.md)
-- [纽约市长回应华人厨师被殴身亡](san-xin-er-yi.md)
-- [美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿300美元旅行抵用金，这合理吗？当事人该如何维权？](si-hai-wei-jia.md)
-- [白墙的反光有 20000 尼特，而最亮的屏幕只有……](wu-gu-feng-deng.md)
+- [曝后会友期第二季选人](yi-xin-yi-yi.md)
+- [今日大雪](san-xin-er-yi.md)
+- [「天使女孩」蓝妮妮账号停更数月，家人称孩子大了不愿被拍，但没收入焦虑孩子未来，这种困境有啥办法解决吗？](si-hai-wei-jia.md)
+- [网络热传生物鉴定 第66期](wu-gu-feng-deng.md)
 
 ## 站内推荐
 
 - [蓝天上的答卷](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
-- [1岁4个月娃乘车偶遇满车人民子弟兵](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
-- [中国科协辟谣新病害会致香蕉灭绝](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
-- [大雪](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
-- [白小纯原话被层层加码](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
+- [现在就出发](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
+- [赵丽颖当年被问儿子暖还是羊绒暖](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
+- [怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
+- [斯诺克英锦赛决赛吴宜泽不敌特鲁姆普](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [纽约市长回应华人厨师被殴身亡](http://www.play.hengshemaoyi.cn/xiju/1158662.htm)
-- [杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破？](http://www.movie.hkepx.cn/movie/1695277.htm)
-- [记者登寒光乙驾驶舱自嘲太胖坐不下](http://www.movie.hkepx.cn/movie/3870988.htm)
-- [男子腹痛进ICU体内抽出黑色液体](http://www.play.hengshemaoyi.cn/kongbu/0709303.htm)
-- [我发明了足以改变FPS历史的新式双拉技巧【Y轴双拉】](http://www.daogukj.com/ihcjjgzd/)
-- [美 式 执 法](http://www.movie.hkepx.cn/xiju/3534258.htm)
-- [刘宇宁在健身房遭私生饭偷拍](http://www.daogukj.com/hytgpxub/)
-- [国家电网考试](http://www.play.hengshemaoyi.cn/kongbu/2933921.htm)
-- [教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？](http://www.play.hengshemaoyi.cn/kongbu/9840857.htm)
-- [网友拆快递手脚脸被玻璃纤维扎伤，商家赔600元，合理吗？暴露了背后哪些问题？被玻璃纤维扎伤后应怎么办？](http://www.movie.hkepx.cn/xiju/6451502.htm)
-- [白墙的反光有 20000 尼特，而最亮的屏幕只有……](http://www.movie.hkepx.cn/movie/5637757.htm)
-- [怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？](http://www.daogukj.com/8357764)
-- [九大海军参展机型抢先看](http://www.play.hengshemaoyi.cn/xiju/9833405.htm)
-- [特鲁姆普vs吴宜泽](http://www.daogukj.com/rdfrumhx/)
-- [现在还有正经写传统科幻的作者或作品吗？](http://www.movie.hkepx.cn/xiju/4910358.htm)
-- [中纪委网站：沈晓明被查表明有腐必反](http://www.daogukj.com/lntrsvpz/)
-- [男子怂恿他人喝农药身亡被控故意杀人](http://www.play.hengshemaoyi.cn/kongbu/1227735.htm)
-- [高铁一等座乘客脱鞋将脚放小桌板上](http://www.movie.hkepx.cn/xiju/8200300.htm)
-- [高迪 大美](http://www.daogukj.com/mofrooiq/)
-- [田曦薇李一桐真的回不去了吗](http://www.movie.hkepx.cn/movie/5701354.htm)
-- [《G T A : 上 海》](http://www.movie.hkepx.cn/movie/7931130.htm)
-- [杭州12月气温31°C 西湖边上演乱穿衣](http://www.movie.hkepx.cn/xiju/7141632.htm)
-- [唐国强时隔32年再演诸葛亮](http://www.daogukj.com/8424365)
-- [美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿300美元旅行抵用金，这合理吗？当事人该如何维权？](http://www.play.hengshemaoyi.cn/xiju/1443369.htm)
-- [成都混团世界杯决赛，中国队以 8:1 战胜劲敌日本队，收获四连冠，如何评价这场对决？](http://www.play.hengshemaoyi.cn/xiju/1042613.htm)
-- [为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？](http://www.play.hengshemaoyi.cn/xiju/1130682.htm)
-- [东北娃发烧对黄桃罐头有「执念」，这反映了东北地区怎样的饮食文化？](http://www.movie.hkepx.cn/movie/0202792.htm)
-- [孙颖莎把张本美和打到快哭了](http://www.play.hengshemaoyi.cn/kongbu/6040223.htm)
-- [怎么可以做到上班不烦躁？](http://www.daogukj.com/4727274)
-- [特种兵每天训练那么严重，会给身体留下后遗症吗？](http://www.play.hengshemaoyi.cn/kongbu/2836929.htm)
-- [曝吃播邓炫疯假吃](http://www.daogukj.com/2266153)
-- [新工作室搬迁首单！手搓全球限量版黄金 5090，结尾炸了！](http://www.daogukj.com/3795795)
-- [当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】](http://www.movie.hkepx.cn/movie/4791691.htm)
-- [根本没有这样的考古...](http://www.play.hengshemaoyi.cn/xiju/6627175.htm)
-- [青稚回复粉丝引争议](http://www.play.hengshemaoyi.cn/kongbu/0663725.htm)
-- [黄金会重演2020年一幕吗](http://www.daogukj.com/uhjkuxrm/)
-- [【独家】《灵笼:落子无悔》前瞻PV](http://www.play.hengshemaoyi.cn/kongbu/1497130.htm)
-- [王楚钦vs张本智和](http://www.movie.hkepx.cn/movie/2161382.htm)
-- [白小纯原话被层层加码](http://www.movie.hkepx.cn/movie/2010841.htm)
-- [国乒混团世界杯四连冠](http://www.movie.hkepx.cn/movie/8064840.htm)
-- [男人减速带之深度清洁解压专场](http://www.play.hengshemaoyi.cn/xiju/1678968.htm)
+- [今日大雪](http://www.play.hengshemaoyi.cn/xiju/1158662.htm)
+- [时代峰峻 粉丝](http://www.movie.hkepx.cn/movie/1695277.htm)
+- [暴雪升级：北方将大范围降雪和严寒，南方高温向华南福建转移](http://www.movie.hkepx.cn/movie/3870988.htm)
+- [一个跟你关系不好的同事对你说「你是垃圾袋吗？这么能装」，该怎么回怼她？](http://www.play.hengshemaoyi.cn/kongbu/0709303.htm)
+- [孙颖莎：国乒有优势但非绝对优势](http://www.daogukj.com/ihcjjgzd/)
+- [用 Al 为一件文物设计互动小游戏，你会设计什么玩法?](http://www.movie.hkepx.cn/xiju/3534258.htm)
+- [3 元苹果裹糖衣卖 20 元成网红爆款，这类网红甜品为何多是一阵风？](http://www.daogukj.com/hytgpxub/)
+- [如何看待黑人“孩子”虐杀踩死华人厨师？](http://www.play.hengshemaoyi.cn/kongbu/2933921.htm)
+- [【独家】《灵笼:落子无悔》前瞻PV](http://www.play.hengshemaoyi.cn/kongbu/9840857.htm)
+- [67宿舍校园跑没跑完，这下惨了](http://www.movie.hkepx.cn/xiju/6451502.htm)
+- [网络热传生物鉴定 第66期](http://www.movie.hkepx.cn/movie/5637757.htm)
+- [最废命的行业 捕蟹人！月薪10万美金 却没人敢干《恶海捕蟹记》](http://www.daogukj.com/8357764)
+- [探访海南热带雨林国家公园](http://www.play.hengshemaoyi.cn/xiju/9833405.htm)
+- [姚安娜有什么品牌号召力，为什么那么多企业找她代言？](http://www.daogukj.com/rdfrumhx/)
+- [唐山通报“小黑渣混入搅拌站”问题](http://www.movie.hkepx.cn/xiju/4910358.htm)
+- [特鲁姆普说吴宜泽天赋惊人](http://www.daogukj.com/lntrsvpz/)
+- [大牙|| 肖四马原分析题精讲带背，一听你就会！](http://www.play.hengshemaoyi.cn/kongbu/1227735.htm)
+- [杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破？](http://www.movie.hkepx.cn/xiju/8200300.htm)
+- [物业究竟有没有权管业主](http://www.daogukj.com/mofrooiq/)
+- [美股交易将与A股重合3.5小时](http://www.movie.hkepx.cn/movie/5701354.htm)
+- [新华社发文《国际「油荒」下，中国为何不慌？》，中国是如何抵御全球能源价格波动的？](http://www.movie.hkepx.cn/movie/7931130.htm)
+- [唐国强时隔32年再演诸葛亮](http://www.movie.hkepx.cn/xiju/7141632.htm)
+- [王楚钦打崩张本智和](http://www.daogukj.com/8424365)
+- [「天使女孩」蓝妮妮账号停更数月，家人称孩子大了不愿被拍，但没收入焦虑孩子未来，这种困境有啥办法解决吗？](http://www.play.hengshemaoyi.cn/xiju/1443369.htm)
+- [如何评价大型运投无人机「长鹰-8」？应用上有哪些想象空间？](http://www.play.hengshemaoyi.cn/xiju/1042613.htm)
+- [陈赫一家人的鞋子全都摆在一起](http://www.play.hengshemaoyi.cn/xiju/1130682.htm)
+- [【剧情】洛基 第一季（2021）01【汤姆·希德勒斯顿 / 索菲娅·迪·马蒂诺】](http://www.movie.hkepx.cn/movie/0202792.htm)
+- [大雪](http://www.play.hengshemaoyi.cn/kongbu/6040223.htm)
+- [莫斯科再遭大规模无人机袭击](http://www.daogukj.com/4727274)
+- [北方大范围降雪严寒 南方高温转移](http://www.play.hengshemaoyi.cn/kongbu/2836929.htm)
+- [大雪节气的五个反常识](http://www.daogukj.com/2266153)
+- [珠海发布致全体市民的倡议书](http://www.daogukj.com/3795795)
+- [重大调整 美股要“通宵”了](http://www.movie.hkepx.cn/movie/4791691.htm)
+- [比尔盖茨炮轰马斯克，双方互指「不是好人」，如何看待这场公开争执？两人有何恩怨？](http://www.play.hengshemaoyi.cn/xiju/6627175.htm)
+- [教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？](http://www.play.hengshemaoyi.cn/kongbu/0663725.htm)
+- [1岁4个月娃乘车偶遇满车人民子弟兵](http://www.daogukj.com/uhjkuxrm/)
+- [中国科协辟谣新病害会致香蕉灭绝](http://www.play.hengshemaoyi.cn/kongbu/1497130.htm)
+- [纽约市长回应华人厨师被殴身亡](http://www.movie.hkepx.cn/movie/2161382.htm)
+- [斯诺克英锦赛决赛吴宜泽不敌特鲁姆普](http://www.movie.hkepx.cn/movie/2010841.htm)
+- [王楚钦赛后采访顺走熊猫玩偶](http://www.movie.hkepx.cn/movie/8064840.htm)
+- [多 动 症 王 子 2.0](http://www.play.hengshemaoyi.cn/xiju/1678968.htm)
 - [【独家】牧神记 第112集 陷阱](http://www.daogukj.com/5905118)
-- [橘子还是桔子 到底哪个才规范](http://www.daogukj.com/gchjscql/)
+- [中国航展今日开幕](http://www.daogukj.com/gchjscql/)
 - [读懂中国经济发展中的“政策耐心”](http://www.movie.hkepx.cn/xiju/1255661.htm)
-- [天安门武警雪中站成最美风景](http://www.daogukj.com/9269800)
-- [陆毅女儿长相酷似张家齐](http://www.daogukj.com/7091853)
-- [被理发师贴嘴唇卡里还有九百块](http://www.movie.hkepx.cn/movie/4900444.htm)
-- [牛弹琴：42岁华人厨师的命震醒无数人](http://www.daogukj.com/2402025)
-- [大同强降雪 红墙飞檐美如水墨画](http://www.play.hengshemaoyi.cn/xiju/7362408.htm)
-- [12岁男孩踩死华人厨师最多只关18个月](http://www.play.hengshemaoyi.cn/kongbu/2978258.htm)
+- [12岁男孩踩死华人厨师最多只关18个月](http://www.daogukj.com/9269800)
+- [吴宜泽不敌特鲁姆普无缘英锦赛冠军](http://www.daogukj.com/7091853)
+- [黄河为什么总改道？](http://www.movie.hkepx.cn/movie/4900444.htm)
+- [经常熬夜的人身体损失了什么？](http://www.daogukj.com/2402025)
+- [孙颖莎把张本美和打到快哭了](http://www.play.hengshemaoyi.cn/xiju/7362408.htm)
+- [北京积雪厚到盖住实拍相机](http://www.play.hengshemaoyi.cn/kongbu/2978258.htm)
 
 </details>
 
 ## 原始来源
 
-- [四连冠！国乒8比1力克日本](https://www.baidu.com/s?wd=%E5%9B%9B%E8%BF%9E%E5%86%A0%EF%BC%81%E5%9B%BD%E4%B9%928%E6%AF%941%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC&sa=fyb_news&rsv_dl=fyb_news)
+- [花：我想开了 专家：你不想](https://www.baidu.com/s?wd=%E8%8A%B1%EF%BC%9A%E6%88%91%E6%83%B3%E5%BC%80%E4%BA%86+%E4%B8%93%E5%AE%B6%EF%BC%9A%E4%BD%A0%E4%B8%8D%E6%83%B3&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 4d6b70126f143cfb3f67 -->
+<!-- content-fingerprint: 8ef7e5c0a1e5d4799d26 -->
