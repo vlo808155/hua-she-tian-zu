@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 多家车企宣布智驾开启收费，支持按月订阅或一次性买断，如何看待这种模式？你愿意为智驾付费吗？
+# Key社发布麻枝准讣告，如何评价他的一生？
 
-> 来源：知乎热榜 · 排名：第 3 位 · 热度：543 万热度 · 分类：问答 · 更新：2026-12-08T16:06:57+08:00
+> 来源：知乎热榜 · 排名：第 3 位 · 热度：446 万热度 · 分类：问答 · 更新：2026-12-09T04:28:37+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“多家车企宣布智驾开启收费，支持按月订阅或一次性买断，如何看待这种模式？你愿意为智驾付费吗？”位列第 3 位，公开热度指标为 543 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“Key社发布麻枝准讣告，如何评价他的一生？”位列第 3 位，公开热度指标为 446 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：智驾收费，近期正持续被行业热议。 智驾收费并不是一个陌生的话题，包括且不限于L2级辅助驾驶、L3级有条件自动驾驶以及更高自动驾驶级别。现有的智驾收费主要是L2级辅助驾驶，分为按月订阅制和一次性买断制，以及不少车企将L2级辅助驾驶功能作为新车标配，计入总车价，也是一种买断制，但不需要车主额外付费。 特斯拉、蔚来、宝马、引望等企业均已开启L2级收费模式，小鹏也宣布将在明年针对L2级收费。 但各家智驾收费得到的反馈并不一样，比如：特斯拉今年第三季度辅助驾驶订阅用户占比已达50%；截至今年第二季度末，蔚来常态付费订阅用户约8000人，订阅渗透率接近20%；但也有
+来源公开摘要显示：[图片]
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [陈翔六点半：有人卖炒饭，有人在“炒饭”](shan-qing-shui-xiu.md)
-- [梁杰财遇害后 一场更危险风暴在酝酿](feng-he-ri-li.md)
-- [孩子被喂布洛芬2年确诊肾病综合征](chun-nuan-hua-kai.md)
-- [特朗普称永远不会忘记珍珠港袭击](qiu-gao-qi-shuang.md)
+- [行吧](shan-qing-shui-xiu.md)
+- [11月销量前十仅一款燃油车](feng-he-ri-li.md)
+- [音乐平台疯狂收费的代价](chun-nuan-hua-kai.md)
+- [如何看待新华社的文章：《长期喝无糖饮料，更容易得糖尿病》？](qiu-gao-qi-shuang.md)
 
 ## 站内推荐
 
-- [中科院发布网传中国天眼付费参观的情况通报，国家天文台存在管理失职，全面停止相关活动，哪些信息值得关注？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
-- [探境勃朗峰｜朱亚文林更新戴军消失的五天](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
-- [Super idol 又见面了🤣🫂](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
-- [多位明星艺人为梁杰财发声](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
-- [戴着美瞳睡了一夜 导致永久失明](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
+- [如何看待小罗伯特·唐尼《复联 5》首映礼故意忽视华裔演员刘思慕？此前曾忽视关继威被批，他为何要这样做？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
+- [【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
+- [小罗伯特唐尼想尽快来中国](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
+- [四川简阳一茶楼发生持刀伤人案致2死4伤，目前具体情况如何？犯罪嫌疑人会面临哪些法律处罚？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
+- [云南人为什么每年都要办杀猪饭？杀猪饭最让你破防的瞬间又是什么？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [吴彦祖再为梁杰财发声](http://www.play.hengshemaoyi.cn/xiju/7939856.htm)
-- [《阴阳师》刻世命CG丨命局无归（CV：小野友树）](http://www.movie.hkepx.cn/movie/8731945.htm)
-- [梁杰财遇害后 一场更危险风暴在酝酿](http://www.movie.hkepx.cn/movie/4764256.htm)
-- [纽约地铁亚裔男子遭围殴无人相助](http://www.daogukj.com/8743466)
-- [考研政治一页纸（2小时速成选择）](http://www.daogukj.com/6087099)
-- [陈赫火锅品牌贤合庄成失信被执行人](http://www.daogukj.com/8759192)
-- [2026中国经济高频词](http://www.daogukj.com/nzlnmzmb/)
-- [二〇二六中国经济高频词](http://www.daogukj.com/6882941)
-- [四川警方通报茶楼持刀伤人案：2死4伤](http://www.movie.hkepx.cn/xiju/3979842.htm)
-- [麻了英国想公投入欧](http://www.daogukj.com/9154473)
-- [《原神》特别公益行动纪录短片-「信」](http://www.daogukj.com/4411404)
-- [特朗普称若政府停摆将撤军断援](http://www.play.hengshemaoyi.cn/kongbu/9907575.htm)
-- [马斯克：未来普通人和我差距越来越小](http://www.movie.hkepx.cn/xiju/1394476.htm)
-- [打完疫苗反而得流感了？谣言](http://www.play.hengshemaoyi.cn/xiju/6043549.htm)
-- [中国生产了全球约 90% 的烟花，为什么这个行业却几乎跑不出一家稳健的上市公司？](http://www.movie.hkepx.cn/xiju/5584435.htm)
-- [发现AI有点像00年的互联网](http://www.daogukj.com/aztauuey/)
-- [如何评价「翼龙」系列无人机？](http://www.daogukj.com/7343685)
-- [台湾青年航展现场朗诵《七律·长征》](http://www.daogukj.com/dhbposmt/)
-- [纽约中国厨师遇害案主犯或代价最小](http://www.daogukj.com/1538095)
-- [政治局会议定调2027楼市](http://www.daogukj.com/uznikqxj/)
-- [女子霸座：我养活128人凭啥跟我讲平等](http://www.daogukj.com/5158126)
-- [戴着美瞳睡了一夜 导致永久失明](http://www.daogukj.com/3616935)
-- [王楚然逗黄景瑜](http://www.daogukj.com/pfvjuanz/)
-- [小罗伯特唐尼 无视刘思慕](http://www.play.hengshemaoyi.cn/xiju/1765525.htm)
-- [特朗普：永远不会忘记日本偷袭珍珠港](http://www.play.hengshemaoyi.cn/xiju/1028913.htm)
-- [人民日报谈赵丽颖等人担任体制内职务](http://www.play.hengshemaoyi.cn/kongbu/9597897.htm)
-- [谷爱凌刘亦菲评论区沦陷](http://www.daogukj.com/asaygxgb/)
-- [黑人法官宽慰梁杰财案嫌犯引众怒](http://www.daogukj.com/zxvfwrkb/)
-- [如果恐龙还存在，人类应该如何对付恐龙？](http://www.movie.hkepx.cn/movie/3376392.htm)
-- [【阿哈巨献】史上最御VS现代最御，所以是振宇赢了！](http://www.daogukj.com/7717389)
-- [杨紫琼为梁杰财捐款](http://www.daogukj.com/9746581)
-- [库里复出狂砍47分，2627赛季NBA常规赛勇士 120:119 鹈鹕，如何评价这场比赛？](http://www.play.hengshemaoyi.cn/kongbu/3805416.htm)
-- [多位明星艺人为梁杰财发声](http://www.movie.hkepx.cn/movie/2941603.htm)
-- [“Speed撕破了韩国爱豆闯中的遮羞布”？韩国人怎么评价甲亢哥三个月练出流利中文！ 雅贤 柳智敏](http://www.play.hengshemaoyi.cn/kongbu/4456288.htm)
-- [广州一小学把周三设为「粤语日」，当天上下课铃声换成粤语，这个做法你支持吗？能帮助孩子说好粤语吗？](http://www.daogukj.com/7650204)
-- [台博主问飞行员飞机上没吃的怎么办](http://www.play.hengshemaoyi.cn/kongbu/6291013.htm)
-- [任正非现身引望产线](http://www.movie.hkepx.cn/movie/6466714.htm)
-- [空姐提醒上洗手间反遭老人一巴掌](http://www.daogukj.com/0995452)
-- [张佳宁产后首条动态](http://www.play.hengshemaoyi.cn/xiju/2763232.htm)
-- [媒体称长城魏牌CEO赵永坡疑似离职，是真的吗？魏牌九年更换八位 CEO，频繁换帅对品牌发展意味着什么？](http://www.movie.hkepx.cn/movie/6120330.htm)
-- [提线木偶成精了，居然还能写毛笔字](http://www.daogukj.com/fivnrrsp/)
-- [探境勃朗峰｜朱亚文林更新戴军消失的五天](http://www.play.hengshemaoyi.cn/kongbu/2704703.htm)
-- [8吨级民用倾转旋翼机亮相航展](http://www.daogukj.com/hldbetht/)
-- [59岁环卫工凌晨五点半清理冰雪](http://www.movie.hkepx.cn/xiju/7779879.htm)
-- [曾经的「最快女护士」张水华，近8周8赛6冠2亚、奖金超34万元，算不算国内最强劳模跑者？](http://www.daogukj.com/phqakpps/)
-- [女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？](http://www.play.hengshemaoyi.cn/kongbu/8729010.htm)
-- [华人厨师在美遇袭身亡案中两名嫌疑人面临的指控升级为谋杀罪，哪些信息值得关注？](http://www.daogukj.com/adpyviat/)
-- [这份外贸“成绩单”背后有哪些亮点](http://www.movie.hkepx.cn/xiju/4573677.htm)
-- [现在吊水扎针都发展到这个程度了](http://www.daogukj.com/1571628)
-- [梁杰财](http://www.daogukj.com/9492876)
+- [中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？](http://www.play.hengshemaoyi.cn/xiju/7939856.htm)
+- [《癫佬外传2》季终【AI全民制作人】](http://www.movie.hkepx.cn/movie/8731945.htm)
+- [11月销量前十仅一款燃油车](http://www.movie.hkepx.cn/movie/4764256.htm)
+- [《原神》特别公益行动纪录短片-「信」](http://www.daogukj.com/8743466)
+- [银行利息一降再降该存钱还是还贷](http://www.daogukj.com/6087099)
+- [政治局会议定调2027楼市](http://www.daogukj.com/8759192)
+- [航展上这一幕让人热泪盈眶](http://www.daogukj.com/nzlnmzmb/)
+- [6组数据 看懂2026中国经济新态势](http://www.daogukj.com/6882941)
+- [一批算力金属从美国运抵中国](http://www.movie.hkepx.cn/xiju/3979842.htm)
+- [中国女性在日被殴打画面曝光](http://www.daogukj.com/9154473)
+- [政治局会议释放2027年八大关键信号](http://www.daogukj.com/4411404)
+- [钢铁侠演员疑似歧视亚裔](http://www.play.hengshemaoyi.cn/kongbu/9907575.htm)
+- [江苏淮安也出现“零元面馆”](http://www.movie.hkepx.cn/xiju/1394476.htm)
+- [梁杰财家属不希望过多慰问](http://www.play.hengshemaoyi.cn/xiju/6043549.htm)
+- [Key 社核心创作者麻枝准去世，你对他有哪些回忆？此前罹患咽喉癌放弃积极治疗，这种病有多凶险？](http://www.movie.hkepx.cn/xiju/5584435.htm)
+- [九成美胜诉了](http://www.daogukj.com/aztauuey/)
+- [小罗伯特唐尼无视刘思慕韩网骂声一片](http://www.daogukj.com/7343685)
+- [华裔店主掏枪闹事者秒冷静](http://www.daogukj.com/dhbposmt/)
+- [华裔店主商店遭暴力袭击，袭击者大喊种族主义口号，纽约连续数天发生针对华裔暴力事件，问题出在哪？](http://www.daogukj.com/1538095)
+- [纽约又有2名亚裔遇袭](http://www.daogukj.com/uznikqxj/)
+- [云南两名儿童被胡蜂蜇亡，养蜂人犯过失致人死亡罪一审被判四年，孩子父亲称将申请抗诉，判决结果还会改变吗？](http://www.daogukj.com/5158126)
+- [云南人为什么每年都要办杀猪饭？杀猪饭最让你破防的瞬间又是什么？](http://www.daogukj.com/3616935)
+- [71岁张海迪出席作代会并发文](http://www.daogukj.com/pfvjuanz/)
+- [怎么看Google 宣布Gemini 4引入 SSD 持久化 KV Cache，全球缓存未命中量减半？](http://www.play.hengshemaoyi.cn/xiju/1765525.htm)
+- [二战中苏德战争有多可怕？](http://www.play.hengshemaoyi.cn/xiju/1028913.htm)
+- [这个建筑花了我生命中的7秒](http://www.play.hengshemaoyi.cn/kongbu/9597897.htm)
+- [“原来十几年前的动画，就说过纯爱是无敌的！”](http://www.daogukj.com/asaygxgb/)
+- [珠海原市长被开除党籍：使用假身份证](http://www.daogukj.com/zxvfwrkb/)
+- [诚C](http://www.movie.hkepx.cn/movie/3376392.htm)
+- [屋顶上的韩国人](http://www.daogukj.com/7717389)
+- [《阴阳师》刻世命CG丨命局无归（CV：小野友树）](http://www.daogukj.com/9746581)
+- [木须肉里的“木须”代表什么？](http://www.play.hengshemaoyi.cn/kongbu/3805416.htm)
+- [四川简阳一茶楼发生持刀伤人案致2死4伤，目前具体情况如何？犯罪嫌疑人会面临哪些法律处罚？](http://www.movie.hkepx.cn/movie/2941603.htm)
+- [好朋友见面来一段这个，真是通透啊~](http://www.play.hengshemaoyi.cn/kongbu/4456288.htm)
+- [国外网友送修华硕游戏本后 4TBSSD 被调包为 1TB，这类维修纠纷该如何举证维权？](http://www.daogukj.com/7650204)
+- [苹果糖怎么突然火了](http://www.play.hengshemaoyi.cn/kongbu/6291013.htm)
+- [6人挖坟盗走陪葬品瓜分41000元获刑](http://www.movie.hkepx.cn/movie/6466714.htm)
+- [香菇滑鸡焖饭！巨好吃，滑嫩q弹～又简单(〃'▽'〃)](http://www.daogukj.com/0995452)
+- [纽约亚裔女子讨论梁杰财案时遭袭击](http://www.play.hengshemaoyi.cn/xiju/2763232.htm)
+- [现在就出发](http://www.movie.hkepx.cn/movie/6120330.htm)
+- [女婿能被丈母娘宠成啥样](http://www.daogukj.com/fivnrrsp/)
+- [【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？](http://www.play.hengshemaoyi.cn/kongbu/2704703.htm)
+- [上海登顶全球最佳购物城市](http://www.daogukj.com/hldbetht/)
+- [中俄一致认为要制止日本再武装图谋](http://www.movie.hkepx.cn/xiju/7779879.htm)
+- [梁杰财母亲现状](http://www.daogukj.com/phqakpps/)
+- [原特斯拉中国核心高管入职小米](http://www.play.hengshemaoyi.cn/kongbu/8729010.htm)
+- [老鼠闯入沙特足球场乱窜被球员踢飞，裁判将球员红牌罚下，这判罚合理吗？](http://www.daogukj.com/adpyviat/)
+- [我国部署服务业发展促就业行动](http://www.movie.hkepx.cn/xiju/4573677.htm)
+- [中国厨师遇害后纽约再现袭华人事件，在美华人应该如何保护自己免受不法侵害？](http://www.daogukj.com/1571628)
+- [开局出兵，吃水果回血！这就是维京人从黑暗时代开始的黑暗战术！【帝国时代4】](http://www.daogukj.com/9492876)
 
 </details>
 
 ## 原始来源
 
-- [多家车企宣布智驾开启收费，支持按月订阅或一次性买断，如何看待这种模式？你愿意为智驾付费吗？](https://www.zhihu.com/question/2113393233808078376)
+- [Key社发布麻枝准讣告，如何评价他的一生？](https://www.zhihu.com/question/2113670377872422482)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: b77cc3d0c8c59153ccac -->
+<!-- content-fingerprint: 470e39b4843a30d199b7 -->
