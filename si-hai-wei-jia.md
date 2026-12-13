@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 《白银之城》角色PV - 灰姑娘：灰烬的童话
+# 塞尔维亚军工厂爆炸致超1000人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打击，哪些信息值得关注？
 
-> 来源：哔哩哔哩热门 · 排名：第 1 位 · 热度：1416966 · 分类：单机游戏 · 更新：2026-12-12T16:45:43+08:00
+> 来源：知乎热榜 · 排名：第 1 位 · 热度：414 万热度 · 分类：问答 · 更新：2026-12-13T08:42:28+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“《白银之城》角色PV - 灰姑娘：灰烬的童话”位列第 1 位，公开热度指标为 1416966，榜单分类为“单机游戏”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“塞尔维亚军工厂爆炸致超1000人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打击，哪些信息值得关注？”位列第 1 位，公开热度指标为 414 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：乘坐铁火铸造的马车而来，荒诞的舞会在此上演。于灰烬之下的答案，无人伸以援手，无人予以采信。 所以，女孩讲述了一个童话故事： 欢迎你来到人世—— 一旦踏足，再无归路。 音乐改编已经过原发行商和版权所有者授权。 演唱：Laco 编曲：闫东炜 原唱：Tears For Fears 作曲： Roland Orzabal / Ian Stanley / Chris Hughes 原发行商：BMG Rights Management (UK) Ltd. 版权所有者：BMG Rights Management (A
+来源公开摘要显示：更新：武契奇称军工厂爆炸事件存疑 CCTV国际时讯消息，当地时间12月12日，塞尔维亚前总统武契奇就巴里奇军工厂爆炸事件发表讲话，表示此次爆炸给塞尔维亚国家及国防工业造成沉重打击，事件存在诸多疑点，必须查明责任人。 武契奇就军工厂爆炸事件发声 武契奇表示，发生爆炸的“第一火花”军工厂是塞尔维亚国防工业体系中最重要的基础性工厂之一，此次爆炸将削弱塞尔维亚军队及整个国防工业的比较优势。 武契奇向遇难者家属表示慰问，并呼吁执政党和反对党共同参与救援及灾后重建工作。他表示，将推动所在政党向受灾民众提供资金援助，并将原计划用于竞选活动的部分资金用于受损房屋重建。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `单机游戏`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [国家医保局：追回医保基金312亿元](wu-gu-feng-deng.md)
-- [四级答案](liu-shen-wu-zhu.md)
-- [张本美和：世界第三与自身实力不符](qi-shang-ba-xia.md)
-- [网友喊话茶百道下架苹果糖，称苹果糖工艺繁琐却不给员工加薪，你觉得这算不算品牌跟风营销翻车了？](ba-mian-ling-long.md)
+- [《猫咪代码解析》](wu-gu-feng-deng.md)
+- [19371213 一刻也不敢忘](liu-shen-wu-zhu.md)
+- [十年真爆剧没有现偶](qi-shang-ba-xia.md)
+- [国际金价或将创下十多年来最大跌幅](ba-mian-ling-long.md)
 
 ## 站内推荐
 
-- [【独家】《凡人修仙传之慕兰之战》第28集【总第204集】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [《无礼治无理》1-4合集【AI月月抢位赛】](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [实拍白内障手术，医生在你的眼球里做了什么？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [暴雪大暴雪 大范围雨雪冰冻来袭](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [谷江山隐婚养女友粉遭反噬](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [杨颖一块手表500万](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [霍启山娜然听到霍启刚催生的反应](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [塞尔维亚爆炸已超1000人受伤](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [大家四六级考试顺利](http://www.daogukj.com/7394302)
-- [四级翻译 全程瞎写](http://www.movie.hkepx.cn/movie/0790865.htm)
-- [河南驻马店下起鹅毛大雪](http://www.play.hengshemaoyi.cn/kongbu/0080064.htm)
-- [【独家】《凡人修仙传之慕兰之战》第28集【总第204集】](http://www.movie.hkepx.cn/xiju/6065240.htm)
-- [王楚钦4-1邱党挺进WTT总决赛四强](http://www.play.hengshemaoyi.cn/xiju/2853367.htm)
-- [人血白蛋白能增强免疫力？不实](http://www.daogukj.com/thgdlrxk/)
-- [如果我用一个月的时间从厦门出发徒步走到喀什，那我的身体素质是什么水平？](http://www.play.hengshemaoyi.cn/kongbu/8970893.htm)
-- [1000至3000元的羽绒服为啥卡住了](http://www.daogukj.com/qqvbmaen/)
-- [国家医保局：已追回医保基金312亿](http://www.movie.hkepx.cn/xiju/4761615.htm)
-- [张本美和：世界第三与自身实力不符](http://www.play.hengshemaoyi.cn/kongbu/9689170.htm)
-- [人血白蛋白能增强免疫力？假的](http://www.play.hengshemaoyi.cn/kongbu/5422446.htm)
-- [霍启山娜然今日大婚](http://www.daogukj.com/6313812)
-- [《崩坏：星穹铁道》无名太空狂想：「流萤•末光」](http://www.daogukj.com/wczbkkvt/)
-- [中欧论坛讨论「中国冲击」双方各执一词，中欧贸易顺差该如何客观解读？](http://www.movie.hkepx.cn/movie/7868565.htm)
-- [孙颖莎4-1桥本帆乃香晋级女单四强](http://www.play.hengshemaoyi.cn/xiju/1049247.htm)
-- [定调2027 中国经济这样干](http://www.movie.hkepx.cn/xiju/9222700.htm)
-- [冯小刚 你也没面子我也没面子](http://www.movie.hkepx.cn/xiju/4060100.htm)
-- [国家医保局：追回医保基金312亿元](http://www.play.hengshemaoyi.cn/xiju/9225996.htm)
-- [中纪委国家监委连打两“虎”](http://www.daogukj.com/jjlkzcvz/)
-- [这天气德爷跟贝爷来了也得喊爸爸](http://www.play.hengshemaoyi.cn/kongbu/7887783.htm)
-- [横店还有戏吗](http://www.play.hengshemaoyi.cn/xiju/9323332.htm)
-- [梁杰财儿子赴美前仍不知父亲死讯](http://www.daogukj.com/drcaefzl/)
-- [歼16女飞行员回应被称90后女战神](http://www.movie.hkepx.cn/movie/8281256.htm)
-- [其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？](http://www.daogukj.com/rrxeunix/)
-- [霍启山娜然婚礼酒会](http://www.play.hengshemaoyi.cn/xiju/6790584.htm)
-- [王楚钦vs邱党](http://www.daogukj.com/qekijaaa/)
-- [《崩坏：星穹铁道》无名太空狂想：「开拓者•终末」](http://www.play.hengshemaoyi.cn/xiju/1871248.htm)
-- [网红因质疑老人是假乞丐，喂其三包西梅汁致腹泻并录下全程，该行为需承担哪些责任？](http://www.play.hengshemaoyi.cn/xiju/3176184.htm)
-- [怎么看GPT 6.3 Astra终于不再「不等于」「不意味着」，官方甚至接受部分指标下降来修这个问题？](http://www.play.hengshemaoyi.cn/xiju/2566087.htm)
-- [金价60多年来罕见大跌](http://www.movie.hkepx.cn/xiju/1488804.htm)
-- [为什么年轻人都挤破头皮去大厂当螺丝钉，而不是去中小企业全面锻炼自己的能力?](http://www.movie.hkepx.cn/movie/2815069.htm)
-- [朱玲玲106岁婆婆去世](http://www.daogukj.com/4880877)
-- [霍启山娜然大婚](http://www.daogukj.com/gyblgzpw/)
-- [近十年真爆剧仅15部](http://www.daogukj.com/3742193)
-- [王楚钦4比1击败邱党晋级四强](http://www.movie.hkepx.cn/xiju/8415908.htm)
-- [怎么看《西游记》金鱼精灵感大王吃童男童女，背后是观音授权的？](http://www.daogukj.com/yhmvbvtt/)
-- [辅助生殖进医保 一年多生30万个娃](http://www.movie.hkepx.cn/xiju/0383481.htm)
-- [当你穿进老钱班41](http://www.daogukj.com/4405323)
-- [实拍白内障手术，医生在你的眼球里做了什么？](http://www.play.hengshemaoyi.cn/kongbu/8684139.htm)
-- [李佳琦吐槽脆皮捏捏太贵](http://www.daogukj.com/ydbbqbuc/)
-- [GPT6.3重建《清明上河图》](http://www.play.hengshemaoyi.cn/kongbu/1055666.htm)
-- [直击多地降雪](http://www.daogukj.com/5927597)
-- [我发现了动画中的奇葩细节？](http://www.daogukj.com/3691526)
-- [甲亢哥贵州行](http://www.movie.hkepx.cn/xiju/5241943.htm)
-- [航展特战队员与民众合照时捂住枪口](http://www.play.hengshemaoyi.cn/kongbu/2908196.htm)
-- [“我被这段视频硬控半小时了”](http://www.play.hengshemaoyi.cn/kongbu/6143559.htm)
-- [如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？](http://www.play.hengshemaoyi.cn/xiju/9656675.htm)
-- [如何造假一件国宝？](http://www.play.hengshemaoyi.cn/kongbu/3750114.htm)
-- [媒体：极端天气面前需要极端负责](http://www.daogukj.com/9555051)
-- [空军军乐团奏响《射雕英雄传》主题曲](http://www.play.hengshemaoyi.cn/kongbu/3002013.htm)
+- [何猷君妈妈现身霍启山娜然婚礼](http://www.daogukj.com/7394302)
+- [第十三个南京大屠杀死难者国家公祭日，请留一分钟](http://www.movie.hkepx.cn/movie/0790865.htm)
+- [霍启山娜然大婚](http://www.play.hengshemaoyi.cn/kongbu/0080064.htm)
+- [民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？](http://www.movie.hkepx.cn/xiju/6065240.htm)
+- [异 界 处 地](http://www.play.hengshemaoyi.cn/xiju/2853367.htm)
+- [霍启山娜然接吻霍启刚郭晶晶表情](http://www.daogukj.com/thgdlrxk/)
+- [非洲的资源富国，还能越挖越穷？【东非07丨莫桑比克】](http://www.play.hengshemaoyi.cn/kongbu/8970893.htm)
+- [霍启山与娜然被曝在香港举行婚礼，新人不公开亮相，仅设私人酒会，为何如此低调？如何看待这样的婚礼安排？](http://www.daogukj.com/qqvbmaen/)
+- [抖音年度](http://www.movie.hkepx.cn/xiju/4761615.htm)
+- [十年真爆剧没有现偶](http://www.play.hengshemaoyi.cn/kongbu/9689170.htm)
+- [WTT香港总决赛混双决赛，孙颖莎/王楚钦3-1林昀儒/郑怡静，首夺总决赛混双冠军，如何评价本场比赛？](http://www.play.hengshemaoyi.cn/kongbu/5422446.htm)
+- [发现大家入冬后的保暖思路好清晰](http://www.daogukj.com/6313812)
+- [杭州两人一顿35元的老年食堂将停业](http://www.daogukj.com/wczbkkvt/)
+- [假如你一天只需要睡1分钟，会怎样？](http://www.movie.hkepx.cn/movie/7868565.htm)
+- [普京为什么突然提起斯大林](http://www.play.hengshemaoyi.cn/xiju/1049247.htm)
+- [专家解读中央经济工作会议](http://www.movie.hkepx.cn/xiju/9222700.htm)
+- [霍启山娜然婚礼照公布](http://www.movie.hkepx.cn/xiju/4060100.htm)
+- [《猫咪代码解析》](http://www.play.hengshemaoyi.cn/xiju/9225996.htm)
+- [如何看待2026最新自然指数排名，吉林大学位列全球第15？这个榜单的含金量到底如何？](http://www.daogukj.com/jjlkzcvz/)
+- [77年杭州建工全员终止劳动合同](http://www.play.hengshemaoyi.cn/kongbu/7887783.htm)
+- [航拍塞尔维亚爆炸现场](http://www.play.hengshemaoyi.cn/xiju/9323332.htm)
+- [其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？](http://www.daogukj.com/drcaefzl/)
+- [金山软件公告雷军与求伯君终止投票同意协议，此举对公司治理有哪些实际影响？](http://www.movie.hkepx.cn/movie/8281256.htm)
+- [45岁男子在公厕去世65小时后被发现](http://www.daogukj.com/rrxeunix/)
+- [人血白蛋白能增强免疫力？假的](http://www.play.hengshemaoyi.cn/xiju/6790584.htm)
+- [韩剧一到冬天就神剧不断](http://www.daogukj.com/qekijaaa/)
+- [风靡全球的千元“丑鞋”遇到麻烦](http://www.play.hengshemaoyi.cn/xiju/1871248.htm)
+- [培育和激发内需潜力，我们有底气](http://www.play.hengshemaoyi.cn/xiju/3176184.htm)
+- [作者饿坏了做出来的游戏](http://www.play.hengshemaoyi.cn/xiju/2566087.htm)
+- [塞尔维亚炸药厂爆炸瞬间曝光](http://www.movie.hkepx.cn/xiju/1488804.htm)
+- [【纪录片】守护解放西·传承季 第4集 角落的微痕](http://www.movie.hkepx.cn/movie/2815069.htm)
+- [今年羽绒服价格为啥涨不了](http://www.daogukj.com/4880877)
+- [我用10000张卡纸，做星月夜](http://www.daogukj.com/gyblgzpw/)
+- [国家公祭日](http://www.daogukj.com/3742193)
+- [小狼舔铁管舌头被冻住](http://www.movie.hkepx.cn/xiju/8415908.htm)
+- [内塔尼亚胡下台！还存在政治复活的风险嘛？](http://www.daogukj.com/yhmvbvtt/)
+- [小米SU7被指智驾实线变道撞货车](http://www.movie.hkepx.cn/xiju/0383481.htm)
+- [“儿子去世孙子疑非亲生”事件进展](http://www.daogukj.com/4405323)
+- [杨颖一块手表500万](http://www.play.hengshemaoyi.cn/kongbu/8684139.htm)
+- [如何看待一韩国用户因与 Claude 对话时扬言炸Anthropic总部，被FBI 通知韩国警方出动？](http://www.daogukj.com/ydbbqbuc/)
+- [充电宝 新国标](http://www.play.hengshemaoyi.cn/kongbu/1055666.htm)
+- [曼城3比3切尔西](http://www.daogukj.com/5927597)
+- [王楚钦孙颖莎颁奖笑料不断](http://www.daogukj.com/3691526)
+- [手机店老板为何不建议买新千元机](http://www.movie.hkepx.cn/xiju/5241943.htm)
+- [李家超现身霍启山婚礼酒会](http://www.play.hengshemaoyi.cn/kongbu/2908196.htm)
+- [【独家】《凡人修仙传之慕兰之战》第28集【总第204集】](http://www.play.hengshemaoyi.cn/kongbu/6143559.htm)
+- [中纪委回应一周打6虎](http://www.play.hengshemaoyi.cn/xiju/9656675.htm)
+- [考研政治抄材料（2小时速成大题）](http://www.play.hengshemaoyi.cn/kongbu/3750114.htm)
+- [如何评价OpenAI刚刚发布证明拓展黎曼、ABC、Schanuel 猜想，以及算术张量几何新分支？](http://www.daogukj.com/9555051)
+- [重庆市委：坚决拥护党中央决定](http://www.play.hengshemaoyi.cn/kongbu/3002013.htm)
 
 </details>
 
 ## 原始来源
 
-- [《白银之城》角色PV - 灰姑娘：灰烬的童话](https://b23.tv/BV11pCEzHEA2)
+- [塞尔维亚军工厂爆炸致超1000人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打击，哪些信息值得关注？](https://www.zhihu.com/question/2115113467040617268)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 4cae278d7f367ae03dbb -->
+<!-- content-fingerprint: 424c1f6f85f4c192d817 -->
