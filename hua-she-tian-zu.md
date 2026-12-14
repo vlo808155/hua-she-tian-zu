@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 孙颖莎4比3王艺迪夺得女单冠军
+# 习近平对甘肃5.8级地震作重要指示
 
-> 来源：百度热搜 · 排名：第 1 位 · 热度：7809702 · 分类：新 · 更新：2026-12-13T21:55:28+08:00
+> 来源：百度热搜 · 排名：第 1 位 · 热度：7809562 · 分类：热 · 更新：2026-12-14T12:58:18+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“孙颖莎4比3王艺迪夺得女单冠军”位列第 1 位，公开热度指标为 7809702，榜单分类为“新”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“习近平对甘肃5.8级地震作重要指示”位列第 1 位，公开热度指标为 7809562，榜单分类为“热”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月13日，在2026年世界乒乓球职业大联盟（WTT）香港总决赛女单决赛中，国乒选手孙颖莎战胜队友王艺迪，夺得冠军。此前在12日的混双决赛中，孙颖莎和王楚钦也已夺冠。
+来源公开摘要显示：12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。地震发生后，党中央、国务院高度重视。正在美国出席二十国集团领导人第二十一次峰会的中共中央总书记、国家主席、中央军委主席习近平立即作出重要指示。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯` `新`
+`百度热搜` `实时热搜` `热点资讯` `热`
 
 ## 相关热点
 
-- [孙颖莎夺冠](yi-xin-yi-yi.md)
-- [湖北安徽等地将有暴雪大暴雪](san-xin-er-yi.md)
-- [徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？](si-hai-wei-jia.md)
-- [我体验了美国华人警察的一天！随时准备清空弹夹？](wu-gu-feng-deng.md)
+- [长城汽车获41亿补贴引爆股价](yi-xin-yi-yi.md)
+- [杭州下雪了](san-xin-er-yi.md)
+- [如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？](si-hai-wei-jia.md)
+- [“福尔摩斯”会不会请神上身？【小约翰】](wu-gu-feng-deng.md)
 
 ## 站内推荐
 
-- [从APEC到G20 中国方案汇聚发展合力](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
-- [云初令删掉了施暴镜头](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
-- [全麻一次记忆力退三年？真相来了](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
-- [霍启刚致辞郭晶晶帮拿酒杯](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
-- [名侦探柯南结局是否会烂尾？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
+- [70秒看懂G20峰会是个什么会](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
+- [甘肃会宁地震已致甘肃6380间房屋倒损](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
+- [向飞机扔硬币？是祸不是福](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
+- [俄外长抵达迈阿密穿短袖走下舷梯](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
+- [中国地震局局长赴甘肃会宁震区](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [湖北安徽等地将有暴雪大暴雪](http://www.play.hengshemaoyi.cn/xiju/1158662.htm)
-- [河南一公司检测报告造假 3人被刑拘](http://www.movie.hkepx.cn/movie/1695277.htm)
-- [公安民警携中学生共学实景爱国主义课](http://www.movie.hkepx.cn/movie/3870988.htm)
-- [【独家】牧神记 第113集 父与子](http://www.play.hengshemaoyi.cn/kongbu/0709303.htm)
-- [现在就出发5原班人马2027回归](http://www.daogukj.com/ihcjjgzd/)
-- [霸座女子所谓养128人是信口雌黄](http://www.movie.hkepx.cn/xiju/3534258.htm)
-- [考研政治抄材料（2小时速成大题）](http://www.daogukj.com/hytgpxub/)
-- [有什么好吃的美食推荐呢？](http://www.play.hengshemaoyi.cn/kongbu/2933921.htm)
-- [光伏板辐射大、快充伤电池？谣言](http://www.play.hengshemaoyi.cn/kongbu/9840857.htm)
-- [【战双帕弥什】「卡俄斯」角色PV | 众生为炬](http://www.movie.hkepx.cn/xiju/6451502.htm)
-- [我体验了美国华人警察的一天！随时准备清空弹夹？](http://www.movie.hkepx.cn/movie/5637757.htm)
-- [酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒](http://www.daogukj.com/8357764)
-- [中央经济工作会议五个深意](http://www.play.hengshemaoyi.cn/xiju/9833405.htm)
-- [奥迪A6L价格低至26万](http://www.daogukj.com/rdfrumhx/)
-- [中国奥委会原秘书长魏纪中逝世](http://www.movie.hkepx.cn/xiju/4910358.htm)
-- [徐庶的能力到底如何，他为什么不回刘备身边？](http://www.daogukj.com/lntrsvpz/)
-- [海军三艘舰艇结束航展任务离开珠海](http://www.play.hengshemaoyi.cn/kongbu/1227735.htm)
-- [中国航展展期内签订合作协议2980亿元](http://www.movie.hkepx.cn/xiju/8200300.htm)
-- [不看BBC也得交钱，不少英国民众取消电视牌照，怒斥BBC是「寄生虫」，能阻止电视牌照费扩大至流媒体吗？](http://www.daogukj.com/mofrooiq/)
-- [特朗普：将在海湖庄园举行G20晚宴](http://www.movie.hkepx.cn/movie/5701354.htm)
-- [冯骥评GPT6.3 5分钟搓王者](http://www.movie.hkepx.cn/movie/7931130.htm)
-- [财政部：将适当提高养老金](http://www.movie.hkepx.cn/xiju/7141632.htm)
-- [国家公祭日的南京下雨了](http://www.daogukj.com/8424365)
-- [徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？](http://www.play.hengshemaoyi.cn/xiju/1443369.htm)
-- [《洛克王国：世界》S6赛季概念PV「地图之外」首曝！](http://www.play.hengshemaoyi.cn/xiju/1042613.htm)
-- [糕点面包告别重油重糖](http://www.play.hengshemaoyi.cn/xiju/1130682.htm)
-- [波司登营销部年终奖要没了](http://www.movie.hkepx.cn/movie/0202792.htm)
-- [坐飞机带充电宝要求再升级](http://www.play.hengshemaoyi.cn/kongbu/6040223.htm)
-- [山东真是啥啥都大啊#日常vlog](http://www.daogukj.com/4727274)
-- [哈尔滨网红大雪人基本建成](http://www.play.hengshemaoyi.cn/kongbu/2836929.htm)
-- [豪车集体大降价](http://www.daogukj.com/2266153)
-- [曝友且仅友拟邀阵容](http://www.daogukj.com/3795795)
-- [六道白烟寄哀思 战鹰奋飞慰忠魂](http://www.movie.hkepx.cn/movie/4791691.htm)
-- [为什么婚后经济会更紧张](http://www.play.hengshemaoyi.cn/xiju/6627175.htm)
-- [用白菜怎么做菜会更好吃?](http://www.play.hengshemaoyi.cn/kongbu/0663725.htm)
-- [《最后の晚餐》](http://www.daogukj.com/uhjkuxrm/)
-- [曝娜然婚纱价格一万多](http://www.play.hengshemaoyi.cn/kongbu/1497130.htm)
-- [如何看待自媒体称《流浪地球3》可能由上、下两部改为上、中、下三部上映？是真的吗？](http://www.movie.hkepx.cn/movie/2161382.htm)
-- [名侦探柯南结局是否会烂尾？](http://www.movie.hkepx.cn/movie/2010841.htm)
-- [中央定调2027年继续「国补」，专家建议将家政、养老、文旅纳入补贴范围，补贴范围和力度可能有哪些变化？](http://www.movie.hkepx.cn/movie/8064840.htm)
-- [南京大屠杀照片震动欧美](http://www.play.hengshemaoyi.cn/xiju/1678968.htm)
-- [湖北多地紧急通知可临时停课](http://www.daogukj.com/5905118)
-- [【独家】《镇魂街 第五季》第2集 风林火山【12月国创】](http://www.daogukj.com/gchjscql/)
-- [比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？](http://www.movie.hkepx.cn/xiju/1255661.htm)
-- [中国航空航天持续突破](http://www.daogukj.com/9269800)
-- [景区回应演员大雪中跳水](http://www.daogukj.com/7091853)
-- [航拍塞尔维亚爆炸现场](http://www.movie.hkepx.cn/movie/4900444.htm)
-- [南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？](http://www.daogukj.com/2402025)
-- [奥迪A4L跌到19.5万](http://www.play.hengshemaoyi.cn/xiju/7362408.htm)
-- [孙颖莎vs王艺迪决赛](http://www.play.hengshemaoyi.cn/kongbu/2978258.htm)
+- [杭州下雪了](http://www.play.hengshemaoyi.cn/xiju/1158662.htm)
+- [甘肃宁夏各预拨2000万元抗震救灾](http://www.movie.hkepx.cn/movie/1695277.htm)
+- [从夯到拉的2026国产剧](http://www.movie.hkepx.cn/movie/3870988.htm)
+- [甘肃雪中救出地震被困人员](http://www.play.hengshemaoyi.cn/kongbu/0709303.htm)
+- [90后创始人凌晨潜逃机场被抓](http://www.daogukj.com/ihcjjgzd/)
+- [贾跃亭：辜负了大家的信任 我认错](http://www.movie.hkepx.cn/xiju/3534258.htm)
+- [山区支教老师早6晚12给学生加餐的一天!看着孩子们大口吃饭、笑容灿烂，这就是我努力的意义吧。](http://www.daogukj.com/hytgpxub/)
+- [母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？](http://www.play.hengshemaoyi.cn/kongbu/2933921.htm)
+- [2026的哪个瞬间，让你重新认识了世界，重新认识了自己？](http://www.play.hengshemaoyi.cn/kongbu/9840857.htm)
+- [李连江痛批「非升即走」是毁灭人才：为什么国内的预聘制变成了1个坑招20个人？](http://www.movie.hkepx.cn/xiju/6451502.htm)
+- [“福尔摩斯”会不会请神上身？【小约翰】](http://www.movie.hkepx.cn/movie/5637757.htm)
+- [如何看待中科院官网撤下陈学思、徐红星两名院士的简历？](http://www.daogukj.com/8357764)
+- [多方救援力量集结赶往震区](http://www.play.hengshemaoyi.cn/xiju/9833405.htm)
+- [甲亢哥说杭州菜好吃](http://www.daogukj.com/rdfrumhx/)
+- [GPT-6.3 Astra 做的《耀斑》笑死我了](http://www.movie.hkepx.cn/xiju/4910358.htm)
+- [冯骥称GPT-6.3强到惨绝人寰，建议用AI节省的时间休息玩乐，未来将稀缺前沿模型，怎样看待他的观点？](http://www.daogukj.com/lntrsvpz/)
+- [武警与民兵赴甘肃会宁震中救援](http://www.play.hengshemaoyi.cn/kongbu/1227735.htm)
+- [甘肃省委书记省长赶赴会宁地震灾区](http://www.movie.hkepx.cn/xiju/8200300.htm)
+- [怎么看GPT-6.2在GitHub三家大客户同期支出暴跌 95%，OpenAI紧急推出GPT-6.3？](http://www.daogukj.com/mofrooiq/)
+- [孙颖莎总结2026年](http://www.movie.hkepx.cn/movie/5701354.htm)
+- [霍启山娜然小岛求婚照](http://www.movie.hkepx.cn/movie/7931130.htm)
+- [杭州下雪](http://www.movie.hkepx.cn/xiju/7141632.htm)
+- [特朗普发文欢迎后补充专机抵达画面](http://www.daogukj.com/8424365)
+- [如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？](http://www.play.hengshemaoyi.cn/xiju/1443369.htm)
+- [如何看 MiniMax 订阅接入并推荐 DeepSeek，搭配 M4 可降低 72% 的成本？](http://www.play.hengshemaoyi.cn/xiju/1042613.htm)
+- [贾跃亭造车12年交付不足20辆车](http://www.play.hengshemaoyi.cn/xiju/1130682.htm)
+- [甘肃地震已致39人遇难](http://www.movie.hkepx.cn/movie/0202792.htm)
+- [PEL刺激杯单挑王名单](http://www.play.hengshemaoyi.cn/kongbu/6040223.htm)
+- [假如各国神话全部复活，谁能救下人类？](http://www.daogukj.com/4727274)
+- [自用](http://www.play.hengshemaoyi.cn/kongbu/2836929.htm)
+- [家长群里一句精神疾病致孩子被迫休学](http://www.daogukj.com/2266153)
+- [郭晶晶披肩配四十万首饰](http://www.daogukj.com/3795795)
+- [我的乐队不可能那么二次元！【AI全民制作人】](http://www.movie.hkepx.cn/movie/4791691.htm)
+- [英超13冠王曼联深陷降级区](http://www.play.hengshemaoyi.cn/xiju/6627175.htm)
+- [深圳恒大首轮债权清偿率仅 0.027% ，欠 1 万还 2.7 元，对普通债权人意味着什么？](http://www.play.hengshemaoyi.cn/kongbu/0663725.htm)
+- [跟她说hey](http://www.daogukj.com/uhjkuxrm/)
+- [我体验了美国华人警察的一天！随时准备清空弹夹？](http://www.play.hengshemaoyi.cn/kongbu/1497130.htm)
+- [云初令](http://www.movie.hkepx.cn/movie/2161382.htm)
+- [中国地震局局长赴甘肃会宁震区](http://www.movie.hkepx.cn/movie/2010841.htm)
+- [高市早苗带着“投名状”赴美](http://www.movie.hkepx.cn/movie/8064840.htm)
+- [断眉劝你别读博](http://www.play.hengshemaoyi.cn/xiju/1678968.htm)
+- [假如你每年增长一岁，会怎样？](http://www.daogukj.com/5905118)
+- [Justin Bieber《库奇玛齐以给给，废废已废废》](http://www.daogukj.com/gchjscql/)
+- [全球经济治理的中国答卷](http://www.movie.hkepx.cn/xiju/1255661.htm)
+- [看见中国经济的确定性力量](http://www.daogukj.com/9269800)
+- [文班亚马绝杀超时](http://www.daogukj.com/7091853)
+- [李在明抵美和夫人牵手下飞机](http://www.movie.hkepx.cn/movie/4900444.htm)
+- [法拉第未来退出整车制造](http://www.daogukj.com/2402025)
+- [班级群接龙驱逐9岁学生](http://www.play.hengshemaoyi.cn/xiju/7362408.htm)
+- [甘肃会宁地震致甘肃6380间房屋倒损](http://www.play.hengshemaoyi.cn/kongbu/2978258.htm)
 
 </details>
 
 ## 原始来源
 
-- [孙颖莎4比3王艺迪夺得女单冠军](https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news)
+- [习近平对甘肃5.8级地震作重要指示](https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 8e08cf36d2e91bb2379c -->
+<!-- content-fingerprint: 86da679654a9e85b6e19 -->

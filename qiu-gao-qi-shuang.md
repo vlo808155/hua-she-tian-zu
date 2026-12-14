@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？
+# 甘肃宁夏各预拨2000万应对抗震救灾
 
-> 来源：知乎热榜 · 排名：第 4 位 · 热度：130 万热度 · 分类：问答 · 更新：2026-12-13T21:55:28+08:00
+> 来源：今日头条热榜 · 排名：第 4 位 · 热度：21789165 · 分类：热门事件 · 更新：2026-12-14T12:58:18+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？”位列第 4 位，公开热度指标为 130 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“甘肃宁夏各预拨2000万应对抗震救灾”位列第 4 位，公开热度指标为 21789165，榜单分类为“热门事件”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：有朋友说在东北一个女生如果不能拥有一个貂，她的人生就不完整。。。 为什么貂会对女孩子造成如此巨大的吸引力呢。。。 （真的也好喜欢貂啊。。。） 请问貂皮大衣在东北真的如题主以及各位答主说得这么普及而且必需吗？ 但是，真实的东北却是，现在东北，几乎没有东北的女性穿貂儿啊！
+今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`今日头条热榜` `实时热搜` `热点资讯` `热门事件`
 
 ## 相关热点
 
-- [【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）](bing-tian-xue-di.md)
-- [湖北多地紧急通知可临时停课](ri-xin-yue-yi.md)
-- [孙颖莎4比3王艺迪夺得女单冠军](hua-she-tian-zu.md)
-- [孙颖莎夺冠](yi-xin-yi-yi.md)
+- [骆驼祥子早餐是油条豆浆，为什么很多老人说他们八十年代才第一次吃上豆浆油条？](bing-tian-xue-di.md)
+- [假如你每年增长一岁，会怎样？](ri-xin-yue-yi.md)
+- [习近平对甘肃5.8级地震作重要指示](hua-she-tian-zu.md)
+- [长城汽车获41亿补贴引爆股价](yi-xin-yi-yi.md)
 
 ## 站内推荐
 
-- [国家公祭日的南京下雨了](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ba-mian-ling-long.md)
-- [南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wei-wei-jiu-zhao.md)
-- [【独家】牧神记 第113集 父与子](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/bei-gong-she-ying.md)
-- [【独家】《镇魂街 第五季》第2集 风林火山【12月国创】](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/bo-wen-qiang-ji.md)
-- [作者饿坏了做出来的游戏](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jian-wei-zhi-zhu.md)
+- [特朗普发文欢迎后补充专机抵达画面](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ba-mian-ling-long.md)
+- [法拉第未来退出整车制造](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wei-wei-jiu-zhao.md)
+- [甘肃雪中救出地震被困人员](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/bei-gong-she-ying.md)
+- [Justin Bieber《库奇玛齐以给给，废废已废废》](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/bo-wen-qiang-ji.md)
+- [为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jian-wei-zhi-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [糕点面包告别重油重糖](http://www.movie.hkepx.cn/xiju/0178022.htm)
-- [如何看待自媒体称《流浪地球3》可能由上、下两部改为上、中、下三部上映？是真的吗？](http://www.play.hengshemaoyi.cn/xiju/5046145.htm)
-- [《白银之城》角色PV - 灰姑娘：灰烬的童话](http://www.play.hengshemaoyi.cn/xiju/9800998.htm)
-- [比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？](http://www.movie.hkepx.cn/xiju/3631672.htm)
-- [专家称2027年或成史上最热一年，背后的成因是什么？影响大吗？](http://www.movie.hkepx.cn/movie/7462782.htm)
-- [财政部：将适当提高养老金](http://www.movie.hkepx.cn/xiju/1015798.htm)
-- [孙颖莎夺冠](http://www.play.hengshemaoyi.cn/xiju/5643924.htm)
-- [医保不再为价高药多付费](http://www.movie.hkepx.cn/movie/8759369.htm)
-- [《癫佬外传2》一口气纯享版【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/4432368.htm)
-- [【独家】牧神记 第113集 父与子](http://www.play.hengshemaoyi.cn/xiju/6073467.htm)
-- [不看BBC也得交钱，不少英国民众取消电视牌照，怒斥BBC是「寄生虫」，能阻止电视牌照费扩大至流媒体吗？](http://www.movie.hkepx.cn/xiju/5980262.htm)
-- [景区回应演员大雪中跳水](http://www.play.hengshemaoyi.cn/xiju/2945070.htm)
-- [徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？](http://www.play.hengshemaoyi.cn/xiju/1081763.htm)
-- [央视曝光成瘾药网上暗语交易](http://www.play.hengshemaoyi.cn/kongbu/6377457.htm)
-- [有什么好吃的美食推荐呢？](http://www.play.hengshemaoyi.cn/kongbu/9983084.htm)
-- [中央经济工作会议五个深意](http://www.movie.hkepx.cn/movie/1590582.htm)
-- [我体验了美国华人警察的一天！随时准备清空弹夹？](http://www.movie.hkepx.cn/movie/7344933.htm)
-- [中国航展展期内签订合作协议2980亿元](http://www.play.hengshemaoyi.cn/xiju/4915159.htm)
-- [霍启刚致辞郭晶晶帮拿酒杯](http://www.daogukj.com/7451395)
-- [《洛克王国：世界》S6赛季概念PV「地图之外」首曝！](http://www.movie.hkepx.cn/xiju/0966300.htm)
-- [金晨综艺效果口碑](http://www.play.hengshemaoyi.cn/kongbu/6634694.htm)
-- [星光大赏各剧组出席演员](http://www.play.hengshemaoyi.cn/xiju/5096361.htm)
-- [坐飞机带充电宝要求再升级](http://www.play.hengshemaoyi.cn/xiju/7469741.htm)
-- [《最后の晚餐》](http://www.movie.hkepx.cn/movie/9026192.htm)
-- [60秒看G20峰会举办地迈阿密](http://www.play.hengshemaoyi.cn/kongbu/5604991.htm)
-- [OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，怎样看待双方竞争？](http://www.movie.hkepx.cn/movie/8308007.htm)
-- [游客冒雪爬老君山冰美式越喝冰越多](http://www.movie.hkepx.cn/xiju/7306986.htm)
-- [特朗普：将在海湖庄园举行G20晚宴](http://www.movie.hkepx.cn/xiju/0257863.htm)
-- [泰山崂山风景区发布通知](http://www.movie.hkepx.cn/xiju/6731294.htm)
-- [中国奥委会原秘书长魏纪中逝世](http://www.play.hengshemaoyi.cn/xiju/4090588.htm)
-- [救援者反被遇难家属告上法庭，4.21秦岭徒步穿越事件](http://www.play.hengshemaoyi.cn/kongbu/9168900.htm)
-- [光伏板辐射大、快充伤电池？谣言](http://www.daogukj.com/ncgkzwop/)
-- [南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？](http://www.daogukj.com/jccbllpg/)
-- [作者饿坏了做出来的游戏](http://www.play.hengshemaoyi.cn/xiju/0279974.htm)
-- [张元英冒雨主持](http://www.play.hengshemaoyi.cn/xiju/3554241.htm)
-- [豪车集体大降价](http://www.play.hengshemaoyi.cn/xiju/8459729.htm)
-- [南京大屠杀照片震动欧美](http://www.daogukj.com/pzlzbctx/)
-- [【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）](http://www.play.hengshemaoyi.cn/xiju/7377262.htm)
-- [母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？](http://www.daogukj.com/6372329)
-- [民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？](http://www.movie.hkepx.cn/movie/7614208.htm)
-- [悟空：我留下的证据](http://www.daogukj.com/2745725)
-- [被嫌弃的番茄的一生：它到底背过多少黑锅？](http://www.movie.hkepx.cn/movie/9778579.htm)
-- [名侦探柯南结局是否会烂尾？](http://www.play.hengshemaoyi.cn/kongbu/3554017.htm)
-- [徐庶的能力到底如何，他为什么不回刘备身边？](http://www.movie.hkepx.cn/xiju/4074663.htm)
-- [国家提级管控的普瑞巴林竟随意兜售](http://www.movie.hkepx.cn/xiju/6719507.htm)
-- [云初令删掉了施暴镜头](http://www.play.hengshemaoyi.cn/xiju/7707387.htm)
-- [湖北安徽等地将有暴雪大暴雪](http://www.play.hengshemaoyi.cn/kongbu/3875519.htm)
-- [观众喊孙颖莎王艺迪都加油](http://www.play.hengshemaoyi.cn/kongbu/8127611.htm)
-- [河南一公司检测报告造假 3人被刑拘](http://www.daogukj.com/oedjbnpj/)
-- [尸潮将至｜《喋血复仇2》首曝PV](http://www.daogukj.com/tsdqguup/)
+- [贾跃亭造车12年交付不足20辆车](http://www.movie.hkepx.cn/xiju/0178022.htm)
+- [云初令](http://www.play.hengshemaoyi.cn/xiju/5046145.htm)
+- [12年花掉近 40 亿美元，贾跃亭宣布不再造车，转攻具身机器人，造车为何做不下去了？新赛道优势有多大？](http://www.play.hengshemaoyi.cn/xiju/9800998.htm)
+- [全球经济治理的中国答卷](http://www.movie.hkepx.cn/xiju/3631672.htm)
+- [如何看待高中生买“i9级处理器”电脑，发现问题并起诉到法院，法院判商家退一并赔偿六千元？](http://www.movie.hkepx.cn/movie/7462782.htm)
+- [杭州下雪](http://www.movie.hkepx.cn/xiju/1015798.htm)
+- [长城汽车获41亿补贴引爆股价](http://www.play.hengshemaoyi.cn/xiju/5643924.htm)
+- [俄外长专机绕飞 耗时21小时抵美](http://www.movie.hkepx.cn/movie/8759369.htm)
+- [新三国up锐评楚汉传奇32：怎么全是新三国镜头？](http://www.play.hengshemaoyi.cn/xiju/4432368.htm)
+- [甘肃雪中救出地震被困人员](http://www.play.hengshemaoyi.cn/xiju/6073467.htm)
+- [怎么看GPT-6.2在GitHub三家大客户同期支出暴跌 95%，OpenAI紧急推出GPT-6.3？](http://www.movie.hkepx.cn/xiju/5980262.htm)
+- [文班亚马绝杀超时](http://www.play.hengshemaoyi.cn/xiju/2945070.htm)
+- [如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？](http://www.play.hengshemaoyi.cn/xiju/1081763.htm)
+- [中国囤的黄金 要世界第三了](http://www.play.hengshemaoyi.cn/kongbu/6377457.htm)
+- [母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？](http://www.play.hengshemaoyi.cn/kongbu/9983084.htm)
+- [多方救援力量集结赶往震区](http://www.movie.hkepx.cn/movie/1590582.htm)
+- [“福尔摩斯”会不会请神上身？【小约翰】](http://www.movie.hkepx.cn/movie/7344933.htm)
+- [甘肃省委书记省长赶赴会宁地震灾区](http://www.play.hengshemaoyi.cn/xiju/4915159.htm)
+- [俄外长抵达迈阿密穿短袖走下舷梯](http://www.daogukj.com/7451395)
+- [如何看 MiniMax 订阅接入并推荐 DeepSeek，搭配 M4 可降低 72% 的成本？](http://www.movie.hkepx.cn/xiju/0966300.htm)
+- [现发5王楚然常驻金晨不在常驻名单](http://www.play.hengshemaoyi.cn/kongbu/6634694.htm)
+- [被嫌弃的番茄的一生：它到底背过多少黑锅？](http://www.play.hengshemaoyi.cn/xiju/5096361.htm)
+- [PEL刺激杯单挑王名单](http://www.play.hengshemaoyi.cn/xiju/7469741.htm)
+- [跟她说hey](http://www.movie.hkepx.cn/movie/9026192.htm)
+- [会宁地震亲历者讲述15楼逃生经历](http://www.play.hengshemaoyi.cn/kongbu/5604991.htm)
+- [马刺胜快船 文班狂轰46分加时独揽8分](http://www.movie.hkepx.cn/movie/8308007.htm)
+- [赛博朋克：大卫，你太依赖“使俺胃舒坦”了](http://www.movie.hkepx.cn/xiju/7306986.htm)
+- [孙颖莎总结2026年](http://www.movie.hkepx.cn/xiju/0257863.htm)
+- [人民日报评师生互扇耳光辞退教师](http://www.movie.hkepx.cn/xiju/6731294.htm)
+- [GPT-6.3 Astra 做的《耀斑》笑死我了](http://www.play.hengshemaoyi.cn/xiju/4090588.htm)
+- [“原来十几年前的动画，就说过纯爱是无敌的！”](http://www.play.hengshemaoyi.cn/kongbu/9168900.htm)
+- [2026的哪个瞬间，让你重新认识了世界，重新认识了自己？](http://www.daogukj.com/ncgkzwop/)
+- [法拉第未来退出整车制造](http://www.daogukj.com/jccbllpg/)
+- [为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕](http://www.play.hengshemaoyi.cn/xiju/0279974.htm)
+- [胡先煦被王楚然拎着衣领拽走](http://www.play.hengshemaoyi.cn/xiju/3554241.htm)
+- [家长群里一句精神疾病致孩子被迫休学](http://www.play.hengshemaoyi.cn/xiju/8459729.htm)
+- [断眉劝你别读博](http://www.daogukj.com/pzlzbctx/)
+- [骆驼祥子早餐是油条豆浆，为什么很多老人说他们八十年代才第一次吃上豆浆油条？](http://www.play.hengshemaoyi.cn/xiju/7377262.htm)
+- [多项举措推动经济持续向新向优向好](http://www.daogukj.com/6372329)
+- [央视曝光后苏州连夜核查处置](http://www.movie.hkepx.cn/movie/7614208.htm)
+- [「战神」轰-6K 挂载鹰击-21 导弹亮相珠海航展，作战能力上有哪些改变？](http://www.daogukj.com/2745725)
+- [《白银之城》公测PV | 破幕时刻](http://www.movie.hkepx.cn/movie/9778579.htm)
+- [中国地震局局长赴甘肃会宁震区](http://www.play.hengshemaoyi.cn/kongbu/3554017.htm)
+- [冯骥称GPT-6.3强到惨绝人寰，建议用AI节省的时间休息玩乐，未来将稀缺前沿模型，怎样看待他的观点？](http://www.movie.hkepx.cn/xiju/4074663.htm)
+- [8旬老人被震醒雪地光脚喊醒儿子](http://www.movie.hkepx.cn/xiju/6719507.htm)
+- [甘肃会宁地震已致甘肃6380间房屋倒损](http://www.play.hengshemaoyi.cn/xiju/7707387.htm)
+- [杭州下雪了](http://www.play.hengshemaoyi.cn/kongbu/3875519.htm)
+- [茶百道的苹果糖为何惹众怒](http://www.play.hengshemaoyi.cn/kongbu/8127611.htm)
+- [甘肃宁夏各预拨2000万元抗震救灾](http://www.daogukj.com/oedjbnpj/)
+- [为什么三国后期人才凋零？](http://www.daogukj.com/tsdqguup/)
 
 </details>
 
 ## 原始来源
 
-- [为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？](https://www.zhihu.com/question/22600905)
+- [甘肃宁夏各预拨2000万应对抗震救灾](https://www.toutiao.com/trending/7718976160037634098/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718976160037634098%22%2C%22hot_board_impr_id%22%3A%222026121412581463FA471D194361600E8B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: a90324902e1d11a0a152 -->
+<!-- content-fingerprint: e05d237aa981c8329152 -->
