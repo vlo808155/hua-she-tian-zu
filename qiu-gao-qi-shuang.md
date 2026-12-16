@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 明年稳楼市方向明确
+# 美国立法解禁超音速民航，为何在这个时间解禁？超音速民航有哪些优势和问题？
 
-> 来源：今日头条热榜 · 排名：第 4 位 · 热度：29621894 · 更新：2026-12-16T00:06:40+08:00
+> 来源：知乎热榜 · 排名：第 4 位 · 热度：130 万热度 · 分类：问答 · 更新：2026-12-16T15:42:04+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“明年稳楼市方向明确”位列第 4 位，公开热度指标为 29621894。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“美国立法解禁超音速民航，为何在这个时间解禁？超音速民航有哪些优势和问题？”位列第 4 位，公开热度指标为 130 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：美国国会众议院12月14日批准《超音速航空现代化法案》，拟解除一项施行50多年的禁令，将允许民用飞机在所产生音爆对地面影响不超标的前提下，在美国陆地上空以超音速飞行。该法案此前已获国会参议院通过，待总统特朗普签署后即可完成立法。美国立法解禁超音速民航
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [一律师沉迷AI短剧无法专注工作，一口气 3 倍速狂刷 500 多部后卸载APP，这种戒断办法有用吗？](bing-tian-xue-di.md)
-- [来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。](ri-xin-yue-yi.md)
-- [习近平出席G20峰会第二阶段会议](hua-she-tian-zu.md)
-- [穿羽绒服两层比穿多层更暖](yi-xin-yi-yi.md)
+- [精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】](bing-tian-xue-di.md)
+- [奶龙告了奶蛙](ri-xin-yue-yi.md)
+- [特朗普：美国愿向中国出口更多芯片](hua-she-tian-zu.md)
+- [特朗普突然结束发言说我要走了](yi-xin-yi-yi.md)
 
 ## 站内推荐
 
-- [现金为王时代又回来了吗](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ba-mian-ling-long.md)
-- [男子肝功能正常却查出肝癌晚期](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wei-wei-jiu-zhao.md)
-- [特朗普亲自安排G20晚宴座次](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/bei-gong-she-ying.md)
-- [记者爆哈兰德计划跳船转会，离开曼城，你认为他最可能得下家会是谁，曼城未来会如何？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/bo-wen-qiang-ji.md)
-- [一个人去锦州溜达，3天吃了3顿烧烤认识了10个人](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jian-wei-zhi-zhu.md)
+- [红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你能接受吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ba-mian-ling-long.md)
+- [《复联5》无剧透点评！哈哈！](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wei-wei-jiu-zhao.md)
+- [“未央宫是后来堆的假遗址”系谣言](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/bei-gong-she-ying.md)
+- [豆包回应“已整容”](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/bo-wen-qiang-ji.md)
+- [美财经女主持意外被巴菲特列入遗嘱](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jian-wei-zhi-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [泰国将向外国游客收取旅游入境费](http://www.movie.hkepx.cn/xiju/0178022.htm)
-- [黄景瑜王楚然 京洛再无佳人](http://www.play.hengshemaoyi.cn/xiju/5046145.htm)
-- [车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？](http://www.play.hengshemaoyi.cn/xiju/9800998.htm)
-- [回顾展望G20贸易投资](http://www.movie.hkepx.cn/xiju/3631672.htm)
-- [贤合庄关联公司被列为失信被执行人，门店从高峰期约800家缩至十几家，曾经的网红餐饮品牌为何走到这一步？](http://www.movie.hkepx.cn/movie/7462782.htm)
-- [宇树科技：拟用35亿闲置资金理财](http://www.movie.hkepx.cn/xiju/1015798.htm)
-- [穿羽绒服两层比穿多层更暖](http://www.play.hengshemaoyi.cn/xiju/5643924.htm)
-- [普京：俄罗斯已准备好实现和平](http://www.movie.hkepx.cn/movie/8759369.htm)
-- [媒体称猪排骨、牛腩等看起来不算肥，脂肪含量却可能很高，是真的吗？日常买肉时如何识别这些「隐形肥肉」？](http://www.play.hengshemaoyi.cn/xiju/4432368.htm)
-- [特朗普亲自安排G20晚宴座次](http://www.play.hengshemaoyi.cn/xiju/6073467.htm)
-- [井柏然没有否认有老婆](http://www.movie.hkepx.cn/xiju/5980262.htm)
-- [复联5口碑堪比黑暗骑士](http://www.play.hengshemaoyi.cn/xiju/2945070.htm)
-- [G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？](http://www.play.hengshemaoyi.cn/xiju/1081763.htm)
-- [为了和爸妈旅行不吵架，我们想了一个好点子！（第二期）](http://www.play.hengshemaoyi.cn/kongbu/6377457.htm)
-- [高市早苗出席晚宴努力凹造型](http://www.play.hengshemaoyi.cn/kongbu/9983084.htm)
-- [中国农产品进口的G20朋友圈](http://www.movie.hkepx.cn/movie/1590582.htm)
-- [《卫青传》实机首曝宣传片](http://www.movie.hkepx.cn/movie/7344933.htm)
-- [-30℃露天市场商户一站就是一天](http://www.play.hengshemaoyi.cn/xiju/4915159.htm)
-- [男子自制空调房放羊一觉睡丢107只羊](http://www.daogukj.com/7451395)
-- [如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？](http://www.movie.hkepx.cn/xiju/0966300.htm)
-- [沈腾·斯内普在霍格沃茨的第一堂课](http://www.play.hengshemaoyi.cn/kongbu/6634694.htm)
-- [《原神》角色预告-「达妮卡：锚刃旋游」](http://www.play.hengshemaoyi.cn/xiju/5096361.htm)
-- [AI或让癌症3年内迎来突破](http://www.play.hengshemaoyi.cn/xiju/7469741.htm)
-- [《原神》角色预告-「安娜丝塔夏：破晓」](http://www.movie.hkepx.cn/movie/9026192.htm)
-- [两个张亮联手也难让麻辣烫更好卖](http://www.play.hengshemaoyi.cn/kongbu/5604991.htm)
-- [邵永灵：日本修改核政策突然踩刹车](http://www.movie.hkepx.cn/movie/8308007.htm)
-- [断眉劝你别读博](http://www.movie.hkepx.cn/xiju/7306986.htm)
-- [野猫回应打假赛](http://www.movie.hkepx.cn/xiju/0257863.htm)
-- [中国足球值不值得投资？宋凯回应](http://www.movie.hkepx.cn/xiju/6731294.htm)
-- [奶龙：给豆包买瓜子儿去！](http://www.play.hengshemaoyi.cn/xiju/4090588.htm)
-- [刘亦菲鎏金抹胸礼服造型](http://www.play.hengshemaoyi.cn/kongbu/9168900.htm)
-- [为什么现在宅斗剧这么火，反而宫斗剧不火了？](http://www.daogukj.com/ncgkzwop/)
-- [男子肝功能正常却查出肝癌晚期](http://www.daogukj.com/jccbllpg/)
-- [一个人去锦州溜达，3天吃了3顿烧烤认识了10个人](http://www.play.hengshemaoyi.cn/xiju/0279974.htm)
-- [体坛谁架枪](http://www.play.hengshemaoyi.cn/xiju/3554241.htm)
-- [高市早苗G20尴尬之行](http://www.play.hengshemaoyi.cn/xiju/8459729.htm)
-- [假如我是美少女侦探！？丨魔法Zc目录](http://www.daogukj.com/pzlzbctx/)
-- [一律师沉迷AI短剧无法专注工作，一口气 3 倍速狂刷 500 多部后卸载APP，这种戒断办法有用吗？](http://www.play.hengshemaoyi.cn/xiju/7377262.htm)
-- [“十五五”开局动能向新 结构向优](http://www.daogukj.com/6372329)
-- [兰州牛肉面爱心企业凌晨4点到达震中](http://www.movie.hkepx.cn/movie/7614208.htm)
-- [苹果 iOS 27.3 正式推送，国行版AI上线，如何评价最新版本 iOS ？你的使用感受如何？](http://www.daogukj.com/2745725)
-- [S2新赛季PV首曝 | 诡秘之主游戏史诗级更新本周开启！](http://www.movie.hkepx.cn/movie/9778579.htm)
-- [90岁航母专家辅导重孙作业直言崩溃](http://www.play.hengshemaoyi.cn/kongbu/3554017.htm)
-- [我儿子小学四年级，最近迷上学校门口抽奖，每天都多要5元拿十元零花钱去抽奖，我该怎么教育才能制止他？](http://www.movie.hkepx.cn/xiju/4074663.htm)
-- [每股仅剩1.02元 华谊兄弟股价创新低](http://www.movie.hkepx.cn/xiju/6719507.htm)
-- [G20会场上的这个细节 寓意十分深远](http://www.play.hengshemaoyi.cn/xiju/7707387.htm)
-- [G20“合照热”](http://www.play.hengshemaoyi.cn/kongbu/3875519.htm)
-- [上海市副市长卢山率团抵台](http://www.play.hengshemaoyi.cn/kongbu/8127611.htm)
-- [【bilibilitoy】你可以在B站玩到MC酒鬼女神了！【B站AI创造公开赛】](http://www.daogukj.com/oedjbnpj/)
-- [大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？](http://www.daogukj.com/tsdqguup/)
+- [DYG大名单](http://www.movie.hkepx.cn/xiju/0178022.htm)
+- [《大通透时代》《看完视频整个人都通透了》](http://www.play.hengshemaoyi.cn/xiju/5046145.htm)
+- [中国经济基础稳韧性强后劲足](http://www.play.hengshemaoyi.cn/xiju/9800998.htm)
+- [湖北一企业拟用AI降低员工工作时长，称不降薪不减员，鼓励大家少工作多旅游，这个做法咋样？能长期落地吗？](http://www.movie.hkepx.cn/xiju/3631672.htm)
+- [以后，人们不再为了效率，去牺牲艺术。](http://www.movie.hkepx.cn/movie/7462782.htm)
+- [特朗普突然结束发言：要和习主席晚宴](http://www.movie.hkepx.cn/xiju/1015798.htm)
+- [特朗普突然结束发言说我要走了](http://www.play.hengshemaoyi.cn/xiju/5643924.htm)
+- [12306回应铁路小站只停靠1分钟](http://www.movie.hkepx.cn/movie/8759369.htm)
+- [最适合中国人体质的“帕梅拉”出现了](http://www.play.hengshemaoyi.cn/xiju/4432368.htm)
+- [“未央宫是后来堆的假遗址”系谣言](http://www.play.hengshemaoyi.cn/xiju/6073467.htm)
+- [混乱稀碎！《复联5》看完主观评价！电影到底如何？](http://www.movie.hkepx.cn/xiju/5980262.htm)
+- [你管这叫观赏鱼???](http://www.play.hengshemaoyi.cn/xiju/2945070.htm)
+- [宇树科技公告拟用 35 亿闲置资金理财，怎样解读这一操作？](http://www.play.hengshemaoyi.cn/xiju/1081763.htm)
+- [金晨和王楚然同上节目黄景瑜的态度](http://www.play.hengshemaoyi.cn/kongbu/6377457.htm)
+- [本期规则：一人只能说一个字！！！](http://www.play.hengshemaoyi.cn/kongbu/9983084.htm)
+- [全国用电突破历史 电力供应平稳](http://www.movie.hkepx.cn/movie/1590582.htm)
+- [这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！](http://www.movie.hkepx.cn/movie/7344933.htm)
+- [为什么中国电影至今没能打造出「漫威电影宇宙」那样的系列电影？](http://www.play.hengshemaoyi.cn/xiju/4915159.htm)
+- [马丽艾伦魏翔都是好演员，为何离了沈腾票房就是不行？](http://www.daogukj.com/7451395)
+- [“起初人们以为只是一场普通的雪...”](http://www.movie.hkepx.cn/xiju/0966300.htm)
+- [汪明荃大赞霍家三位儿媳](http://www.play.hengshemaoyi.cn/kongbu/6634694.htm)
+- [女主持人回应被巴菲特列入遗嘱](http://www.play.hengshemaoyi.cn/xiju/5096361.htm)
+- [高市G20合影站最后让日网民破防](http://www.play.hengshemaoyi.cn/xiju/7469741.htm)
+- [加总理和芬总统G20期间晨跑迷路了](http://www.movie.hkepx.cn/movie/9026192.htm)
+- [博主回应白虎宫百万被当地带走](http://www.play.hengshemaoyi.cn/kongbu/5604991.htm)
+- [如何评价2026年12月米哈游《原神》7.3版本剧情任务【她所眷爱的世界】？](http://www.movie.hkepx.cn/movie/8308007.htm)
+- [多国政要现场边吃边互动交谈](http://www.movie.hkepx.cn/xiju/7306986.htm)
+- [特朗普批泽连斯基不是一个好总统](http://www.movie.hkepx.cn/xiju/0257863.htm)
+- [美方不支持台湾地区领导人的想法举动](http://www.movie.hkepx.cn/xiju/6731294.htm)
+- [王楚然刮彩票中20万的第一想法](http://www.play.hengshemaoyi.cn/xiju/4090588.htm)
+- [60万的保时捷卖13万都没人要](http://www.play.hengshemaoyi.cn/kongbu/9168900.htm)
+- [美国家犬代孕生下灭绝1万多年恐狼](http://www.daogukj.com/ncgkzwop/)
+- [《复联5》无剧透点评！哈哈！](http://www.daogukj.com/jccbllpg/)
+- [美财经女主持意外被巴菲特列入遗嘱](http://www.play.hengshemaoyi.cn/xiju/0279974.htm)
+- [如何应对人偏肺病毒高发](http://www.play.hengshemaoyi.cn/xiju/3554241.htm)
+- [兵不厌诈，声东击西，将计就计](http://www.play.hengshemaoyi.cn/xiju/8459729.htm)
+- [雪天有人点外卖存负罪感 外卖员回应](http://www.daogukj.com/pzlzbctx/)
+- [精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】](http://www.play.hengshemaoyi.cn/xiju/7377262.htm)
+- [特朗普：乌克兰永远不会加入北约](http://www.daogukj.com/6372329)
+- [G20经贸合作在全球形成良好示范效应](http://www.movie.hkepx.cn/movie/7614208.htm)
+- [断眉劝你别读博](http://www.daogukj.com/2745725)
+- [经济全球化仍是时代大势](http://www.movie.hkepx.cn/movie/9778579.htm)
+- [论文选题被说「太大」，老师天天让找「小切口」，到底什么是「小切口」？怎么找？](http://www.play.hengshemaoyi.cn/kongbu/3554017.htm)
+- [我高先生一尺身，先生高我一昆仑](http://www.movie.hkepx.cn/xiju/4074663.htm)
+- [中美元首晚宴现场](http://www.movie.hkepx.cn/xiju/6719507.htm)
+- [G20晚宴以蟹肉、牛柳配海鲈鱼、苹果甜点等菜品招待各国领导人，如何评价这份菜单？菜品搭配有哪些讲究？](http://www.play.hengshemaoyi.cn/xiju/7707387.htm)
+- [特朗普：不支持台湾地区领导人的举动](http://www.play.hengshemaoyi.cn/kongbu/3875519.htm)
+- [明年买卖房还能用过去的逻辑吗](http://www.play.hengshemaoyi.cn/kongbu/8127611.htm)
+- [老人帮继子还债80万后立遗嘱给亲生女](http://www.daogukj.com/oedjbnpj/)
+- [《卫青传》实机首曝宣传片](http://www.daogukj.com/tsdqguup/)
 
 </details>
 
 ## 原始来源
 
-- [明年稳楼市方向明确](https://www.toutiao.com/trending/7719515042449722943/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719515042449722943%22%2C%22hot_board_impr_id%22%3A%2220261216000638F927A17E6CCF38531436%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22)
+- [美国立法解禁超音速民航，为何在这个时间解禁？超音速民航有哪些优势和问题？](https://www.zhihu.com/question/2116201924622152312)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: c0aa7aad813dea00dc16 -->
+<!-- content-fingerprint: 903c496d58865cca4115 -->
