@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 霍启刚接棒霍震霆任香港奥委会会长
+# 劲牌全员涨薪6千元 每周工作4天半
 
-> 来源：百度热搜 · 排名：第 1 位 · 热度：7712342 · 更新：2026-12-17T21:49:21+08:00
+> 来源：百度热搜 · 排名：第 1 位 · 热度：7712189 · 更新：2026-12-18T02:45:58+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“霍启刚接棒霍震霆任香港奥委会会长”位列第 1 位，公开热度指标为 7712342。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“劲牌全员涨薪6千元 每周工作4天半”位列第 1 位，公开热度指标为 7712189。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月17日，中国香港体育协会暨奥林匹克委员会举行周年大会，完成换届，霍启刚接任会长，霍震霆结束28年会长任期卸任。霍启刚在就职致辞中表示，香港体育界面临场地、资源等挑战，协会未来首要责任是做好团结工作，联动各界力量推动香港体育迈向新台阶。
+来源公开摘要显示：12月17日，湖北大冶市劲牌公司宣布，自2027年1月1日起，全员实行每周4.5天工作制，年涨薪6000元，且人员总量只增不减。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [对哈尔滨猪肉事件挂牌督办](qi-shang-ba-xia.md)
-- [菲律宾副总统莎拉被定罪免职](ba-mian-ling-long.md)
-- [水均益坦言后悔把孩子送加拿大读书，这类亲子常年分离的困境该如何应对？](jiu-niu-yi-mao.md)
-- [哈尔滨管这叫一根冰糖葫芦？？？](shi-quan-shi-mei.md)
+- [凌杀回应白小纯赢了](qi-shang-ba-xia.md)
+- [个人养老金1.2万额度将清零](ba-mian-ling-long.md)
+- [如何看待湖北劲牌宣布2027年起全员每周工作4.5天、年涨薪6000元且不裁员，称这是AI带来的红利？](jiu-niu-yi-mao.md)
+- [谁给黑粉说我死了的](shi-quan-shi-mei.md)
 
 ## 站内推荐
 
-- [国务院食安办挂牌督办哈尔滨猪肉事件](https://github.com/vlo808155/hua-she-tian-zu/blob/main/feng-he-ri-li.md)
-- [DeepSeek投了一位95后](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-gu-zuo-qi.md)
-- [网传“甘肃定西5.8级地震”不实](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/dui-niu-tan-qin.md)
-- [一顿好早餐要有“双蛋白”](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shi-shi-qiu-shi.md)
-- [加拿大总理拿美国席牌逗笑特朗普](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/sheng-dong-huo-po.md)
+- [自称捐款100万实际捐0.1元男子被拘](https://github.com/vlo808155/hua-she-tian-zu/blob/main/feng-he-ri-li.md)
+- [对濒死猪肉事件必须一查到底](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-gu-zuo-qi.md)
+- [王楚然17年艺考已经是一脸星相](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/dui-niu-tan-qin.md)
+- [雪中悍刀行](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shi-shi-qiu-shi.md)
+- [张云龙首个破万剧](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/sheng-dong-huo-po.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [【纪录片】人生一串 第四季 07 八仙串店](http://www.play.hengshemaoyi.cn/xiju/3146772.htm)
-- [印度女演员感叹凌晨1点中国这么安全](http://www.play.hengshemaoyi.cn/xiju/7712592.htm)
-- [一只虾为了不被吃逃遍中国美术史](http://www.play.hengshemaoyi.cn/xiju/2648727.htm)
-- [为什么罗非鱼在中国被嫌弃，在国外却很流行？](http://www.daogukj.com/xohurmmj/)
-- [特朗普感慨拼命盖楼不如芯片赚钱](http://www.play.hengshemaoyi.cn/kongbu/8850864.htm)
-- [星星人春晚吉祥物](http://www.daogukj.com/kzzeqcwk/)
-- [高市在G20告了中国三状被无视](http://www.daogukj.com/umwjgpeo/)
-- [我国三农发展成果亮眼](http://www.daogukj.com/8310676)
-- [莎拉39岁弟弟或接棒参加菲大选](http://www.movie.hkepx.cn/xiju/9976192.htm)
-- [媒体称追觅因拖欠合作款，将被停用飞书账号，发生了什么？追觅目前的经营状况如何？](http://www.play.hengshemaoyi.cn/xiju/4325686.htm)
-- [霍震霆卸任港奥委会会长霍启刚接棒](http://www.daogukj.com/ufrbapxl/)
-- [“甘肃定西发生5.8级地震”不实](http://www.play.hengshemaoyi.cn/xiju/6851192.htm)
-- [网传“甘肃定西5.8级地震”不实](http://www.movie.hkepx.cn/movie/8079085.htm)
-- [14岁少年反抗霸凌被羁押336天，无罪释放后不接受检方道歉，司法道歉有何标准？道歉之外还应如何纠错？](http://www.movie.hkepx.cn/movie/5234433.htm)
-- [漫威有史以来最下作的电影。](http://www.play.hengshemaoyi.cn/xiju/9843728.htm)
-- [特朗普对赖清德发出严重警告](http://www.movie.hkepx.cn/xiju/6033500.htm)
-- [高迪大美正式离婚](http://www.movie.hkepx.cn/xiju/9081129.htm)
-- [全球变暖正在让毛乌素沙漠消失，为啥大家还认为变暖是坏事？](http://www.movie.hkepx.cn/movie/5517559.htm)
-- [几万块就能做出来的短剧，凭什么火遍全球？【阿Test正经比比】](http://www.play.hengshemaoyi.cn/kongbu/7660682.htm)
-- [向太透露霍启山娜然婚礼有几千人去](http://www.play.hengshemaoyi.cn/xiju/8131263.htm)
-- [《长官我不想干了》](http://www.play.hengshemaoyi.cn/kongbu/2123517.htm)
-- [百度文心智能体平台宣布 12 月 31 日停运，背后有何考量？目前各大厂的智能体业务布局有何变化？](http://www.daogukj.com/zzeaeilt/)
-- [一顿好早餐要有“双蛋白”](http://www.movie.hkepx.cn/xiju/1559845.htm)
-- [新入职教师发极端思想博文被开除](http://www.daogukj.com/zaijvjby/)
-- [如何看待人民日报发文《倘若加班常态化，可能需反思》？你身边有表演式加班吗？](http://www.play.hengshemaoyi.cn/xiju/6065498.htm)
-- [C罗打破尘封近90年头球纪录](http://www.movie.hkepx.cn/xiju/0592083.htm)
+- [如何看待人民日报发文《倘若加班常态化，可能需反思》？你身边有表演式加班吗？](http://www.play.hengshemaoyi.cn/xiju/3146772.htm)
+- [这才是我想看到的链锯人电次和蕾塞的结局](http://www.play.hengshemaoyi.cn/xiju/7712592.htm)
+- [霍启刚接棒霍震霆任香港奥委会会长](http://www.play.hengshemaoyi.cn/xiju/2648727.htm)
+- [2030年全国算力或将吃掉8个三峡大坝](http://www.daogukj.com/xohurmmj/)
+- [新聊斋素秋海报女配站C位](http://www.play.hengshemaoyi.cn/kongbu/8850864.htm)
+- [苹果收紧Apple账户限制](http://www.daogukj.com/kzzeqcwk/)
+- [发明这个攒钱法的人是天才](http://www.daogukj.com/umwjgpeo/)
+- [中国高水平开放释放澎湃新动能](http://www.daogukj.com/8310676)
+- [菲律宾副总统莎拉被定罪免职](http://www.movie.hkepx.cn/xiju/9976192.htm)
+- [如何看待《复仇者联盟 5》正片末尾的「史塔克彩蛋」，《复仇者联盟 6》的剧情可能会如何展开？](http://www.play.hengshemaoyi.cn/xiju/4325686.htm)
+- [后会友期正片删光文王线](http://www.daogukj.com/ufrbapxl/)
+- [【纪录片】人生一串 第四季 07 八仙串店](http://www.play.hengshemaoyi.cn/xiju/6851192.htm)
+- [王楚然17年艺考已经是一脸星相](http://www.movie.hkepx.cn/movie/8079085.htm)
+- [以军误击致联合国4名维和人员死亡，以军称系炮弹偏离目标所致，其行为将受到哪些处置？](http://www.movie.hkepx.cn/movie/5234433.htm)
+- [TikTok回应欧盟委员会罚款19.1亿欧元](http://www.play.hengshemaoyi.cn/xiju/9843728.htm)
+- [假如每天你的灵能都+1%你能在战锤40K的世界中走多远？第2集](http://www.movie.hkepx.cn/xiju/6033500.htm)
+- [特朗普：若美不卖 中国很快能造好芯片](http://www.movie.hkepx.cn/xiju/9081129.htm)
+- [欧盟同意全面开启乌入盟谈判](http://www.movie.hkepx.cn/movie/5517559.htm)
+- [厄什栗！没有你我怎么办QAQ](http://www.play.hengshemaoyi.cn/kongbu/7660682.htm)
+- [剑网3 ×道诡异仙×火旺|嘘！祂们来了！联动主题曲MV《信假为真》上映](http://www.play.hengshemaoyi.cn/xiju/8131263.htm)
+- [如何评价芒果综艺《后会友期》第十期？](http://www.play.hengshemaoyi.cn/kongbu/2123517.htm)
+- [霍启刚回应接任父亲岗位压力大吗](http://www.daogukj.com/zzeaeilt/)
+- [雪中悍刀行](http://www.movie.hkepx.cn/xiju/1559845.htm)
+- [毁灭博士喝大了！非得跟他们打](http://www.daogukj.com/zaijvjby/)
+- [印度女演员感叹凌晨1点中国这么安全](http://www.play.hengshemaoyi.cn/xiju/6065498.htm)
+- [22岁没工作但能看到怪物？！《除秽少女》第一集【AI全民制作人】](http://www.movie.hkepx.cn/xiju/0592083.htm)
 - [沃野“耕”新好“丰”景](http://www.play.hengshemaoyi.cn/kongbu/3190158.htm)
-- [菲律宾副总统莎拉被定罪免职](http://www.movie.hkepx.cn/xiju/8058403.htm)
-- [华春莹再度出任外交部新闻发言人，哪些信息值得关注？](http://www.movie.hkepx.cn/xiju/0407134.htm)
-- [英伟达一度跌破每股 120 美元， 股价较历史高点腰斩，市值蒸发 2.9 万亿美元，哪些信息值得关注？](http://www.play.hengshemaoyi.cn/xiju/3569500.htm)
-- [如何看待Anna's Archive（安娜的档案）可能终止运营？](http://www.daogukj.com/tymyjwla/)
+- [个人养老金1.2万额度将清零](http://www.movie.hkepx.cn/xiju/8058403.htm)
+- [欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？](http://www.movie.hkepx.cn/xiju/0407134.htm)
+- [初代网红大美宣布与高迪正式离婚](http://www.play.hengshemaoyi.cn/xiju/3569500.htm)
+- [OpenAI发明了新数学工具”算术张量几何“，是否意味着2030菲尔兹奖已经提前锁定一席？](http://www.daogukj.com/tymyjwla/)
 - [【独家】《第一序列 第二季》第1集 滴水之恩【12月国创】](http://www.play.hengshemaoyi.cn/kongbu/4739008.htm)
 - [国务院对哈尔滨濒死猪肉事件挂牌督办](http://www.daogukj.com/9650038)
-- [善绵绵星星人](http://www.movie.hkepx.cn/xiju/4399837.htm)
-- [特厨探店|吃着特别踏实的饭是啥样？！](http://www.daogukj.com/bodikkcn/)
-- [如何看待《复仇者联盟 5》正片末尾的「史塔克彩蛋」，《复仇者联盟 6》的剧情可能会如何展开？](http://www.play.hengshemaoyi.cn/kongbu/0936287.htm)
-- [以军证实打死哈马斯高级官员之子](http://www.play.hengshemaoyi.cn/kongbu/7557381.htm)
-- [复联5预测总票房跌了10亿](http://www.daogukj.com/6136718)
-- [宗馥莉拟布局新品牌「哈兜兜」「呦yo快线」，明年销售目标 300 多亿元，如何解读？](http://www.play.hengshemaoyi.cn/xiju/2359694.htm)
-- [女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】](http://www.play.hengshemaoyi.cn/kongbu/4505915.htm)
-- [22岁没工作但能看到怪物？！《除秽少女》第一集【AI全民制作人】](http://www.movie.hkepx.cn/movie/9172563.htm)
-- [姑姑姑父抚养去世弟弟3个儿子10年](http://www.daogukj.com/psrubjka/)
-- [《洛克王国：世界》S6赛季「共绘祈愿」PV首曝，12月31日一起梦回童年！](http://www.movie.hkepx.cn/xiju/8460312.htm)
-- [A股再现奇葩炒作](http://www.movie.hkepx.cn/xiju/3343717.htm)
-- [凌杀 白小纯](http://www.daogukj.com/qlmhijex/)
-- [虞书欣 谢谢小石榴们和达令们](http://www.movie.hkepx.cn/movie/5118780.htm)
-- [DeepSeek投了一位95后](http://www.movie.hkepx.cn/movie/0327094.htm)
-- [剑网3 ×道诡异仙×火旺|嘘！祂们来了！联动主题曲MV《信假为真》上映](http://www.play.hengshemaoyi.cn/kongbu/5250449.htm)
-- [蜈 ！蚣 ！船 ！！！](http://www.movie.hkepx.cn/movie/7815976.htm)
-- [怪不得老一辈觉得考公简单](http://www.movie.hkepx.cn/xiju/2004158.htm)
+- [2名主播用直播打赏洗钱上千万获刑](http://www.movie.hkepx.cn/xiju/4399837.htm)
+- [ai时代普通人何去何从？](http://www.daogukj.com/bodikkcn/)
+- [我四级听力就这么听的](http://www.play.hengshemaoyi.cn/kongbu/0936287.htm)
+- [你心心念念的最喜欢的美食是什么？](http://www.play.hengshemaoyi.cn/kongbu/7557381.htm)
+- [Viper EDG](http://www.daogukj.com/6136718)
+- [无人在意的角落王子璇又串了王俊凯](http://www.play.hengshemaoyi.cn/xiju/2359694.htm)
+- [2027 总台春晚主题定为「绵绵吉祥 喜气洋洋」，主标识是绵绵吉祥纹，这套设计藏了哪些传统文化巧思？](http://www.play.hengshemaoyi.cn/kongbu/4505915.htm)
+- [网坛名将李娜称「对回报率 3%以上的项目都会提高警惕」，如何看待这种投资观？](http://www.movie.hkepx.cn/movie/9172563.htm)
+- [媒体称追觅因拖欠合作款，将被停用飞书账号，发生了什么？追觅目前的经营状况如何？](http://www.daogukj.com/psrubjka/)
+- [蜈 ！蚣 ！船 ！！！](http://www.movie.hkepx.cn/xiju/8460312.htm)
+- [执行悬赏令上淘宝了](http://www.movie.hkepx.cn/xiju/3343717.htm)
+- [“甘肃定西发生5.8级地震”不实](http://www.daogukj.com/qlmhijex/)
+- [河南农商行套贷疑云：近8亿巨资逾期](http://www.movie.hkepx.cn/movie/5118780.htm)
+- [对濒死猪肉事件必须一查到底](http://www.movie.hkepx.cn/movie/0327094.htm)
+- [一顿好早餐要有“双蛋白”](http://www.play.hengshemaoyi.cn/kongbu/5250449.htm)
+- [2026年底大赛抽象总合集](http://www.movie.hkepx.cn/movie/7815976.htm)
+- [“鸭脖大王”急了 花2.6亿买鸡](http://www.movie.hkepx.cn/xiju/2004158.htm)
 
 </details>
 
 ## 原始来源
 
-- [霍启刚接棒霍震霆任香港奥委会会长](https://www.baidu.com/s?wd=%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8E%A5%E6%A3%92%E9%9C%8D%E9%9C%87%E9%9C%86%E4%BB%BB%E9%A6%99%E6%B8%AF%E5%A5%A5%E5%A7%94%E4%BC%9A%E4%BC%9A%E9%95%BF&sa=fyb_news&rsv_dl=fyb_news)
+- [劲牌全员涨薪6千元 每周工作4天半](https://www.baidu.com/s?wd=%E5%8A%B2%E7%89%8C%E5%85%A8%E5%91%98%E6%B6%A8%E8%96%AA6%E5%8D%83%E5%85%83+%E6%AF%8F%E5%91%A8%E5%B7%A5%E4%BD%9C4%E5%A4%A9%E5%8D%8A&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 0a05aa82c59104386908 -->
+<!-- content-fingerprint: b8f2c57373d3edf60ef1 -->
