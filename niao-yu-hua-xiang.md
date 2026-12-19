@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？
+# 路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？
 
-> 来源：知乎热榜 · 排名：第 3 位 · 热度：367 万热度 · 分类：问答 · 更新：2026-12-19T09:46:56+08:00
+> 来源：知乎热榜 · 排名：第 3 位 · 热度：1909 万热度 · 分类：问答 · 更新：2026-12-19T15:10:00+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？”位列第 3 位，公开热度指标为 367 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？”位列第 3 位，公开热度指标为 1909 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：“具备一流的智能，速度快、效率高，可处理大量工作负载、并行子代理和复杂的日常任务，具有统一的 100 万个令牌上下文窗口、五个可配置的思维级别，并且默认启用自动视频处理。”by 模型卡 价格细项和Hydrogen完全相同 BTW，网页端氢基米现已被斩杀（悲）
+来源公开摘要显示：当地时间12月18日获悉，因杀害美医保巨头美国联合健康保险首席执行官布赖恩·汤普森，现年28岁的路易吉·曼吉奥内被美国联邦法院判处35年零5个月监禁。这一刑期超过联邦量刑指南规定的范围，但低于检方要求的终身监禁。 曼吉奥内于今年8月就联邦层面的跟踪致人死亡相关指控认罪，并于当天的量刑听证会上向汤普森家属道歉。此外，曼吉奥内仍面临纽约州检方提出的谋杀罪指控，相关案件定于2027年2月开庭审理。若罪名成立，他可能面临25年至终身监禁。（央视记者 朱磊） 美联邦法院判处美医保巨头高管被害案凶手35年零5个月监禁更多资讯请下载央视新闻客户端
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】](shan-qing-shui-xiu.md)
-- [江淮汽车道歉](feng-he-ri-li.md)
-- [尊界V800召回](chun-nuan-hua-kai.md)
-- [石破茂嘲讽高市早苗又站最后一排](qiu-gao-qi-shuang.md)
+- [“雨爱，但是冻雨”](shan-qing-shui-xiu.md)
+- [刘德华结婚日期公开](feng-he-ri-li.md)
+- [刘德华公开结婚日期](chun-nuan-hua-kai.md)
+- [人民日报评尊界事件](qiu-gao-qi-shuang.md)
 
 ## 站内推荐
 
 - [三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
-- [2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
-- [《今天有神仙来视察》](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
-- [2026年的3D打印，进化成什么样了？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
-- [兄弟，这次是真的没办法了......](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
+- [南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
+- [现在不主动了？之前怎么敢牵我手的呢！！](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
+- [国民舅舅想和我一起评车，这能行吗？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
+- [3元一条的差评拖垮60万小店](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [QQ音乐2026年度单曲播放量TOP50](http://www.play.hengshemaoyi.cn/xiju/7939856.htm)
-- [快讯：武松潜入小红帽家中被当场抓获！我敢编，AI就敢拍！【硬核教程】](http://www.movie.hkepx.cn/movie/8731945.htm)
-- [江淮汽车道歉](http://www.movie.hkepx.cn/movie/4764256.htm)
-- [多地鼓励休一周休2.5天](http://www.daogukj.com/8743466)
-- [如何评价《复仇者联盟5》上映首日，国内上百万人退票，大盘退票率16%？这个比例在院线里属于什么水平？](http://www.daogukj.com/6087099)
-- [3元一条的差评拖垮60万小店](http://www.daogukj.com/8759192)
-- [2027年三农工作怎么干](http://www.daogukj.com/nzlnmzmb/)
-- [中国三农成绩单来了](http://www.daogukj.com/6882941)
-- [博主举报货车闯红灯、遮号牌，被交警质问“你以为你这样很正义吗”，当地回应：已对货车处罚并记分，将依纪依规对当事民警进行问责（编辑：卓光）](http://www.movie.hkepx.cn/xiju/3979842.htm)
-- [⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】](http://www.daogukj.com/9154473)
-- [自二十世纪以来，物理学最大的失误是什么？](http://www.daogukj.com/4411404)
-- [多省发通知：退役士兵可免试读本科](http://www.play.hengshemaoyi.cn/kongbu/9907575.htm)
-- [伪人能不能上电梯得看我心情](http://www.movie.hkepx.cn/xiju/1394476.htm)
-- [刘德华朱丽倩油画婚纱照](http://www.play.hengshemaoyi.cn/xiju/6043549.htm)
-- [江淮汽车召回超2.5万辆尊界汽车](http://www.movie.hkepx.cn/xiju/5584435.htm)
-- [不建议贴“私密贴”泡温泉](http://www.daogukj.com/aztauuey/)
-- [樊振东欧冠3-0横扫](http://www.daogukj.com/7343685)
-- [男子订婚后因是试管婴儿被退婚](http://www.daogukj.com/dhbposmt/)
-- [江汽集团致歉](http://www.daogukj.com/1538095)
-- [“尊界V800事件”调查结果发布](http://www.daogukj.com/uznikqxj/)
+- [杭州西湖雪景惊艳](http://www.play.hengshemaoyi.cn/xiju/7939856.htm)
+- [复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？](http://www.movie.hkepx.cn/movie/8731945.htm)
+- [刘德华结婚日期公开](http://www.movie.hkepx.cn/movie/4764256.htm)
+- [65岁刘德华再现滑跪名场面](http://www.daogukj.com/8743466)
+- [如何评价2027考研政治难度？今年有哪些题目让你印象深刻？](http://www.daogukj.com/6087099)
+- [2026年的3D打印，进化成什么样了？](http://www.daogukj.com/8759192)
+- [农业强链激发乡村新活力](http://www.daogukj.com/nzlnmzmb/)
+- [首艘首次首台！多领域硬核成果上新](http://www.daogukj.com/6882941)
+- [日本发生8级或以上大地震概率提高](http://www.movie.hkepx.cn/xiju/3979842.htm)
+- [大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？](http://www.daogukj.com/9154473)
+- [服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？](http://www.daogukj.com/4411404)
+- [肖秀荣](http://www.play.hengshemaoyi.cn/kongbu/9907575.htm)
+- [库里全身裹冰袋](http://www.movie.hkepx.cn/xiju/1394476.htm)
+- [刘德华披露结婚日期](http://www.play.hengshemaoyi.cn/xiju/6043549.htm)
+- [广东加入全国下雪群聊](http://www.movie.hkepx.cn/xiju/5584435.htm)
+- [大睡理论](http://www.daogukj.com/aztauuey/)
+- [马筱梅回应霍启山娜然结婚没被邀请](http://www.daogukj.com/7343685)
+- [为何说炒A股一定要耐得住寂寞](http://www.daogukj.com/dhbposmt/)
+- [王鹤棣亲自打假做手术](http://www.daogukj.com/1538095)
+- [江淮汽车交了200亿“学费”](http://www.daogukj.com/uznikqxj/)
 - [接下来便是众神的反攻时间!](http://www.daogukj.com/5158126)
-- [兄弟，这次是真的没办法了......](http://www.daogukj.com/3616935)
-- [曝短剧演员赵早儿死因](http://www.daogukj.com/pfvjuanz/)
-- [汤家凤怒斥少儿读物丑化岳飞](http://www.play.hengshemaoyi.cn/xiju/1765525.htm)
-- [胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】](http://www.play.hengshemaoyi.cn/xiju/1028913.htm)
-- [花洒长期不清洁 当心洗出肺感染](http://www.play.hengshemaoyi.cn/kongbu/9597897.htm)
-- [济南-1℃冻到怀疑人生 体感堪比-20℃](http://www.daogukj.com/asaygxgb/)
-- [杜特尔特狱中哀叹：那可是我的女儿](http://www.daogukj.com/zxvfwrkb/)
-- [本溪市委书记王永威当选辽宁省委常委](http://www.movie.hkepx.cn/movie/3376392.htm)
+- [3元一条的差评拖垮60万小店](http://www.daogukj.com/3616935)
+- [刘耀文听黄子韬提儿子的表情](http://www.daogukj.com/pfvjuanz/)
+- [PEL禁青稚个人直播引质疑](http://www.play.hengshemaoyi.cn/xiju/1765525.htm)
+- [因男方是试管婴儿退婚合理吗](http://www.play.hengshemaoyi.cn/xiju/1028913.htm)
+- [“尊界V800事件”调查结果发布](http://www.play.hengshemaoyi.cn/kongbu/9597897.htm)
+- [刘德华首次公开油画版结婚照](http://www.daogukj.com/asaygxgb/)
+- [吉林：发生重大事故县党政一把手停职](http://www.daogukj.com/zxvfwrkb/)
+- [如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？](http://www.movie.hkepx.cn/movie/3376392.htm)
 - [【纪录片】守护解放西·传承季 第5集 青春“修正”时](http://www.daogukj.com/7717389)
-- [章莹颖父亲怒问凶手凭什么活着](http://www.daogukj.com/9746581)
-- [章莹颖遇害近10年连根头发都找不到](http://www.play.hengshemaoyi.cn/kongbu/3805416.htm)
-- [2026年的3D打印，进化成什么样了？](http://www.movie.hkepx.cn/movie/2941603.htm)
-- [小伙全麻手术后狂飙英文，清醒后称完全不知道说了什么，为啥会这样？](http://www.play.hengshemaoyi.cn/kongbu/4456288.htm)
-- [日本7.2级强震：监控镜头明显晃动](http://www.daogukj.com/7650204)
-- [刘德华与妻子低调同框十指紧扣](http://www.play.hengshemaoyi.cn/kongbu/6291013.htm)
-- [尊界V800检验全过程留痕](http://www.movie.hkepx.cn/movie/6466714.htm)
-- [大多数985高校已本研倒挂](http://www.daogukj.com/0995452)
-- [聚众银乱？荣梓杉涉嫌强奸罪被刑拘！从朱朝阳到荣某某，荣梓杉经历了什么？](http://www.play.hengshemaoyi.cn/xiju/2763232.htm)
-- [人民日报：心疼骑手不点外卖有错吗](http://www.movie.hkepx.cn/movie/6120330.htm)
-- [膀胱癌 mRNA 疫苗早期分析「令人鼓舞」，Moderna盘前大涨约42%，未来会有更多癌症疫苗吗？](http://www.daogukj.com/fivnrrsp/)
-- [2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？](http://www.play.hengshemaoyi.cn/kongbu/2704703.htm)
-- [日本北海道7.2级地震](http://www.daogukj.com/hldbetht/)
-- [马思纯拍的李沁绝美](http://www.movie.hkepx.cn/xiju/7779879.htm)
-- [羽毛球沿用近20年的21分制将取消，2027年换成15分制，你看好这次改革吗？将给羽毛球带来哪些变化？](http://www.daogukj.com/phqakpps/)
-- [在云南看到成片大棚养蚂蚱：大棚关得住大部分，但逃逸肯定有，为什么不会酿成蝗灾？](http://www.play.hengshemaoyi.cn/kongbu/8729010.htm)
-- [如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？](http://www.daogukj.com/adpyviat/)
-- [三张图读懂中央农村工作会议](http://www.movie.hkepx.cn/xiju/4573677.htm)
-- [脑梗早期症状易被当成颈椎病](http://www.daogukj.com/1571628)
-- [央视披露尊界V800调查细节](http://www.daogukj.com/9492876)
+- [特朗普最狠敲竹杠 韩国人脸都要绿了](http://www.daogukj.com/9746581)
+- [《人间异想计划》序章：缝补的爱与未达之愿 | 首测招募开启](http://www.play.hengshemaoyi.cn/kongbu/3805416.htm)
+- [国民舅舅想和我一起评车，这能行吗？](http://www.movie.hkepx.cn/movie/2941603.htm)
+- [比起对手，我更想成为你的伙伴](http://www.play.hengshemaoyi.cn/kongbu/4456288.htm)
+- [羽毛球沿用近20年的21分制将取消，2027年换成15分制，你看好这次改革吗？将给羽毛球带来哪些变化？](http://www.daogukj.com/7650204)
+- [买房前没人告诉我的避坑清单](http://www.play.hengshemaoyi.cn/kongbu/6291013.htm)
+- [朝鲜俄罗斯韩国同一天谴责日本](http://www.movie.hkepx.cn/movie/6466714.htm)
+- [男孩店内烧坏iPhoneDuo后逃跑](http://www.daogukj.com/0995452)
+- [江淮汽车道歉](http://www.play.hengshemaoyi.cn/xiju/2763232.htm)
+- [凡人修仙传动漫205集观众满意吗？](http://www.movie.hkepx.cn/movie/6120330.htm)
+- [《我家闹人了》](http://www.daogukj.com/fivnrrsp/)
+- [南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？](http://www.play.hengshemaoyi.cn/kongbu/2704703.htm)
+- [女子考研忘带身份证 警方核实后放行](http://www.daogukj.com/hldbetht/)
+- [石破茂嘲讽高市早苗又站最后一排](http://www.movie.hkepx.cn/xiju/7779879.htm)
+- [为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？](http://www.daogukj.com/phqakpps/)
+- [如何评价Gemini Helium(氦)？](http://www.play.hengshemaoyi.cn/kongbu/8729010.htm)
+- [美国为何愿向中国出口更多芯片](http://www.daogukj.com/adpyviat/)
+- [把基础筑牢 向农业强国迈进](http://www.movie.hkepx.cn/xiju/4573677.htm)
+- [特朗普说芯片产自中国台湾](http://www.daogukj.com/1571628)
+- [张萌说白小纯是第一个响应出去玩的](http://www.daogukj.com/9492876)
 
 </details>
 
 ## 原始来源
 
-- [如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？](https://www.zhihu.com/question/2117404159565620833)
+- [路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？](https://www.zhihu.com/question/2117518434930128048)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 98262b935ade74728055 -->
+<!-- content-fingerprint: 4e4cd023a9fcc7275878 -->
