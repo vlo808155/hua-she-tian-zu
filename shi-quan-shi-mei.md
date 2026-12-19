@@ -1,20 +1,20 @@
 [热点索引](README.md)
 
-# 苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随
+# “雨爱，但是冻雨”
 
-> 来源：哔哩哔哩热门 · 排名：第 2 位 · 热度：1914832 · 分类：影视剪辑 · 更新：2026-12-19T06:48:42+08:00
+> 来源：哔哩哔哩热门 · 排名：第 2 位 · 热度：1162458 · 分类：日常 · 更新：2026-12-19T09:46:56+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随”位列第 2 位，公开热度指标为 1914832，榜单分类为“影视剪辑”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，““雨爱，但是冻雨””位列第 2 位，公开热度指标为 1162458，榜单分类为“日常”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：本视频由Seko生成 苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随。
+来源公开摘要显示：又到了可以冰冰冰的时候，视频无后期调音，音量后期放大8倍，依旧夜深人静的时候录的视频，光线太暗开了个手电筒
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `影视剪辑`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `日常`
 
 ## 相关热点
 
@@ -26,73 +26,73 @@
 ## 站内推荐
 
 - [【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
-- [考研时间](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
-- [917吨猪肉跨三省无人拦](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
-- [甲亢哥问何猷君是不是亿万富翁](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
-- [职工医保个人账户资金能买啥](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
+- [水果有霉点削掉还能吃吗](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
+- [济南-1℃冻到怀疑人生 体感堪比-20℃](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
+- [游乐场多名男子隔玻璃亲吻美人鱼](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
+- [男子订婚后因是试管婴儿被退婚](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [你如何看恩德里克公开打脸穆里尼奥，称想离开皇马，争取更多出场时间，这是彻底决裂的意思吗？](http://www.daogukj.com/8025131)
-- [武汉暴雪之后又暴雪会再刷新纪录吗](http://www.daogukj.com/1259810)
-- [《你看我像啥》](http://www.daogukj.com/3123281)
-- [日本北海道7.2级地震](http://www.movie.hkepx.cn/movie/0347416.htm)
-- [考研时间](http://www.daogukj.com/mojqmowq/)
-- [博主举报货车闯红灯、遮号牌，被交警质问“你以为你这样很正义吗”，当地回应：已对货车处罚并记分，将依纪依规对当事民警进行问责（编辑：卓光）](http://www.movie.hkepx.cn/movie/8583613.htm)
-- [八旬母亲寒夜陪50岁儿子摆摊洗车](http://www.movie.hkepx.cn/movie/7389207.htm)
-- [网友投诉学校要求教师1天打4次卡](http://www.movie.hkepx.cn/movie/7310795.htm)
-- [李嘉诚北京最后一个楼盘促销冲量](http://www.daogukj.com/7749326)
-- [职工医保个人账户资金能买啥](http://www.daogukj.com/4323075)
-- [梁杰财葬礼](http://www.movie.hkepx.cn/movie/9488458.htm)
-- [如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？](http://www.movie.hkepx.cn/movie/2374212.htm)
-- [黄子韬徐艺洋儿子长这么高了](http://www.play.hengshemaoyi.cn/kongbu/6947357.htm)
-- [互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林](http://www.play.hengshemaoyi.cn/kongbu/2337845.htm)
-- [孔刘宋慧乔新剧半裸镜头](http://www.play.hengshemaoyi.cn/kongbu/1751815.htm)
-- [何猷君甲亢哥因C罗相互攀比](http://www.movie.hkepx.cn/movie/6531033.htm)
-- [南方冷得入心入肺](http://www.daogukj.com/spbreewj/)
-- [兄弟，这次是真的没办法了......](http://www.daogukj.com/gopjchhj/)
-- [刘宇宁回丹东哭了](http://www.movie.hkepx.cn/xiju/5337621.htm)
-- [5年初恋死在30分钟视频里](http://www.daogukj.com/niwgdgqs/)
-- [《我家闹人了》](http://www.daogukj.com/nhoydtix/)
-- [新一代梅赛德斯-奔驰S级轿车正式上市](http://www.movie.hkepx.cn/xiju/9013758.htm)
-- [《复联5》剧透点评！漫威的绝望！哈哈！](http://www.daogukj.com/8222516)
-- [明年5000万部新手机用二手内存](http://www.daogukj.com/2198681)
-- [谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？](http://www.daogukj.com/qjzpvrwa/)
-- [普京与泽连斯基做出罕见政治表态](http://www.movie.hkepx.cn/xiju/3667958.htm)
-- [不建议贴“私密贴”泡温泉](http://www.play.hengshemaoyi.cn/kongbu/4406276.htm)
-- [日本7.2级强震画面：监控镜头明显晃动](http://www.movie.hkepx.cn/xiju/0423343.htm)
-- [星星人成为羊年春晚吉祥物，怎样看待潮玩 IP 与春晚的结合？从商业角度看对泡泡玛特意味着什么？](http://www.movie.hkepx.cn/xiju/6831166.htm)
-- [suk 青稚白小纯](http://www.movie.hkepx.cn/xiju/7701717.htm)
-- [莎拉遭罢免后首次公开现身](http://www.play.hengshemaoyi.cn/kongbu/6449928.htm)
-- [如果凡人修仙传动画选择停更，从177集开始完全贴合原著来重做，甚至放弃之前动画原创的内容，会更好吗？](http://www.movie.hkepx.cn/xiju/8472152.htm)
-- [伪人能不能上电梯得看我心情](http://www.daogukj.com/5336794)
-- [我的角色【原神旅途正长 × bilibilionly】](http://www.daogukj.com/6170092)
-- [如果世界上的热武器全部消失，只能用冷兵器对抗，中国会是第一能打的吗？](http://www.play.hengshemaoyi.cn/kongbu/3423964.htm)
-- [如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？](http://www.daogukj.com/3387155)
-- [在外裤里穿宽松的裤子才会暖和](http://www.movie.hkepx.cn/xiju/5963440.htm)
-- [网贷坦白金额只有实际十分之一](http://www.daogukj.com/9693904)
-- [胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】](http://www.movie.hkepx.cn/movie/9348798.htm)
-- [石破茂嘲讽高市早苗又站最后一排](http://www.play.hengshemaoyi.cn/kongbu/4289735.htm)
-- [一口气跳完2026年热门舞蹈！](http://www.play.hengshemaoyi.cn/xiju/8095324.htm)
-- [男子上厕所突发主动脉夹层](http://www.movie.hkepx.cn/movie/1705456.htm)
-- [冬天开空调 高温冲刺低温维持](http://www.play.hengshemaoyi.cn/xiju/6591875.htm)
-- [外交部回应卢卡申科涉华表态](http://www.movie.hkepx.cn/xiju/4301515.htm)
-- [甲亢哥问何猷君是不是亿万富翁](http://www.play.hengshemaoyi.cn/xiju/0425611.htm)
-- [为何越来越多老师不愿当班主任](http://www.play.hengshemaoyi.cn/kongbu/4452423.htm)
-- [【深渊的呼唤Ⅹ】宣传视频——《狱城狂欢-Chrome Rebellion》首发： —— “你，对就是你！你对周遭感到憎恶吗？”](http://www.play.hengshemaoyi.cn/xiju/1495833.htm)
-- [杜特尔特狱中哀叹：那可是我的女儿](http://www.movie.hkepx.cn/xiju/7431738.htm)
+- [谷歌发布新模型Gemini Helium](http://www.daogukj.com/8025131)
+- [苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随](http://www.daogukj.com/1259810)
+- [2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？](http://www.daogukj.com/3123281)
+- [外交部连发4个严重](http://www.movie.hkepx.cn/movie/0347416.htm)
+- [水果有霉点削掉还能吃吗](http://www.daogukj.com/mojqmowq/)
+- [日本7.2级强震：监控镜头明显晃动](http://www.movie.hkepx.cn/movie/8583613.htm)
+- [Creme 官宣加盟 JDG，如何评价他在 TES 时期的整体表现？你对他的未来有哪些期待？](http://www.movie.hkepx.cn/movie/7389207.htm)
+- [膀胱癌 mRNA 疫苗早期分析「令人鼓舞」，Moderna盘前大涨约42%，未来会有更多癌症疫苗吗？](http://www.movie.hkepx.cn/movie/7310795.htm)
+- [脑梗早期症状易被当成颈椎病](http://www.daogukj.com/7749326)
+- [男子订婚后因是试管婴儿被退婚](http://www.daogukj.com/4323075)
+- [胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】](http://www.movie.hkepx.cn/movie/9488458.htm)
+- [三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？](http://www.movie.hkepx.cn/movie/2374212.htm)
+- [【微电影】星河外卖员：智械危机](http://www.play.hengshemaoyi.cn/kongbu/6947357.htm)
+- [明明律师已经很难了，为什么有这么多的中年人义无反顾地投身法考？](http://www.play.hengshemaoyi.cn/kongbu/2337845.htm)
+- [花洒长期不清洁 当心洗出肺感染](http://www.play.hengshemaoyi.cn/kongbu/1751815.htm)
+- [章莹颖父亲怒问凶手凭什么活着](http://www.movie.hkepx.cn/movie/6531033.htm)
+- [江淮：召回25321辆尊界汽车](http://www.daogukj.com/spbreewj/)
+- [自二十世纪以来，物理学最大的失误是什么？](http://www.daogukj.com/gopjchhj/)
+- [尊界刹车结构强度设计问题导致断裂](http://www.movie.hkepx.cn/xiju/5337621.htm)
+- [多地鼓励休一周休2.5天](http://www.daogukj.com/niwgdgqs/)
+- [《你看我像啥》](http://www.daogukj.com/nhoydtix/)
+- [曝短剧演员赵早儿死因](http://www.movie.hkepx.cn/xiju/9013758.htm)
+- [本溪市委书记王永威当选辽宁省委常委](http://www.daogukj.com/8222516)
+- [一口气跳完2026年热门舞蹈！](http://www.daogukj.com/2198681)
+- [“成都简阳茶楼伤人案致9死”不实](http://www.daogukj.com/qjzpvrwa/)
+- [石破茂嘲讽高市早苗又站最后一排](http://www.movie.hkepx.cn/xiju/3667958.htm)
+- [《我家闹人了》](http://www.play.hengshemaoyi.cn/kongbu/4406276.htm)
+- [杜特尔特狱中哀叹：那可是我的女儿](http://www.movie.hkepx.cn/xiju/0423343.htm)
+- [刘德华朱丽倩油画婚纱照](http://www.movie.hkepx.cn/xiju/6831166.htm)
+- [博主举报货车闯红灯、遮号牌，被交警质问“你以为你这样很正义吗”，当地回应：已对货车处罚并记分，将依纪依规对当事民警进行问责（编辑：卓光）](http://www.movie.hkepx.cn/xiju/7701717.htm)
+- [不建议贴“私密贴”泡温泉](http://www.play.hengshemaoyi.cn/kongbu/6449928.htm)
+- [特朗普威胁从韩撤军 誓言要见金正恩](http://www.movie.hkepx.cn/xiju/8472152.htm)
+- [章莹颖遇害近10年连根头发都找不到](http://www.daogukj.com/5336794)
+- [如何评价四川一高校学生网购21套演出服，比赛穿过后以「尺码没选对」等为由集体退货？](http://www.daogukj.com/6170092)
+- [日本北海道7.2级地震](http://www.play.hengshemaoyi.cn/kongbu/3423964.htm)
+- [南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？](http://www.daogukj.com/3387155)
+- [尊界V800召回](http://www.movie.hkepx.cn/xiju/5963440.htm)
+- [聚众银乱？荣梓杉涉嫌强奸罪被刑拘！从朱朝阳到荣某某，荣梓杉经历了什么？](http://www.daogukj.com/9693904)
+- [如何评价《复仇者联盟5》上映首日，国内上百万人退票，大盘退票率16%？这个比例在院线里属于什么水平？](http://www.movie.hkepx.cn/movie/9348798.htm)
+- [刘德华与妻子低调同框十指紧扣](http://www.play.hengshemaoyi.cn/kongbu/4289735.htm)
+- [大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？](http://www.play.hengshemaoyi.cn/xiju/8095324.htm)
+- [李勒优回大连是因为开了拼豆店](http://www.movie.hkepx.cn/movie/1705456.htm)
+- [接下来便是众神的反攻时间!](http://www.play.hengshemaoyi.cn/xiju/6591875.htm)
+- [大多数985高校已本研倒挂](http://www.movie.hkepx.cn/xiju/4301515.htm)
+- [游乐场多名男子隔玻璃亲吻美人鱼](http://www.play.hengshemaoyi.cn/xiju/0425611.htm)
+- [央视披露尊界V800调查细节](http://www.play.hengshemaoyi.cn/kongbu/4452423.htm)
+- [承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】](http://www.play.hengshemaoyi.cn/xiju/1495833.htm)
+- [考研](http://www.movie.hkepx.cn/xiju/7431738.htm)
 - [中国三农成绩单来了](http://www.daogukj.com/pmdpqyts/)
-- [贝森特称：未来比H200更先进芯片或卖给中国，英伟达涨近12%，大空头伯里已买英伟达看涨期权，怎么看？](http://www.movie.hkepx.cn/movie/5542629.htm)
+- [如果《复联5》按原计划拍成康之王朝，观感会不会好很多？因演员风波舍弃征服者康主线，对MCU影响有多大？](http://www.movie.hkepx.cn/movie/5542629.htm)
 
 </details>
 
 ## 原始来源
 
-- [苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随](https://b23.tv/BV1oxmZz4EPL)
+- [“雨爱，但是冻雨”](https://b23.tv/BV1kcUvzuEuW)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 98a974e832c82ee3ccc8 -->
+<!-- content-fingerprint: 5d524392fd9f8d11a8c1 -->
