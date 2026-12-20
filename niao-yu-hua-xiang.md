@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？
+# 扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】
 
-> 来源：知乎热榜 · 排名：第 3 位 · 热度：183 万热度 · 分类：问答 · 更新：2026-12-20T10:24:08+08:00
+> 来源：哔哩哔哩热门 · 排名：第 3 位 · 热度：1557888 · 分类：日常 · 更新：2026-12-20T16:41:29+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？”位列第 3 位，公开热度指标为 183 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】”位列第 3 位，公开热度指标为 1557888，榜单分类为“日常”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近日，军队采购网发布对中国移动通信集团设计院有限公司（以下简称“中国移动设计院”）的暂停处理公告。 公告显示，中国移动设计院主要违规行为为“围标串标”，此次处理由网络空间部队采购管理部门作出，暂停处理生效范围为全军。 军队采购网公告截图 根据公告，自12月16日起，中国移动设计院被暂停参加全军物资、工程及服务采购活动的资格。 同时，此次处理还涉及中国移动设计院法定代表人孙卫东和授权代表何鹏。暂停期间，两人控股或管理的其他企业也被暂停参加上述范围内的军队采购活动，何鹏则不得代理其他供应商参加相关采购活动。 不过，公告并未披露此次围标串标涉及的具体采购项目、
+来源公开摘要显示：-
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `日常`
 
 ## 相关热点
 
-- [【独家】《凡人修仙传之慕兰之战》第29集【总第205集】](shan-qing-shui-xiu.md)
-- [美的已经不是原来的美的了](feng-he-ri-li.md)
-- [特朗普直接表态台湾属于中国](chun-nuan-hua-kai.md)
-- [河南爱发钱老板称退休后把企业分员工](qiu-gao-qi-shuang.md)
+- [立春除夕春节连一块 专家：不罕见](shan-qing-shui-xiu.md)
+- [横店暴雪必出爆剧](feng-he-ri-li.md)
+- [脑瘫女孩被帅小伙倒追已结婚怀孕](chun-nuan-hua-kai.md)
+- [如何评价小罗伯特·唐尼在《复仇者联盟 5》中饰演的毁灭博士？](qiu-gao-qi-shuang.md)
 
 ## 站内推荐
 
-- [如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
-- [如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
-- [2026年全球总决赛LPL纪录片《风起今朝》](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
-- [当年看熊出没只顾着笑，根本没看懂熊大的布局](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
-- [酒鬼女神OP｜但是纯手绘亿帧版 【bilibilionly同人扶持计划】](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
+- [如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
+- [在宿舍举办了一场校运会！](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
+- [白岩松评“声称捐百万实际捐0.1元”](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
+- [唐艺昕被礼服勒到缺氧](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
+- [田曦薇 李一桐](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [男友和异性抖音养火花该分吗](http://www.play.hengshemaoyi.cn/xiju/7939856.htm)
-- [日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？](http://www.movie.hkepx.cn/movie/8731945.htm)
-- [美的已经不是原来的美的了](http://www.movie.hkepx.cn/movie/4764256.htm)
-- [重温解放军进驻澳门珍贵瞬间](http://www.daogukj.com/8743466)
-- [《东方体育日报》称国足非赛时集训只会起反向作用，该观点是否合理？](http://www.daogukj.com/6087099)
-- [《兰香如故》一晚拿了8个奖](http://www.daogukj.com/8759192)
-- [中国以自身发展为世界提供新机遇](http://www.daogukj.com/nzlnmzmb/)
-- [为世界经济开辟更广阔的发展空间](http://www.daogukj.com/6882941)
-- [-30°C中俄边境，东北人vs俄罗斯人，没想到倒霉的是我...](http://www.movie.hkepx.cn/xiju/3979842.htm)
-- [一把提前准备的伞，为什么比一束花更让人心动？](http://www.daogukj.com/9154473)
-- [“004型航母”会成为全球史上最大战舰吗？](http://www.daogukj.com/4411404)
-- [日本再开历史倒车](http://www.play.hengshemaoyi.cn/kongbu/9907575.htm)
-- [巡演，提瓦特！！【原神旅途正长 × bilibilionly】](http://www.movie.hkepx.cn/xiju/1394476.htm)
-- [为什么刘德华始终在香港娱乐圈中心](http://www.play.hengshemaoyi.cn/xiju/6043549.htm)
-- [清华博士用AI攻破数学难题为何被封号](http://www.movie.hkepx.cn/xiju/5584435.htm)
-- [史泰龙称成名后母亲希望他立即死去](http://www.daogukj.com/aztauuey/)
-- [蔚来车主家宴露露过期一年多](http://www.daogukj.com/7343685)
-- [正常咖啡杯到姚明手里秒变mini杯](http://www.daogukj.com/dhbposmt/)
-- [多地鼓励一周休2.5天](http://www.daogukj.com/1538095)
-- [朋友圈只敢晒“二级快乐”](http://www.daogukj.com/uznikqxj/)
-- [朋友说，他在MC复刻了《Call Your name》](http://www.daogukj.com/5158126)
-- [酒鬼女神OP｜但是纯手绘亿帧版 【bilibilionly同人扶持计划】](http://www.daogukj.com/3616935)
-- [金价震荡下跌](http://www.daogukj.com/pfvjuanz/)
-- [好声音学员伍佳丽离世](http://www.play.hengshemaoyi.cn/xiju/1765525.htm)
-- [用胳膊测试椰子蟹夹力，手差点被夹断 #趣味实验](http://www.play.hengshemaoyi.cn/xiju/1028913.htm)
-- [又一位《中国好声音》歌手去世年仅40岁](http://www.play.hengshemaoyi.cn/kongbu/9597897.htm)
-- [刘德华14岁女儿现身演唱会](http://www.daogukj.com/asaygxgb/)
-- [台舆论称特朗普提中国台湾并非口误](http://www.daogukj.com/zxvfwrkb/)
-- [李斌穿妻子旗下服饰出席活动](http://www.movie.hkepx.cn/movie/3376392.htm)
-- [结局！假如每过一天，你家附近就会出现一只怪物，第二十天](http://www.daogukj.com/7717389)
-- [中央巡查组反馈情况 山西省省长表态](http://www.daogukj.com/9746581)
-- [二手车市场彻底崩盘了吗](http://www.play.hengshemaoyi.cn/kongbu/3805416.htm)
-- [当年看熊出没只顾着笑，根本没看懂熊大的布局](http://www.movie.hkepx.cn/movie/2941603.htm)
-- [为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？](http://www.play.hengshemaoyi.cn/kongbu/4456288.htm)
-- [中央考核巡查组暗访江苏](http://www.daogukj.com/7650204)
-- [白小纯输了粉丝群发言](http://www.play.hengshemaoyi.cn/kongbu/6291013.htm)
-- [纯稚](http://www.movie.hkepx.cn/movie/6466714.htm)
-- [父亲私下写保证书阻止女儿离婚](http://www.daogukj.com/0995452)
-- [不通关……就永远无法逃离这场噩梦……](http://www.play.hengshemaoyi.cn/xiju/2763232.htm)
-- [吴宜泽晋级苏格兰赛决赛](http://www.movie.hkepx.cn/movie/6120330.htm)
-- [为什么学校只教going to，而口语中从来都是gonna？](http://www.daogukj.com/fivnrrsp/)
-- [如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？](http://www.play.hengshemaoyi.cn/kongbu/2704703.htm)
-- [曼城门将超级巨大离谱失误](http://www.daogukj.com/hldbetht/)
-- [檀健次演唱会二巡官宣](http://www.movie.hkepx.cn/xiju/7779879.htm)
-- [博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？](http://www.daogukj.com/phqakpps/)
-- [罗素兄弟直言《复联 5》不是打安全牌的电影，上映前已清楚哪里会有争议，并深思熟虑过，怎样看待这一表态？](http://www.play.hengshemaoyi.cn/kongbu/8729010.htm)
-- [广东室友第一次见到大雪不愿进屋](http://www.daogukj.com/adpyviat/)
-- [“三农”发展新图景](http://www.movie.hkepx.cn/xiju/4573677.htm)
-- [新聊斋朱尔旦换心后嫌弃妻子](http://www.daogukj.com/1571628)
-- [钟丽缇冻得全程捂着肚子](http://www.daogukj.com/9492876)
+- [导演曹盾回应90岁焦晃再演乾隆](http://www.play.hengshemaoyi.cn/xiju/7939856.htm)
+- [女子坐绿皮车劝阻吸烟被列车长驳回](http://www.movie.hkepx.cn/movie/8731945.htm)
+- [横店暴雪必出爆剧](http://www.movie.hkepx.cn/movie/4764256.htm)
+- [台舆论称特朗普提中国台湾并非口误](http://www.daogukj.com/8743466)
+- [今天重温七子之歌](http://www.daogukj.com/6087099)
+- [念不雅ID是在消耗职业身份公信力](http://www.daogukj.com/8759192)
+- [一组数据读懂经济脉动新活力](http://www.daogukj.com/nzlnmzmb/)
+- [全球农产品出口商青睐中国大市场](http://www.daogukj.com/6882941)
+- [日本人做的中日对比图中国多笑脸](http://www.movie.hkepx.cn/xiju/3979842.htm)
+- [这些食品吃得多衰老快、死亡风险升高](http://www.daogukj.com/9154473)
+- [天越冷越好吃 这些南方水果正应季](http://www.daogukj.com/4411404)
+- [蔚来车主家宴露露过期一年多](http://www.play.hengshemaoyi.cn/kongbu/9907575.htm)
+- [男子将烟气吹进瓶中11天瓶内挂满油垢](http://www.movie.hkepx.cn/xiju/1394476.htm)
+- [郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？](http://www.play.hengshemaoyi.cn/xiju/6043549.htm)
+- [自媒体称胖东来新乡旧址租金降到 400 万仍无人整体承租，还有盘活机会吗？](http://www.movie.hkepx.cn/xiju/5584435.htm)
+- [如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？](http://www.daogukj.com/aztauuey/)
+- [马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】](http://www.daogukj.com/7343685)
+- [为什么王力宏这种六边形战士都会在婚恋上翻车？](http://www.daogukj.com/dhbposmt/)
+- [张雪建议董路跟孙继海带队踢一场，称谁赢给谁赞助 1000 万，你们觉得孙继海敢应战吗？](http://www.daogukj.com/1538095)
+- [地方政府隐性债务于2028年底前清零](http://www.daogukj.com/uznikqxj/)
+- [赵今麦宋威龙走红毯下雪了](http://www.daogukj.com/5158126)
+- [田曦薇 李一桐](http://www.daogukj.com/3616935)
+- [A股行情展望：向上突破概率偏大](http://www.daogukj.com/pfvjuanz/)
+- [官方辟谣“长葛市要划给郑州”](http://www.play.hengshemaoyi.cn/xiju/1765525.htm)
+- [36岁文科状元称空气有毒食物有害](http://www.play.hengshemaoyi.cn/xiju/1028913.htm)
+- [Ming加入WBG](http://www.play.hengshemaoyi.cn/kongbu/9597897.htm)
+- [宫百万主人连夜回国](http://www.daogukj.com/asaygxgb/)
+- [挣2.7亿发1.8亿老板：我来了就发钱](http://www.daogukj.com/zxvfwrkb/)
+- [我们拍到了蓝鲸！](http://www.movie.hkepx.cn/movie/3376392.htm)
+- [“长葛市要划给郑州”系谣言](http://www.daogukj.com/7717389)
+- [上海市出租汽车新规今起正式实施](http://www.daogukj.com/9746581)
+- [“河南最爱发钱老板”回应避税质疑](http://www.play.hengshemaoyi.cn/kongbu/3805416.htm)
+- [唐艺昕被礼服勒到缺氧](http://www.movie.hkepx.cn/movie/2941603.htm)
+- [考研数学](http://www.play.hengshemaoyi.cn/kongbu/4456288.htm)
+- [真的，白银之城，我和解了](http://www.daogukj.com/7650204)
+- [国内电影圈是不是已经迎来它的“雅达利大崩溃”了？](http://www.play.hengshemaoyi.cn/kongbu/6291013.htm)
+- [为什么“穷”字是穴宝盖加个力，而“富”字下面有一个口加一个田？](http://www.movie.hkepx.cn/movie/6466714.htm)
+- [管乐吃东西时碰到刘浩存](http://www.daogukj.com/0995452)
+- [中航工业亮出隐身战机新方案有何意义](http://www.play.hengshemaoyi.cn/xiju/2763232.htm)
+- [当年看熊出没只顾着笑，根本没看懂熊大的布局](http://www.movie.hkepx.cn/movie/6120330.htm)
+- [初一男生不想上学被爸爸带出海打渔](http://www.daogukj.com/fivnrrsp/)
+- [在宿舍举办了一场校运会！](http://www.play.hengshemaoyi.cn/kongbu/2704703.htm)
+- [单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？](http://www.daogukj.com/hldbetht/)
+- [字节 CEO 称视频生成的 tokens 消耗仅占 1.4%，这种算力分配逻辑有哪些参考价值？](http://www.movie.hkepx.cn/xiju/7779879.htm)
+- [结局！假如每过一天，你家附近就会出现一只怪物，第二十天](http://www.daogukj.com/phqakpps/)
+- [2026年全球总决赛LPL纪录片《风起今朝》](http://www.play.hengshemaoyi.cn/kongbu/8729010.htm)
+- [妖怪自来也PV及技能初探 | 豪杰物语 妖世新篇](http://www.daogukj.com/adpyviat/)
+- [如何看待甘肃省博物馆“马踏飞燕”将被国博借走半年？](http://www.movie.hkepx.cn/xiju/4573677.htm)
+- [专家说立春除夕春节连一起不罕见](http://www.daogukj.com/1571628)
+- [刘德华演唱会女儿现身捧场](http://www.daogukj.com/9492876)
 
 </details>
 
 ## 原始来源
 
-- [中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？](https://www.zhihu.com/question/2117254698457744552)
+- [扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】](https://b23.tv/BV1ovUBzkEGa)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: eb8aaabc542ba09228c0 -->
+<!-- content-fingerprint: 75f5c4fbdcf28444f8a7 -->
