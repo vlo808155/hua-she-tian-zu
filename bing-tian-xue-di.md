@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 【独家】《三体短篇集：平行之境》第1集 一天【12月国创】
+# 上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？
 
-> 来源：哔哩哔哩热门 · 排名：第 4 位 · 热度：615541 · 分类：国产动画 · 更新：2026-12-23T14:43:07+08:00
+> 来源：知乎热榜 · 排名：第 4 位 · 热度：297 万热度 · 分类：问答 · 更新：2026-12-23T22:25:58+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“【独家】《三体短篇集：平行之境》第1集 一天【12月国创】”位列第 4 位，公开热度指标为 615541，榜单分类为“国产动画”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？”位列第 4 位，公开热度指标为 297 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：在普通的一天，发生了一些不普通的大事...
+来源公开摘要显示：《上海市出租汽车条例》自12月20日起施行。一出租车司机发布视频称，“单子响个不停，连上厕所的功夫都没有。一天上班12个小时，跑了近800块钱，好好干的话，一天1000块钱打底，有跑商务车的，一天都1500-2000。” 12月21日，记者联系上发布者司先生。他称，自己既跑出租车，也跑网约车。“周末整体单量都变多了，我来上海6年，第一次遇到单子这么多的情况。”https://mp.weixin.qq.com/s/X1XxV1aB_szhOwigYG5ZaQ
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `国产动画`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [徐刘蔚被“双开” 曾“硬刚”王健林](ri-xin-yue-yi.md)
-- [数学家王虹再获国际大奖](hua-she-tian-zu.md)
-- [陌生人凌晨从床上抬走女子送戒瘾机构](yi-xin-yi-yi.md)
-- [美芯片封锁对中国影响越来越小](san-xin-er-yi.md)
+- [【独家】《三体短篇集：平行之境》第1集 一天【12月国创】](ri-xin-yue-yi.md)
+- [多地延长职工医保最低缴费年限](hua-she-tian-zu.md)
+- [白小纯内场](yi-xin-yi-yi.md)
+- [美国对华芯片禁令日本为何反对](san-xin-er-yi.md)
 
 ## 站内推荐
 
-- [如何评价莫言将其作品《檀香刑》更名为《甲乙丙丁》？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/jiu-niu-yi-mao.md)
-- [印度还有地位吗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wan-bi-gui-zhao.md)
-- [【时间系巅峰对决】DIO×神父 VS 迪亚波罗×吉良吉影](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/jing-gong-zhi-niao.md)
-- [如果异种病毒入侵世界，十二星座决定你的专属变身 第一期 （中）](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wen-gu-zhi-xin.md)
-- [中国人的火锅基因藏在这件青铜器里](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/du-ju-hui-yan.md)
+- [如何看待耿同学最新视频说：生物学这门学科，AI来了也得造假，且具备博士“造假”水平？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/jiu-niu-yi-mao.md)
+- [八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wan-bi-gui-zhao.md)
+- [Deepseek V4.1-Flash-1214好用吗？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/jing-gong-zhi-niao.md)
+- [尊界调查结果发布，对中国汽车行业造成了多大损失？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wen-gu-zhi-xin.md)
+- [如何评价美国国会通过《2026 年出口管制现代化法案》，会带来什么影响？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/du-ju-hui-yan.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [广东正体验白切鸡式天气](http://www.movie.hkepx.cn/movie/4471620.htm)
-- [美芯片封锁对中国影响越来越小](http://www.daogukj.com/xebdfgux/)
-- [白小纯破亿](http://www.play.hengshemaoyi.cn/xiju/1911676.htm)
-- [悟吉塔VS贝吉特！超长版！耗费8000元！这才是龙珠该有的打戏！夯爆了！【bilibilionly同人扶持计划】](http://www.movie.hkepx.cn/xiju/5621807.htm)
-- [自然界是否存在捕食者被被捕食者反杀的案例？](http://www.daogukj.com/dzktieeu/)
-- [如何看待耿同学最新视频说：生物学这门学科，AI来了也得造假，且具备博士“造假”水平？](http://www.play.hengshemaoyi.cn/xiju/3469045.htm)
-- [京东集团宣布向追觅科技注资，双方能从这笔交易中得到什么？](http://www.movie.hkepx.cn/movie/4977487.htm)
-- [英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？](http://www.movie.hkepx.cn/xiju/7776753.htm)
-- [王安宇被那英公开处刑](http://www.daogukj.com/0771353)
-- [朱之文的较真与退让](http://www.play.hengshemaoyi.cn/xiju/4433068.htm)
-- [为什么遍地都是同一句文旅文案](http://www.movie.hkepx.cn/xiju/1266622.htm)
-- [徐刘蔚被“双开” 曾“硬刚”王健林](http://www.daogukj.com/bnubczgn/)
-- [一乘客乘坐绿皮火车时，发现车厢连接处有人吸烟，上前劝阻被列车长驳回「连接处允许吸烟」，大家有什么看法？](http://www.play.hengshemaoyi.cn/kongbu/5539982.htm)
-- [美国国会通过《2026 年出口管制现代化法案》，意味着什么？](http://www.movie.hkepx.cn/xiju/3833912.htm)
-- [孩子不满1岁蔡磊确诊渐冻症](http://www.daogukj.com/qygzdgwj/)
-- [为啥小孩会被叫做「吞金巨兽」「行走的碎钞机」？](http://www.movie.hkepx.cn/movie/3609280.htm)
-- [国台办回应台南设安倍铜像](http://www.play.hengshemaoyi.cn/kongbu/8118375.htm)
-- [汽车新国标：关键功能保留实体操纵件](http://www.daogukj.com/dxagawao/)
-- [刘强东为何救俞浩于水火](http://www.daogukj.com/qdpevqqj/)
-- [蔡磊确诊初期尝试肚扣大缸疗法](http://www.play.hengshemaoyi.cn/kongbu/6108459.htm)
-- [2026，重新认识一下自己：你的知乎个人年度报告里藏着哪些关键词、反差和难忘数据？](http://www.daogukj.com/tpbetyah/)
-- [如何评价莫言将其作品《檀香刑》更名为《甲乙丙丁》？](http://www.play.hengshemaoyi.cn/xiju/1842892.htm)
-- [尚气：我刚加入复联没多久，我已经发现三个问题了](http://www.movie.hkepx.cn/xiju/3442051.htm)
-- [何同学：跟我一起体验未来科技](http://www.movie.hkepx.cn/xiju/4635137.htm)
-- [好莱坞传奇克林特·伊斯特伍德去世](http://www.play.hengshemaoyi.cn/xiju/1792014.htm)
-- [印度还有地位吗？](http://www.play.hengshemaoyi.cn/kongbu/3833044.htm)
-- [悲催历史人物志——安徒生](http://www.daogukj.com/eqtbqajy/)
-- [刘德华的《恭喜发财》每年都能流行，本质原因是什么？](http://www.movie.hkepx.cn/movie/5314158.htm)
-- [春晚小品“机器人包饺子”](http://www.movie.hkepx.cn/movie/1796986.htm)
-- [老人被送医女儿才知其花380万做美容](http://www.daogukj.com/yldwicuv/)
-- [喜人奇妙夜3](http://www.movie.hkepx.cn/xiju/1923731.htm)
-- [武契奇：下一个被抓的就是我](http://www.movie.hkepx.cn/xiju/5823393.htm)
-- [数学家王虹再获国际大奖](http://www.daogukj.com/2626307)
-- [胡先煦在那英面前唱歌害羞了](http://www.movie.hkepx.cn/xiju/9508117.htm)
-- [如何看待人大高瓴「AI 天才」董冠t(卡比)多篇论文涉嫌造假？](http://www.movie.hkepx.cn/xiju/9262898.htm)
-- [老中，你终于觉醒系统了！](http://www.daogukj.com/tqdltahc/)
-- [奏星还没找到整合包吗，奏星其实已经燃尽了](http://www.movie.hkepx.cn/xiju/9646924.htm)
-- [宫百万主人否认「畏罪潜逃」，称「回来只是为了更好的应诉，回国期间所有动物均有人照顾」，这说法可信吗？](http://www.daogukj.com/1624901)
-- [吴京妻子谢楠发文后秒删](http://www.movie.hkepx.cn/movie/6632805.htm)
-- [多喝水是养肾还是伤肾](http://www.play.hengshemaoyi.cn/kongbu/9880708.htm)
-- [郑钦文：不想巅峰期只有一年](http://www.daogukj.com/5122805)
-- [上课吃馒头被停学1个月？多方回应](http://www.movie.hkepx.cn/movie/7942093.htm)
-- [为什么中国人能占据着世界最好的一块土地？](http://www.play.hengshemaoyi.cn/kongbu/5815633.htm)
-- [我妈结婚那天【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/3202624.htm)
-- [黄轩刘浩存二搭演夫妻](http://www.daogukj.com/hdlfcclx/)
-- [31岁女子被送戒瘾机构遭17名教官殴打](http://www.daogukj.com/1703206)
-- [3名男子编造中金公司谣言被罚](http://www.daogukj.com/1803044)
-- [《反向入侵》第一集](http://www.daogukj.com/3520679)
-- [【时间系巅峰对决】DIO×神父 VS 迪亚波罗×吉良吉影](http://www.movie.hkepx.cn/xiju/3318389.htm)
-- [李乃文批评演员不对词戳中了谁](http://www.play.hengshemaoyi.cn/xiju/7849025.htm)
+- [如何评价2027广州零模语文作文题目：「马车制造专业」毕业那天，汽车已经发明出来了？](http://www.movie.hkepx.cn/movie/4471620.htm)
+- [美国对华芯片禁令日本为何反对](http://www.daogukj.com/xebdfgux/)
+- [广东一男子蹲守3个晚上钓起1米长怪鱼](http://www.play.hengshemaoyi.cn/xiju/1911676.htm)
+- [英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？](http://www.movie.hkepx.cn/xiju/5621807.htm)
+- [1950年的长津湖为什么那么冷](http://www.daogukj.com/dzktieeu/)
+- [外籍航天员从空间站带回甘薯叶薄荷叶](http://www.play.hengshemaoyi.cn/xiju/3469045.htm)
+- [“共智求真”较真工作坊在京举行](http://www.movie.hkepx.cn/movie/4977487.htm)
+- [东北小伙冬至坐风中也要吃饺子](http://www.movie.hkepx.cn/xiju/7776753.htm)
+- [计时器游戏之时间感知盲猜比赛！](http://www.daogukj.com/0771353)
+- [DeepSeek开到1000万招人](http://www.play.hengshemaoyi.cn/xiju/4433068.htm)
+- [电影里的菜都是真的吗？国宴大厨点评美食电影](http://www.movie.hkepx.cn/xiju/1266622.htm)
+- [【独家】《三体短篇集：平行之境》第1集 一天【12月国创】](http://www.daogukj.com/bnubczgn/)
+- [巴基斯坦航天员：太空梦想没有国界](http://www.play.hengshemaoyi.cn/kongbu/5539982.htm)
+- [董明珠现身西安](http://www.movie.hkepx.cn/xiju/3833912.htm)
+- [上海：打车改革阵痛期不便请谅解](http://www.daogukj.com/qygzdgwj/)
+- [我国绿色优质农产品供给能力稳步提高](http://www.movie.hkepx.cn/movie/3609280.htm)
+- [微博时尚盛典内场](http://www.play.hengshemaoyi.cn/kongbu/8118375.htm)
+- [根本没有这样的复联😭【复联5平行宇宙】](http://www.daogukj.com/dxagawao/)
+- [蒯曼全锦赛女单夺冠](http://www.daogukj.com/qdpevqqj/)
+- [2026年终盘点](http://www.play.hengshemaoyi.cn/kongbu/6108459.htm)
+- [副局长退休后“领薪”120万](http://www.daogukj.com/tpbetyah/)
+- [如何看待耿同学最新视频说：生物学这门学科，AI来了也得造假，且具备博士“造假”水平？](http://www.play.hengshemaoyi.cn/xiju/1842892.htm)
+- [董卓进京时只带了三千人，为什么满朝文武没人敢站出来反抗？](http://www.movie.hkepx.cn/xiju/3442051.htm)
+- [在宿舍举办了一场校运会！](http://www.movie.hkepx.cn/xiju/4635137.htm)
+- [如果异种病毒入侵世界，十二星座决定你的专属变身 第一期 （中）](http://www.play.hengshemaoyi.cn/xiju/1792014.htm)
+- [八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？](http://www.play.hengshemaoyi.cn/kongbu/3833044.htm)
+- [张萌回应整容传闻](http://www.daogukj.com/eqtbqajy/)
+- [A股明天会涨吗](http://www.movie.hkepx.cn/movie/5314158.htm)
+- [三位航天员回地球后首次公开亮相](http://www.movie.hkepx.cn/movie/1796986.htm)
+- [李乃文在暗示谁](http://www.daogukj.com/yldwicuv/)
+- [中国明星侧颜火到海外](http://www.movie.hkepx.cn/xiju/1923731.htm)
+- [李斌谈折叠方向盘：折叠起来干嘛](http://www.movie.hkepx.cn/xiju/5823393.htm)
+- [多地延长职工医保最低缴费年限](http://www.daogukj.com/2626307)
+- [老人39万卖房给儿子6年没收到钱](http://www.movie.hkepx.cn/xiju/9508117.htm)
+- [男子十几年不上班靠妻子和父母养活](http://www.movie.hkepx.cn/xiju/9262898.htm)
+- [如何看待长城汽车魏建军称国产车企在海外打价格战，有的成了「孤儿车」，而欧、日车企坐等国产车把品牌做烂？](http://www.daogukj.com/tqdltahc/)
+- [美国国会通过《2026 年出口管制现代化法案》，意味着什么？](http://www.movie.hkepx.cn/xiju/9646924.htm)
+- [在五常“洗个澡”就算五常大米吗](http://www.daogukj.com/1624901)
+- [丈夫裸辞半年妻子想离婚却离不起](http://www.movie.hkepx.cn/movie/6632805.htm)
+- [妈妈抗癌五年后变成白矮星](http://www.play.hengshemaoyi.cn/kongbu/9880708.htm)
+- [内娱进入大延期时代](http://www.daogukj.com/5122805)
+- [《反向入侵》第一集](http://www.movie.hkepx.cn/movie/7942093.htm)
+- [成都市民捞鱼发现古钱币，官方呼吁捡拾市民主动上交，逾期将依法追究责任，对此，你怎么看？](http://www.play.hengshemaoyi.cn/kongbu/5815633.htm)
+- [中国半导体行业呼吁业界放弃幻想、团结协同发展，当前我国半导体行业发展现状具体如何？](http://www.play.hengshemaoyi.cn/xiju/3202624.htm)
+- [马天宇叫白小纯宝贝疙瘩](http://www.daogukj.com/hdlfcclx/)
+- [刘强东父母亲自为员工煮饺子](http://www.daogukj.com/1703206)
+- [青稚 果盘](http://www.daogukj.com/1803044)
+- [如何看待上海网约车新政第二天，就有大量网约车司机宣称已经解封，恢复接单？](http://www.daogukj.com/3520679)
+- [Deepseek V4.1-Flash-1214好用吗？](http://www.movie.hkepx.cn/xiju/3318389.htm)
+- [韩国新生儿增长创纪录](http://www.play.hengshemaoyi.cn/xiju/7849025.htm)
 
 </details>
 
 ## 原始来源
 
-- [【独家】《三体短篇集：平行之境》第1集 一天【12月国创】](https://b23.tv/BV17fUrz9E6v)
+- [上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？](https://www.zhihu.com/question/2118721138108916437)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 935c4715e76adac9e68d -->
+<!-- content-fingerprint: 261ba6afe15746826daf -->
