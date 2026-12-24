@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 河南矿山老板回应辞退嫌母丑员工，称「从内心鄙视他」，如何看待此事？员工的私德该不该成为企业辞退的理由？
+# 胖东来就卡蓓诺洗发水再发声，称产品没有问题，但不符合胖东来近年选品标准，将追责不实传言，如何看待此事？
 
-> 来源：知乎热榜 · 排名：第 4 位 · 热度：346 万热度 · 分类：问答 · 更新：2026-12-24T14:33:59+08:00
+> 来源：知乎热榜 · 排名：第 4 位 · 热度：320 万热度 · 分类：问答 · 更新：2026-12-24T22:24:40+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“河南矿山老板回应辞退嫌母丑员工，称「从内心鄙视他」，如何看待此事？员工的私德该不该成为企业辞退的理由？”位列第 4 位，公开热度指标为 346 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“胖东来就卡蓓诺洗发水再发声，称产品没有问题，但不符合胖东来近年选品标准，将追责不实传言，如何看待此事？”位列第 4 位，公开热度指标为 320 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：据大象新闻2月20日报道，河南新乡。崔培军回应员工嫌母亲丑不让其参加婚礼，被当场辞退一事：哪有儿子嫌娘丑，我是管得有点宽，我从内心看不起他鄙视他。 据媒体此前报道，7月21日，河南省矿山起重机有限公司启动员工子女暑期专项实习培训，此次培训共招聘了331名学生。 培训启动仪式上，企业创始人、党委书记崔培军动情地向现场学子们讲：“回馈父母，孝敬父母，这是天经地义之事，做人之根本。” 开班第一课，不讲技术，不讲经营，不讲效益，更不讲如何赚钱——只讲一件事：如何做人，如何孝敬父母。一个人若连最基本的孝道都守不住，便不配赢得企业与他人的尊重。 崔培军在培训启动式上
+来源公开摘要显示：12月24日，胖东来发布关于“卡蓓诺洗发水”的说明（二），公布了胖东来近8年来该洗发水的销售金额及毛利率。说明中，胖东来称，即便产品没有问题，如果出现大量顾客不满意的情况，也会安排主动退货机制。说明还表示，将对诬陷胖东来销售假洗发水的行为进行追责。 https://mp.weixin.qq.com/s/iyVjUGQVs7fh_ZGcri1Wfw
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [灭霸开播了【AI整活放映厅】](ri-xin-yue-yi.md)
-- [山西爆炸化工厂曾求助当地警方培训](hua-she-tian-zu.md)
-- [刘强东父母双手冻红给员工煮饺子](yi-xin-yi-yi.md)
-- [山西新绛已撤离2000余人](san-xin-er-yi.md)
+- [【纪录片】人生一串 第四季 08 扬名立万](ri-xin-yue-yi.md)
+- [薛记炒货被韩国人包围了](hua-she-tian-zu.md)
+- [难怪女明星无论多瘦脸都是饱满的](yi-xin-yi-yi.md)
+- [1.5厘米肺结节2年后确诊肺癌](san-xin-er-yi.md)
 
 ## 站内推荐
 
-- [为什么DeepSeek Harness 热门插件DSH Go作者被Github封号？有解决办法吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/jiu-niu-yi-mao.md)
-- [群像的背后是更伟大的群像。](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wan-bi-gui-zhao.md)
-- [【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/jing-gong-zhi-niao.md)
+- [字节跳动23.32亿元上海再拿地，规划建筑面积超10万㎡，字节为何再布局上海？此番大动作释放哪些信号？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/jiu-niu-yi-mao.md)
+- [如何评价孟加拉国官宣采购20架歼-10？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wan-bi-gui-zhao.md)
+- [雷军称手机市场竞争难度远超汽车，厂商市场份额相差无几，为什么手机行业这么卷，但消费者换机欲望越来越小？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/jing-gong-zhi-niao.md)
 - [【独家】《三体短篇集：平行之境》第2集 火鸡科学家【12月国创】](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wen-gu-zhi-xin.md)
-- [Anthropic收书85万公斤](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/du-ju-hui-yan.md)
+- [沈腾·斯内普与魁地奇比赛](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/du-ju-hui-yan.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [张靓颖李乃文竟玩同款游戏](http://www.movie.hkepx.cn/movie/4471620.htm)
-- [山西新绛已撤离2000余人](http://www.daogukj.com/xebdfgux/)
-- [买彩票中了1800万 两个月被骗走227万](http://www.play.hengshemaoyi.cn/xiju/1911676.htm)
-- [「玲珑心愿」特别纪念PV](http://www.movie.hkepx.cn/xiju/5621807.htm)
-- [独居老人尸液渗漏至楼下，楼下住户称儿子受惊吓、家具损坏，向老人家属索赔，责任要咋划分？家属该赔偿吗？](http://www.daogukj.com/dzktieeu/)
-- [马踏飞燕的「燕」，最大可能是什么鸟类？](http://www.play.hengshemaoyi.cn/xiju/3469045.htm)
-- [刘国梁16岁女儿刘宇婕获女子欧巡全卡，她的高尔夫实力大概是什么水平，未来可能打职业吗？](http://www.movie.hkepx.cn/movie/4977487.htm)
-- [《一颗龙珠，串起了我们的青春》](http://www.movie.hkepx.cn/xiju/7776753.htm)
-- [76岁男子与66岁女友分手后决定报复](http://www.daogukj.com/0771353)
-- [如何评价丘成桐组织 800 人用 AI 做数学，是要攻打什么数学猜想吗？](http://www.play.hengshemaoyi.cn/xiju/4433068.htm)
-- [人类七年解谜被AI用穷举秒了](http://www.movie.hkepx.cn/xiju/1266622.htm)
-- [灭霸开播了【AI整活放映厅】](http://www.daogukj.com/bnubczgn/)
-- [上海回应近期网约车运营情况，在线运力逐步回升，市民打车体验有何变化？特惠低价订单降约六成，还会回升吗？](http://www.play.hengshemaoyi.cn/kongbu/5539982.htm)
-- [如果有一天外星人降临，我们人类装作也是刚入侵的外星生物，可能骗过他们吗？](http://www.movie.hkepx.cn/xiju/3833912.htm)
-- [陕北「孙小果案」主犯郭二娃被执行死刑，这起历经数十年的案件有哪些值得关注的细节？如何避免类似事件重演？](http://www.daogukj.com/qygzdgwj/)
-- [中国经济向新而行的“园区”答卷](http://www.movie.hkepx.cn/movie/3609280.htm)
-- [爆炸化工厂曾求助当地警方培训](http://www.play.hengshemaoyi.cn/kongbu/8118375.htm)
-- [几千块的离焦眼镜到底有没有用](http://www.daogukj.com/dxagawao/)
-- [一级演员赵丽颖：乌龙没影响到自己](http://www.daogukj.com/qdpevqqj/)
-- [东契奇与八村塁相撞受伤](http://www.play.hengshemaoyi.cn/kongbu/6108459.htm)
-- [当答案成为 AI 的参考资料是什么体验？你的「About Me 全网 AI 影响力」报告里有哪些发现？](http://www.daogukj.com/tpbetyah/)
-- [为什么DeepSeek Harness 热门插件DSH Go作者被Github封号？有解决办法吗？](http://www.play.hengshemaoyi.cn/xiju/1842892.htm)
-- [黑白炫彩简单拿?《洛克王国:世界》S6掀桌了?](http://www.movie.hkepx.cn/xiju/3442051.htm)
-- [胡歌不焦虑的秘诀：长期主义](http://www.movie.hkepx.cn/xiju/4635137.htm)
-- [章泽天对谈张璐：压力山大](http://www.play.hengshemaoyi.cn/xiju/1792014.htm)
-- [群像的背后是更伟大的群像。](http://www.play.hengshemaoyi.cn/kongbu/3833044.htm)
-- [一渔船在辽宁锦州海域翻扣 7人失联](http://www.daogukj.com/eqtbqajy/)
-- [华裔杂技演员「顶碗大妈」牛蓉入选奈史密斯篮球名人堂候选，她有什么故事，为何她能得到提名？](http://www.movie.hkepx.cn/movie/5314158.htm)
-- [嘴馋可能是身体在点菜](http://www.movie.hkepx.cn/movie/1796986.htm)
-- [杜兰特回应詹姆斯声明](http://www.daogukj.com/yldwicuv/)
-- [后会友期下期预告尺度好大](http://www.movie.hkepx.cn/xiju/1923731.htm)
-- [住建部：努力稳住房地产市场](http://www.movie.hkepx.cn/xiju/5823393.htm)
-- [山西爆炸化工厂曾求助当地警方培训](http://www.daogukj.com/2626307)
-- [腾讯QClaw正式停止运营](http://www.movie.hkepx.cn/xiju/9508117.htm)
-- [山西德鑫化工厂爆炸，老板等3人被控制，还有哪些人需担责？安委办曾点名该企业有安全隐患，为何一直没整改？](http://www.movie.hkepx.cn/xiju/9262898.htm)
-- [中美吉隆坡经贸磋商联合安排延期](http://www.daogukj.com/tqdltahc/)
-- [消失这么久我去复活仓鼠店了](http://www.movie.hkepx.cn/xiju/9646924.htm)
-- [钱永刚谈父亲钱学森：出生脑子就好使](http://www.daogukj.com/1624901)
-- [李大霄：3455点或是这次回调年内低点](http://www.movie.hkepx.cn/movie/6632805.htm)
-- [当地回应4架无人机抬棺上山](http://www.play.hengshemaoyi.cn/kongbu/9880708.htm)
-- [美财长宣布中美关系前所未有说明啥](http://www.daogukj.com/5122805)
-- [爆炸化工厂周边村民房屋被碎片击穿](http://www.movie.hkepx.cn/movie/7942093.htm)
-- [上海一大学生吐槽同学花200美金买AI会员一天做完8周作业，导致老师拉高评分标准，真的是AI的锅吗？](http://www.play.hengshemaoyi.cn/kongbu/5815633.htm)
-- [别在厨房偷吃东西！但不吃你就会饿死！](http://www.play.hengshemaoyi.cn/xiju/3202624.htm)
-- [中美经贸休战期延长6个月](http://www.daogukj.com/hdlfcclx/)
-- [特朗普仍在考虑是否否决芯片管制法案，称「会损害美国经济，可能引发大规模贸易战」，他能制止吗？](http://www.daogukj.com/1703206)
-- [“共智求真”较真工作坊在京举行](http://www.daogukj.com/1803044)
-- [鬼灭之刃·无限城篇 实弥VS黑死眸（3）](http://www.daogukj.com/3520679)
-- [【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！](http://www.movie.hkepx.cn/xiju/3318389.htm)
-- [美国众议院以 331 票赞成通过限制中国获取先进 AI 芯片的法案，送到特朗普桌上后他会签吗？](http://www.play.hengshemaoyi.cn/xiju/7849025.htm)
+- [【虚环2测】神人二游 上头的是玩法？一个视频带你看懂虚环怎么玩！](http://www.movie.hkepx.cn/movie/4471620.htm)
+- [1.5厘米肺结节2年后确诊肺癌](http://www.daogukj.com/xebdfgux/)
+- [林冲“豹子头”形象咋拍的](http://www.play.hengshemaoyi.cn/xiju/1911676.htm)
+- [《命运扳机》法莉角色PV：Re Mi Fa](http://www.movie.hkepx.cn/xiju/5621807.htm)
+- [初中生在校打羽毛球被同学击中眼睛，八级伤残索赔28万，法院判同学无责、学校承担20%责任，合理吗？](http://www.daogukj.com/dzktieeu/)
+- [曝宝马 5 系国补后裸车 22.98 万，是真的吗？这种极限低价宣传是诚意还是噱头？](http://www.play.hengshemaoyi.cn/xiju/3469045.htm)
+- [网传“校外培训退费公告”图片系伪造](http://www.movie.hkepx.cn/movie/4977487.htm)
+- [京冀首条跨省地铁周六通车](http://www.movie.hkepx.cn/xiju/7776753.htm)
+- [搞政变为什么不能砍预算？【奇葩小国54】](http://www.daogukj.com/0771353)
+- [央行行长与证监会主席会谈](http://www.play.hengshemaoyi.cn/xiju/4433068.htm)
+- [鬼灭之刃·无限城篇 实弥VS黑死眸（3）](http://www.movie.hkepx.cn/xiju/1266622.htm)
+- [【纪录片】人生一串 第四季 08 扬名立万](http://www.daogukj.com/bnubczgn/)
+- [特朗普对华芯片管控态度为何生变](http://www.play.hengshemaoyi.cn/kongbu/5539982.htm)
+- [我国癌症患者5年生存率升至43.7%](http://www.movie.hkepx.cn/xiju/3833912.htm)
+- [上2个月课发现体育老师是冬奥冠军](http://www.daogukj.com/qygzdgwj/)
+- [2027年度载人航天飞行任务清单来了](http://www.movie.hkepx.cn/movie/3609280.htm)
+- [后会友期 文吉儿](http://www.play.hengshemaoyi.cn/kongbu/8118375.htm)
+- [消失这么久我去复活仓鼠店了](http://www.daogukj.com/dxagawao/)
+- [央视起底社保挂靠代缴](http://www.daogukj.com/qdpevqqj/)
+- [诈骗7亿买豪宅女友母亲霸房被拘](http://www.play.hengshemaoyi.cn/kongbu/6108459.htm)
+- [《紫色大丽花》有何看点](http://www.daogukj.com/tpbetyah/)
+- [字节跳动23.32亿元上海再拿地，规划建筑面积超10万㎡，字节为何再布局上海？此番大动作释放哪些信号？](http://www.play.hengshemaoyi.cn/xiju/1842892.htm)
+- [多地乡镇理发店被英国公司起诉，有人直接赔钱和解，小学学历老板自学法律胜诉，案件带来哪些启示？](http://www.movie.hkepx.cn/xiju/3442051.htm)
+- [2026B站最美的夜跨年主题片《笑忘歌》｜bilibili×五月天阿信](http://www.movie.hkepx.cn/xiju/4635137.htm)
+- [雷军打卡小米冰雕 游客打卡雷军](http://www.play.hengshemaoyi.cn/xiju/1792014.htm)
+- [如何评价孟加拉国官宣采购20架歼-10？](http://www.play.hengshemaoyi.cn/kongbu/3833044.htm)
+- [为什么NBA有那么多录像分析师出身的主教练，而王仕鹏却认为「录像分析师当主教练纯胡闹」呢？](http://www.daogukj.com/eqtbqajy/)
+- [东北方言“干啥”，是否已经在全国范围替代了“干什么”、“做什么”？](http://www.movie.hkepx.cn/movie/5314158.htm)
+- [为什么国内动物园很少引进北美的代表性动物？](http://www.movie.hkepx.cn/movie/1796986.htm)
+- [86岁奶奶熬夜追短剧到凌晨一点](http://www.daogukj.com/yldwicuv/)
+- [古装男神陈晓也开始演变态了](http://www.movie.hkepx.cn/xiju/1923731.htm)
+- [官方成立工作组进驻娃哈哈下沙基地](http://www.movie.hkepx.cn/xiju/5823393.htm)
+- [薛记炒货被韩国人包围了](http://www.daogukj.com/2626307)
+- [网友吐槽AI恋综：八个人两张脸](http://www.movie.hkepx.cn/xiju/9508117.htm)
+- [长津湖战役远比电影更刺骨](http://www.movie.hkepx.cn/xiju/9262898.htm)
+- [收养「宫百万」的救助中心开通国内账号，发文称「从未索要钱财」，说法可信吗？白虎后续能得到妥善安置吗？](http://www.daogukj.com/tqdltahc/)
+- [全都是杂口](http://www.movie.hkepx.cn/xiju/9646924.htm)
+- [漠河-41℃是什么感觉](http://www.daogukj.com/1624901)
+- [追觅再获巨额贷款](http://www.movie.hkepx.cn/movie/6632805.htm)
+- [后会友期明天就是大结局](http://www.play.hengshemaoyi.cn/kongbu/9880708.htm)
+- [新绛爆炸工厂是当地规模最大](http://www.daogukj.com/5122805)
+- [400台人形机器人通宵练洗碗](http://www.movie.hkepx.cn/movie/7942093.htm)
+- [腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？](http://www.play.hengshemaoyi.cn/kongbu/5815633.htm)
+- [家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？](http://www.play.hengshemaoyi.cn/xiju/3202624.htm)
+- [今年国内油价以下跌收官](http://www.daogukj.com/hdlfcclx/)
+- [电子布涨疯了 纺织企业跨界入局](http://www.daogukj.com/1703206)
+- [金晨 午餐肉怎么这么像假的](http://www.daogukj.com/1803044)
+- [京东上线追觅「历史最低价」年终清仓专题页，1300 个 SKU 库存待消化以缓解资金压力，怎么看？](http://www.daogukj.com/3520679)
+- [雷军称手机市场竞争难度远超汽车，厂商市场份额相差无几，为什么手机行业这么卷，但消费者换机欲望越来越小？](http://www.movie.hkepx.cn/xiju/3318389.htm)
+- [金晨回应现发4争议](http://www.play.hengshemaoyi.cn/xiju/7849025.htm)
 
 </details>
 
 ## 原始来源
 
-- [河南矿山老板回应辞退嫌母丑员工，称「从内心鄙视他」，如何看待此事？员工的私德该不该成为企业辞退的理由？](https://www.zhihu.com/question/2118401923376211444)
+- [胖东来就卡蓓诺洗发水再发声，称产品没有问题，但不符合胖东来近年选品标准，将追责不实传言，如何看待此事？](https://www.zhihu.com/question/2119484573268571232)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 1609b055c48728f49172 -->
+<!-- content-fingerprint: 8e75f0e6351c6fd0a627 -->
