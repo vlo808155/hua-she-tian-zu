@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 山西运城一化工厂爆炸 已致2人死亡
+# 山西爆炸化工厂曾求助当地警方培训
 
-> 来源：百度热搜 · 排名：第 1 位 · 热度：7808514 · 分类：热 · 更新：2026-12-24T08:23:10+08:00
+> 来源：百度热搜 · 排名：第 1 位 · 热度：7809605 · 分类：热 · 更新：2026-12-24T14:33:59+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“山西运城一化工厂爆炸 已致2人死亡”位列第 1 位，公开热度指标为 7808514，榜单分类为“热”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“山西爆炸化工厂曾求助当地警方培训”位列第 1 位，公开热度指标为 7809605，榜单分类为“热”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月23日22时10分左右山西运城新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前至少造成2人死亡。
+来源公开摘要显示：12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。目前现场救援、医疗救治有序进行，事故原因正在进一步调查中。‌该工厂半年前曾求助当地警方培训：一线员工普遍不懂安全。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [山西运城一厂区爆炸](yi-xin-yi-yi.md)
-- [山西一化工厂爆炸致5失联1轻伤](san-xin-er-yi.md)
-- [山西运城新绛县一厂区发生爆炸，造成 5 人失联、1 人轻伤，目前情况怎么样？爆炸原因可能是什么？](si-hai-wei-jia.md)
-- [现发团一致好评的冰版冷面！吃过一碗想两碗，根本停不下来~](wu-gu-feng-deng.md)
+- [刘强东父母双手冻红给员工煮饺子](yi-xin-yi-yi.md)
+- [山西新绛已撤离2000余人](san-xin-er-yi.md)
+- [上海一大学生吐槽同学花200美金买AI会员一天做完8周作业，导致老师拉高评分标准，真的是AI的锅吗？](si-hai-wei-jia.md)
+- [搞政变为什么不能砍预算？【奇葩小国54】](wu-gu-feng-deng.md)
 
 ## 站内推荐
 
-- [高能同步辐射光源通过国家验收](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
-- [男子想一夜暴富 偷4万元彩票刮到天亮](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
-- [“三亚最低气温0℃”不实](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
-- [山西爆炸企业生产化学原料和化学制品](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
-- [丰田全固态电池进入生产线准备阶段](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
+- [新能源汽车出海 这些城市是隐性搭子](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
+- [杜兰特回应詹姆斯声明](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
+- [官方否认明星赵丽颖获评一级演员](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
+- [白小纯问易立竞你来这里是干嘛](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
+- [如何评价丘成桐组织 800 人用 AI 做数学，是要攻打什么数学猜想吗？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [山西一化工厂爆炸致5失联1轻伤](http://www.play.hengshemaoyi.cn/xiju/1158662.htm)
-- [中国半导体行业呼吁业界放弃幻想、团结协同发展，当前我国半导体行业发展现状具体如何？](http://www.movie.hkepx.cn/movie/1695277.htm)
-- [《万家一巷》第二回｜狮子坐头排](http://www.movie.hkepx.cn/movie/3870988.htm)
-- [得癌的人多半和这8个坏习惯有关](http://www.play.hengshemaoyi.cn/kongbu/0709303.htm)
-- [罗德岛CEO驾到](http://www.daogukj.com/ihcjjgzd/)
-- [林高远杀入乒乓球全锦赛决赛，这是否证明国乒的老将的油箱还有油，依然在高水平比赛尚可一战？](http://www.movie.hkepx.cn/xiju/3534258.htm)
-- [化工厂爆炸数千米外民房玻璃被震碎](http://www.daogukj.com/hytgpxub/)
-- [沈阳保洁大叔广告接到手软](http://www.play.hengshemaoyi.cn/kongbu/2933921.htm)
-- [河南景区、加油站等纷纷尝试「胖东来化」，这股风潮为何集中出现在河南？是行业竞争倒逼出的经营转型吗？](http://www.play.hengshemaoyi.cn/kongbu/9840857.htm)
-- [武汉多所学校用AI改作业，十几分钟就能改完全班，准确率高达 90%，这种模式靠谱吗？能给老师减负吗？](http://www.movie.hkepx.cn/xiju/6451502.htm)
-- [现发团一致好评的冰版冷面！吃过一碗想两碗，根本停不下来~](http://www.movie.hkepx.cn/movie/5637757.htm)
-- [郑州两孩子确诊肾衰竭，医生称其饮食不健康经常熬夜，饮食生活习惯是肾衰的直接原因吗？家长该如何引导？](http://www.daogukj.com/8357764)
-- [以制度确定性提振民企信心](http://www.play.hengshemaoyi.cn/xiju/9833405.htm)
-- [化工厂爆炸1公里外民房玻璃被震碎](http://www.daogukj.com/rdfrumhx/)
-- [伊朗现在是什么情况，它要和美国耗到什么时候，是想放弃自己所有的盟友吗？](http://www.movie.hkepx.cn/xiju/4910358.htm)
-- [C罗夺得沙特超级杯冠军](http://www.daogukj.com/lntrsvpz/)
-- [事关你的钱袋子！年底这些事抓紧做](http://www.play.hengshemaoyi.cn/kongbu/1227735.htm)
-- [9岁男孩得知邻居爷爷去世：惊讶后哭了](http://www.movie.hkepx.cn/xiju/8200300.htm)
-- [丈夫裸辞半年妻子想离婚却离不起](http://www.daogukj.com/mofrooiq/)
-- [新绛爆炸当班15人已救出9人](http://www.movie.hkepx.cn/movie/5701354.htm)
-- [「玲珑心愿」特别纪念PV](http://www.movie.hkepx.cn/movie/7931130.htm)
-- [多地延长职工医保最低缴费年限](http://www.movie.hkepx.cn/xiju/7141632.htm)
-- [雷军：中国手机市场竞争太离谱](http://www.daogukj.com/8424365)
-- [山西运城新绛县一厂区发生爆炸，造成 5 人失联、1 人轻伤，目前情况怎么样？爆炸原因可能是什么？](http://www.play.hengshemaoyi.cn/xiju/1443369.htm)
-- [31岁女子做游戏陪玩被父亲送戒瘾机构，机构及父母或担何责？为何子女已成年，有些父母仍要干涉其人生？](http://www.play.hengshemaoyi.cn/xiju/1042613.htm)
-- [美国众议院以 331 票赞成通过限制中国获取先进 AI 芯片的法案，送到特朗普桌上后他会签吗？](http://www.play.hengshemaoyi.cn/xiju/1130682.htm)
-- [马拉多纳死亡案 6 名医护被判过失杀人罪获刑 3 至 10 年，该判罚核心依据是什么？](http://www.movie.hkepx.cn/movie/0202792.htm)
-- [红果短剧严管AI短剧](http://www.play.hengshemaoyi.cn/kongbu/6040223.htm)
-- [美股收盘Anthropic涨超10%](http://www.daogukj.com/4727274)
-- [女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？](http://www.play.hengshemaoyi.cn/kongbu/2836929.htm)
-- [山西新绛化工厂爆炸村民发声](http://www.daogukj.com/2266153)
-- [《 赛 博 朋 嘎 2077 》终极典藏版](http://www.daogukj.com/3795795)
-- [寒潮来了：西伯利亚出现-60度严寒，江浙沪等又出现下雪可能](http://www.movie.hkepx.cn/movie/4791691.htm)
-- [博人传-跨越生死的联军(第一集)](http://www.play.hengshemaoyi.cn/xiju/6627175.htm)
-- [张萌对老公吕超完全是生理性喜欢吧](http://www.play.hengshemaoyi.cn/kongbu/0663725.htm)
-- [武契奇：我就是下一个被抓的](http://www.daogukj.com/uhjkuxrm/)
-- [「特别的一天」纪念录像2026](http://www.play.hengshemaoyi.cn/kongbu/1497130.htm)
-- [参加2027春晚彩排的明星](http://www.movie.hkepx.cn/movie/2161382.htm)
-- [丰田全固态电池进入生产线准备阶段](http://www.movie.hkepx.cn/movie/2010841.htm)
-- [上海：打车改革阵痛期请大家谅解](http://www.movie.hkepx.cn/movie/8064840.htm)
-- [复联五观后感](http://www.play.hengshemaoyi.cn/xiju/1678968.htm)
-- [【独家】《三体短篇集：平行之境》第1集 一天【12月国创】](http://www.daogukj.com/5905118)
-- [吴京妻子谢楠发文后秒删](http://www.daogukj.com/gchjscql/)
-- [我国绿色优质农产品供给能力稳步提高](http://www.movie.hkepx.cn/xiju/1255661.htm)
-- [“结婚22年两儿子非亲生”最新进展](http://www.daogukj.com/9269800)
-- [张萌把白小纯护在身后](http://www.daogukj.com/7091853)
-- [二手车商：燃油车客户都去买新能源了](http://www.movie.hkepx.cn/movie/4900444.htm)
-- [延长医保缴费年限 公众在担忧什么](http://www.daogukj.com/2402025)
-- [航拍山西运城爆炸化工厂现场画面](http://www.play.hengshemaoyi.cn/xiju/7362408.htm)
-- [新绛化工厂爆炸现场航拍画面](http://www.play.hengshemaoyi.cn/kongbu/2978258.htm)
+- [山西新绛已撤离2000余人](http://www.play.hengshemaoyi.cn/xiju/1158662.htm)
+- [当豌豆射手模仿寒冰?【动画】](http://www.movie.hkepx.cn/movie/1695277.htm)
+- [上海：打车改革阵痛期请大家谅解](http://www.movie.hkepx.cn/movie/3870988.htm)
+- [当答案成为 AI 的参考资料是什么体验？你的「About Me 全网 AI 影响力」报告里有哪些发现？](http://www.play.hengshemaoyi.cn/kongbu/0709303.htm)
+- [赵丽颖家小宣宝致歉说明](http://www.daogukj.com/ihcjjgzd/)
+- [Anthropic收书85万公斤](http://www.movie.hkepx.cn/xiju/3534258.htm)
+- [华裔杂技演员「顶碗大妈」牛蓉入选奈史密斯篮球名人堂候选，她有什么故事，为何她能得到提名？](http://www.daogukj.com/hytgpxub/)
+- [联合国首次迎来女性掌舵人](http://www.play.hengshemaoyi.cn/kongbu/2933921.htm)
+- [【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！](http://www.play.hengshemaoyi.cn/kongbu/9840857.htm)
+- [群像的背后是更伟大的群像。](http://www.movie.hkepx.cn/xiju/6451502.htm)
+- [搞政变为什么不能砍预算？【奇葩小国54】](http://www.movie.hkepx.cn/movie/5637757.htm)
+- [微光原创寓言·古埃及系列｜替法老疼的人](http://www.daogukj.com/8357764)
+- [今年以旧换新惠及超3亿人次](http://www.play.hengshemaoyi.cn/xiju/9833405.htm)
+- [长津湖](http://www.daogukj.com/rdfrumhx/)
+- [白小纯给易立竞吓懵了](http://www.movie.hkepx.cn/xiju/4910358.htm)
+- [《权御天下》经典开唱，洛天依联动实机来袭！](http://www.daogukj.com/lntrsvpz/)
+- [陕北「孙小果案」主犯郭二娃被执行死刑，这起历经数十年的案件有哪些值得关注的细节？如何避免类似事件重演？](http://www.play.hengshemaoyi.cn/kongbu/1227735.htm)
+- [美国众议院以 331 票赞成通过限制中国获取先进 AI 芯片的法案，送到特朗普桌上后他会签吗？](http://www.movie.hkepx.cn/xiju/8200300.htm)
+- [李大霄：3455点或是这次回调年内低点](http://www.daogukj.com/mofrooiq/)
+- [山西化工厂爆炸威力非常大](http://www.movie.hkepx.cn/movie/5701354.htm)
+- [湖人惨败掘金创赛季输球纪录](http://www.movie.hkepx.cn/movie/7931130.htm)
+- [住建部：努力稳住房地产市场](http://www.movie.hkepx.cn/xiju/7141632.htm)
+- [骑手称跑外卖会改变对钱的认知](http://www.daogukj.com/8424365)
+- [上海一大学生吐槽同学花200美金买AI会员一天做完8周作业，导致老师拉高评分标准，真的是AI的锅吗？](http://www.play.hengshemaoyi.cn/xiju/1443369.htm)
+- [就你小子叫胖虎啊？【AI MV大赛】](http://www.play.hengshemaoyi.cn/xiju/1042613.htm)
+- [金靖说张凌赫到最后还在帮她想办法](http://www.play.hengshemaoyi.cn/xiju/1130682.htm)
+- [鬼灭之刃·无限城篇 实弥VS黑死眸（3）](http://www.movie.hkepx.cn/movie/0202792.htm)
+- [爆炸化工厂曾求助当地警方培训](http://www.play.hengshemaoyi.cn/kongbu/6040223.htm)
+- [嘴馋可能是身体在点菜](http://www.daogukj.com/4727274)
+- [中美吉隆坡经贸磋商联合安排延期](http://www.play.hengshemaoyi.cn/kongbu/2836929.htm)
+- [当地回应4架无人机抬棺上山](http://www.daogukj.com/2266153)
+- [章泽天对谈张璐：压力山大](http://www.daogukj.com/3795795)
+- [哈尔滨齐天大圣雪雕归来 细节超震撼](http://www.movie.hkepx.cn/movie/4791691.htm)
+- [广州入冬失败](http://www.play.hengshemaoyi.cn/xiju/6627175.htm)
+- [中美经贸休战期延长6个月](http://www.play.hengshemaoyi.cn/kongbu/0663725.htm)
+- [婆婆用4000多元洗衣机烘干酸菜](http://www.daogukj.com/uhjkuxrm/)
+- [江苏一车辆高架飙车189km/h系谣言](http://www.play.hengshemaoyi.cn/kongbu/1497130.htm)
+- [婆婆不听劝用洗衣机烘酸菜](http://www.movie.hkepx.cn/movie/2161382.htm)
+- [如何评价丘成桐组织 800 人用 AI 做数学，是要攻打什么数学猜想吗？](http://www.movie.hkepx.cn/movie/2010841.htm)
+- [上海回应近期网约车运营情况，在线运力逐步回升，市民打车体验有何变化？特惠低价订单降约六成，还会回升吗？](http://www.movie.hkepx.cn/movie/8064840.htm)
+- [电影里的菜都是真的吗？国宴大厨点评美食电影](http://www.play.hengshemaoyi.cn/xiju/1678968.htm)
+- [灭霸开播了【AI整活放映厅】](http://www.daogukj.com/5905118)
+- [马踏飞燕的「燕」，最大可能是什么鸟类？](http://www.daogukj.com/gchjscql/)
+- [中国经济向新而行的“园区”答卷](http://www.movie.hkepx.cn/xiju/1255661.htm)
+- [腾讯QClaw正式停止运营](http://www.daogukj.com/9269800)
+- [一级演员赵丽颖：乌龙没影响到自己](http://www.daogukj.com/7091853)
+- [为什么生物进化成需要雌雄配对才能繁衍下一代的模式？](http://www.movie.hkepx.cn/movie/4900444.htm)
+- [为什么古人名字可以叫夫差、勾践、庆忌、要离，和现在名字完全不一样？](http://www.daogukj.com/2402025)
+- [后会友期下期预告尺度好大](http://www.play.hengshemaoyi.cn/xiju/7362408.htm)
+- [东宫 嫁金钗](http://www.play.hengshemaoyi.cn/kongbu/2978258.htm)
 
 </details>
 
 ## 原始来源
 
-- [山西运城一化工厂爆炸 已致2人死亡](https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8+%E5%B7%B2%E8%87%B42%E4%BA%BA%E6%AD%BB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news)
+- [山西爆炸化工厂曾求助当地警方培训](https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E6%9B%BE%E6%B1%82%E5%8A%A9%E5%BD%93%E5%9C%B0%E8%AD%A6%E6%96%B9%E5%9F%B9%E8%AE%AD&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 04d26d1cb91f68091504 -->
+<!-- content-fingerprint: a79010d8ce63dea21019 -->
