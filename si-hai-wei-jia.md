@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 如何评价孟加拉国官宣采购20架歼-10？
+# 如何看待Deepseek拿着最少的卡却被抱着最大的期望？
 
-> 来源：知乎热榜 · 排名：第 1 位 · 热度：926 万热度 · 分类：问答 · 更新：2026-12-25T04:11:43+08:00
+> 来源：知乎热榜 · 排名：第 1 位 · 热度：566 万热度 · 分类：问答 · 更新：2026-12-25T08:20:30+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“如何评价孟加拉国官宣采购20架歼-10？”位列第 1 位，公开热度指标为 926 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“如何看待Deepseek拿着最少的卡却被抱着最大的期望？”位列第 1 位，公开热度指标为 566 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：孟加拉国空军已经与中国签署政府间协议，将采购20架歼-10CE多用途战斗机，怎么看待这件事？
+来源公开摘要显示：国内模型团队算力排名（B300）等效 第一.字节 约35万颗 第二.千问 约11万颗 第三.腾讯混元 约8万颗 第四.智谱 约4.4万颗 第五.MiniMax 约3.8万颗 第六.Deepseek 约3.5万颗 第七.月之暗面 约3.3万颗 而OpenAI和A畜有特么约180万颗，google140万 国内大批找梯子用梯子的，做梦都盼着大肥鱼能支棱起来，但是差不多特么50倍的算力差距，2027年昇腾据说可以交付的芯片在200-300万，到大肥鱼手里就剩点残羹剩饭了 AGI RSI这种战略玩意眼瞅着一天比一天临近，deepseek这种目标彻彻底底的第一梯队
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [2027春晚小品《心病》- 烂梗篇](wu-gu-feng-deng.md)
-- [中国小学生数量前10省份出炉](liu-shen-wu-zhu.md)
-- [退休副总两次申请返岗被拒](qi-shang-ba-xia.md)
-- [特朗普对华芯片管控态度为何生变](ba-mian-ling-long.md)
+- [沈腾·斯内普与魁地奇比赛](wu-gu-feng-deng.md)
+- [特朗普将签署芯片出口管制法案](liu-shen-wu-zhu.md)
+- [村支书婚内出轨起诉抚养3非婚生子女](qi-shang-ba-xia.md)
+- [这届年轻人为什么偏爱只工作不上班](ba-mian-ling-long.md)
 
 ## 站内推荐
 
-- [如何看待Deepseek拿着最少的卡却被抱着最大的期望？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [曝字节跳动前AI负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [如果美国率先研发出AGI，并因此引发真正意义上的工业革命，我们如何应对？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [京东上线追觅「历史最低价」年终清仓专题页，1300 个 SKU 库存待消化以缓解资金压力，怎么看？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [日本足协正考虑退出亚足联并探索加入其他区域足球组织，该操作可行性有多大？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [曝字节跳动前AI负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [日本足协正考虑退出亚足联并探索加入其他区域足球组织，该操作可行性有多大？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [《猫咪代码开源》](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [数万年来，善恶标准是如何被人类定义的？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [多地乡镇理发店被英国公司起诉，有人直接赔钱和解，小学学历老板自学法律胜诉，案件带来哪些启示？](http://www.daogukj.com/7394302)
+- [【独家】《三体短篇集：平行之境》第2集 火鸡科学家【12月国创】](http://www.daogukj.com/7394302)
 - [【纪录片】人生一串 第四季 08 扬名立万](http://www.movie.hkepx.cn/movie/0790865.htm)
-- [电影里的菜都是真的吗？国宴大厨点评美食电影](http://www.play.hengshemaoyi.cn/kongbu/0080064.htm)
-- [如何看待Deepseek拿着最少的卡却被抱着最大的期望？](http://www.movie.hkepx.cn/xiju/6065240.htm)
-- [辛芷蕾认出自己车急喊别刮](http://www.play.hengshemaoyi.cn/xiju/2853367.htm)
-- [【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】](http://www.daogukj.com/thgdlrxk/)
-- [青稚国内赛21个MVP](http://www.play.hengshemaoyi.cn/kongbu/8970893.htm)
-- [热火啦啦队员中场表演疑突发癫痫](http://www.daogukj.com/qqvbmaen/)
-- [PEL补偿方案](http://www.movie.hkepx.cn/xiju/4761615.htm)
-- [退休副总两次申请返岗被拒](http://www.play.hengshemaoyi.cn/kongbu/9689170.htm)
-- [现发4怎么能做到这么不体面](http://www.play.hengshemaoyi.cn/kongbu/5422446.htm)
-- [搞政变为什么不能砍预算？【奇葩小国54】](http://www.daogukj.com/6313812)
+- [22岁女生痛经连吃6年布洛芬肾坏了](http://www.play.hengshemaoyi.cn/kongbu/0080064.htm)
+- [曝字节跳动前AI负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位？](http://www.movie.hkepx.cn/xiju/6065240.htm)
+- [倪妮素颜刮脸](http://www.play.hengshemaoyi.cn/xiju/2853367.htm)
+- [网民用AI编造“大厂裁员内幕”](http://www.daogukj.com/thgdlrxk/)
+- [昨夜外围反弹 A股早盘如何应对](http://www.play.hengshemaoyi.cn/kongbu/8970893.htm)
+- [金晨 午餐肉怎么这么像假的](http://www.daogukj.com/qqvbmaen/)
+- [王楚然星光大赏邀请函就是午餐肉](http://www.movie.hkepx.cn/xiju/4761615.htm)
+- [村支书婚内出轨起诉抚养3非婚生子女](http://www.play.hengshemaoyi.cn/kongbu/9689170.htm)
+- [网传“校外培训退费公告”图片系伪造](http://www.play.hengshemaoyi.cn/kongbu/5422446.htm)
+- [《假如你是一个破骨细胞》你身上有个细胞，专门啃老？](http://www.daogukj.com/6313812)
 - [雷军称手机市场竞争难度远超汽车，厂商市场份额相差无几，为什么手机行业这么卷，但消费者换机欲望越来越小？](http://www.daogukj.com/wczbkkvt/)
-- [漠河-41℃是什么感觉](http://www.movie.hkepx.cn/movie/7868565.htm)
-- [金晨团队让她不要再提节目了](http://www.play.hengshemaoyi.cn/xiju/1049247.htm)
-- [让世界看见我们的节日](http://www.movie.hkepx.cn/xiju/9222700.htm)
-- [【特效向】新宿·终鸡之战](http://www.movie.hkepx.cn/xiju/4060100.htm)
-- [2027春晚小品《心病》- 烂梗篇](http://www.play.hengshemaoyi.cn/xiju/9225996.htm)
-- [和父母同住免费的才是最贵的](http://www.daogukj.com/jjlkzcvz/)
-- [为什么国内视频网站都极力推广pc客户端，而youtube却不那么做?](http://www.play.hengshemaoyi.cn/kongbu/7887783.htm)
-- [也就是说...](http://www.play.hengshemaoyi.cn/xiju/9323332.htm)
-- [林高远发文：接受自己不再年轻](http://www.daogukj.com/drcaefzl/)
-- [求职者和招聘企业在用AI魔法对轰](http://www.movie.hkepx.cn/movie/8281256.htm)
-- [谷爱凌染回黑发](http://www.daogukj.com/rrxeunix/)
-- [网民用AI编造“大厂裁员内幕”](http://www.play.hengshemaoyi.cn/xiju/6790584.htm)
-- [研究生过剩了吗](http://www.daogukj.com/qekijaaa/)
-- [125名志愿军战斗姿势冻死在阵地](http://www.play.hengshemaoyi.cn/xiju/1871248.htm)
+- [本周末最低气温0℃线将南压至云南](http://www.movie.hkepx.cn/movie/7868565.htm)
+- [易立竞 青稚](http://www.play.hengshemaoyi.cn/xiju/1049247.htm)
+- [2026年这些纪录被刷新](http://www.movie.hkepx.cn/xiju/9222700.htm)
+- [马凯硕：中国有力量却不动手 了不起](http://www.movie.hkepx.cn/xiju/4060100.htm)
+- [沈腾·斯内普与魁地奇比赛](http://www.play.hengshemaoyi.cn/xiju/9225996.htm)
+- [日本为何要买万亿中国汽配](http://www.daogukj.com/jjlkzcvz/)
+- [【景区TV】滚啊！你们到底从哪来的啊！](http://www.play.hengshemaoyi.cn/kongbu/7887783.htm)
+- [销量或飙升500% 帝王蟹成年夜饭新宠](http://www.play.hengshemaoyi.cn/xiju/9323332.htm)
+- [王楚然无妄之灾](http://www.daogukj.com/drcaefzl/)
+- [长沙一立体停车场车辆坠落](http://www.movie.hkepx.cn/movie/8281256.htm)
+- [珠海拟联合 48 家银行强化对市属国企的金融支持，哪些信息值得关注？](http://www.daogukj.com/rrxeunix/)
+- [金晨团队让她不要再提节目了](http://www.play.hengshemaoyi.cn/xiju/6790584.htm)
+- [老两口贷款买880万元保险后无力续保](http://www.daogukj.com/qekijaaa/)
+- [为什么中国电影再也不会出现像张艺谋、陈凯歌那样能够在一定时期作为行业标杆的好导演了？](http://www.play.hengshemaoyi.cn/xiju/1871248.htm)
 - [2027年度载人航天飞行任务清单来了](http://www.play.hengshemaoyi.cn/xiju/3176184.htm)
-- [网传“校外培训退费公告”图片系伪造](http://www.play.hengshemaoyi.cn/xiju/2566087.htm)
-- [山姆199元控温羽绒马甲又卖爆了](http://www.movie.hkepx.cn/xiju/1488804.htm)
-- [雷军：中国手机市场竞争太离谱](http://www.movie.hkepx.cn/movie/2815069.htm)
-- [鬼灭之刃·无限城篇 实弥VS黑死眸（3）](http://www.daogukj.com/4880877)
-- [倪妮金晨被卷入李乃文风波](http://www.daogukj.com/gyblgzpw/)
-- [PEL](http://www.daogukj.com/3742193)
+- [如何评价韩国几十所大学学生联名集会游行抗议韩国总统李在明对韩国大法院院长曹喜大的弹劾和停职处理？](http://www.play.hengshemaoyi.cn/xiju/2566087.htm)
+- [女子坐飞机看见空乘长相后泪崩](http://www.movie.hkepx.cn/xiju/1488804.htm)
+- [为什么现在年轻人越来越反感公司团建？难道真的是大家不合群了吗？](http://www.movie.hkepx.cn/movie/2815069.htm)
+- [一通电话救下全村27条人命](http://www.daogukj.com/4880877)
+- [金晨午餐肉言论引争议](http://www.daogukj.com/gyblgzpw/)
+- [卫健局介入15岁少年做CT摔落后身亡](http://www.daogukj.com/3742193)
 - [这个技艺不能失手，会它的只剩一个70岁老人](http://www.movie.hkepx.cn/xiju/8415908.htm)
-- [谷爱凌冬天爬长城](http://www.daogukj.com/yhmvbvtt/)
-- [家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？](http://www.movie.hkepx.cn/xiju/0383481.htm)
-- [结婚照走红女子回应容貌变化](http://www.daogukj.com/4405323)
-- [如果美国率先研发出AGI，并因此引发真正意义上的工业革命，我们如何应对？](http://www.play.hengshemaoyi.cn/kongbu/8684139.htm)
-- [这款中国玩具让美国孩子疯狂](http://www.daogukj.com/ydbbqbuc/)
-- [「玲珑心愿」特别纪念PV](http://www.play.hengshemaoyi.cn/kongbu/1055666.htm)
-- [《猫咪代码开源》](http://www.daogukj.com/5927597)
-- [持续低温广东人仍坚持天天洗澡，这一习惯背后有哪些现实考量？](http://www.daogukj.com/3691526)
-- [卫健局介入15岁少年做CT摔落后身亡](http://www.movie.hkepx.cn/xiju/5241943.htm)
-- [【独家】《三体短篇集：平行之境》第2集 火鸡科学家【12月国创】](http://www.play.hengshemaoyi.cn/kongbu/2908196.htm)
+- [上海给打车“立新规矩”有何考量](http://www.daogukj.com/yhmvbvtt/)
+- [【特效向】新宿·终鸡之战](http://www.movie.hkepx.cn/xiju/0383481.htm)
+- [为什么NBA有那么多录像分析师出身的主教练，而王仕鹏却认为「录像分析师当主教练纯胡闹」呢？](http://www.daogukj.com/4405323)
+- [《猫咪代码开源》](http://www.play.hengshemaoyi.cn/kongbu/8684139.htm)
+- [女员工转正怀孕个体户承担高额社保](http://www.daogukj.com/ydbbqbuc/)
+- [搞政变为什么不能砍预算？【奇葩小国54】](http://www.play.hengshemaoyi.cn/kongbu/1055666.htm)
+- [李乃文应该点名吗](http://www.daogukj.com/5927597)
+- [《权御天下》经典开唱，洛天依联动实机来袭！](http://www.daogukj.com/3691526)
+- [PEL补偿方案](http://www.movie.hkepx.cn/xiju/5241943.htm)
+- [“前额叶训练”刷屏 练的到底是啥](http://www.play.hengshemaoyi.cn/kongbu/2908196.htm)
 - [宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】](http://www.play.hengshemaoyi.cn/kongbu/6143559.htm)
-- [今年国内油价以下跌收官](http://www.play.hengshemaoyi.cn/xiju/9656675.htm)
-- [终于有人把什么是年终奖说清楚了](http://www.play.hengshemaoyi.cn/kongbu/3750114.htm)
-- [“前额叶训练”刷屏 练的到底是啥](http://www.daogukj.com/9555051)
-- [胡先煦李宛妲做客刘畊宏直播间](http://www.play.hengshemaoyi.cn/kongbu/3002013.htm)
+- [评论员：特朗普难阻中美贸易战升级](http://www.play.hengshemaoyi.cn/xiju/9656675.htm)
+- [哈利·波特和赫敏为何没有发展成恋人关系？](http://www.play.hengshemaoyi.cn/kongbu/3750114.htm)
+- [杜兰特晒亚当斯被法尔锁喉照](http://www.daogukj.com/9555051)
+- [你跟你老公也没血脉关系](http://www.play.hengshemaoyi.cn/kongbu/3002013.htm)
 
 </details>
 
 ## 原始来源
 
-- [如何评价孟加拉国官宣采购20架歼-10？](https://www.zhihu.com/question/2119447316532876945)
+- [如何看待Deepseek拿着最少的卡却被抱着最大的期望？](https://www.zhihu.com/question/2119460478824996971)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: e670a9da6c74079925fc -->
+<!-- content-fingerprint: c69c21821ca0d1d2041f -->
