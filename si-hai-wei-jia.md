@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？
+# 麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？
 
-> 来源：知乎热榜 · 排名：第 1 位 · 热度：803 万热度 · 分类：问答 · 更新：2026-12-26T12:52:05+08:00
+> 来源：知乎热榜 · 排名：第 1 位 · 热度：932 万热度 · 分类：问答 · 更新：2026-12-26T19:27:02+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？”位列第 1 位，公开热度指标为 803 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？”位列第 1 位，公开热度指标为 932 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12 月 25 日消息，美国 NBC 报道，一名 24 岁 SpaceX 员工因长期高强度工作，于今年 7 月 28 日自杀身亡，其母亲已于当地时间 12 月 22 日向美国联邦法院起诉 SpaceX。 IT之家援引博文介绍，死者名为伊莱贾 · 戴尔 · 巴克利（Elijah Dale Barclay），来自美国南卡罗来纳州，在马斯克旗下 SpaceX 公司星舰发动机总装部门担任集成技术员。 巴克莱 19 岁起便受慢性背痛困扰，后被诊断为中轴型脊柱关节炎，于 2026 年 7 月 28 日自杀身亡，当天他原本与一名风湿病专科医生有预约，但因工作安排而错过
+来源公开摘要显示：近日，有消费者反映河南市场的麦当劳餐厅暂停营业。对此，麦当劳中国对界面新闻表示，根据特许经营协议，麦当劳中国已启动终止河南迈乐加餐厅食品有限公司（以下简称“迈乐加”）特许经营权的程序。 “在相关部门的指导下，麦当劳中国正与迈乐加商讨通过资产回购将迈乐加经营的相关餐厅转为直营的方案。具体方案及过渡安排仍在商讨中。”该公司表示。 麦当劳中国称，过渡期间，迈乐加应按照协议约定维持相关餐厅正常、稳定运营，并作为独立经营主体，依法履行支付员工工资、结算供应商款项等义务。目前，迈乐加经营的部分麦当劳餐厅调整了营业时间或暂时关闭。该决定由迈乐加单方面作出。麦当劳中国回
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -19,80 +19,80 @@
 ## 相关热点
 
 - [【独家】《凡人修仙传之慕兰之战》第30集【总第206集】](wu-gu-feng-deng.md)
-- [妈妈陪读职高孩子 爸爸第一个反对](liu-shen-wu-zhu.md)
-- [存储芯片价格或将反转](qi-shang-ba-xia.md)
-- [七旬老人买889万元保险无力续缴](ba-mian-ling-long.md)
+- [中纪委：严防年底突击花钱](liu-shen-wu-zhu.md)
+- [白小纯青稚33雕稳健跨年陪看](qi-shang-ba-xia.md)
+- [“焚书”训AI美国公司遭抵制](ba-mian-ling-long.md)
 
 ## 站内推荐
 
-- [钱永刚教授提出家长要先搞清孩子是不是读书的料，读书并非越多越好，该观点值得普通家庭借鉴吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [真正的自我接纳，是「允许自己摆烂」，还是「逼自己变好」？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [王者荣耀王昭君](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [张雪：活人感的矛与盾](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [华谊要拍 AI电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI电影能救华谊吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [《柳叶刀》研究称奥司他韦对危重流感患者或增加死亡风险，普通患者还能吃吗？日常该如何安全使用奥司他韦？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [换个后视镜花了近6000元，为什么新能源车买得起修不起？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [如何评价网络视频《绿皮车火了？错，它快完蛋了!》？你是否支持视频中博主的观点？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [《旋转の餐厅》](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [王楚然经纪人疑似下场回击金晨](http://www.daogukj.com/7394302)
-- [史诗级农村大片！化形大妖大战农民！](http://www.movie.hkepx.cn/movie/0790865.htm)
-- [初中生在校打羽毛球被同学击中眼睛，八级伤残索赔28万，法院判同学无责、学校承担20%责任，合理吗？](http://www.play.hengshemaoyi.cn/kongbu/0080064.htm)
-- [钱永刚教授提出家长要先搞清孩子是不是读书的料，读书并非越多越好，该观点值得普通家庭借鉴吗？](http://www.movie.hkepx.cn/xiju/6065240.htm)
-- [怎么看 OpenAI 首次披露 7 个未发布内部模型，2026 年模型能力指数增量是去年的2.37倍？](http://www.play.hengshemaoyi.cn/xiju/2853367.htm)
-- [在这个小镇，每个人出生自带稀有度](http://www.daogukj.com/thgdlrxk/)
-- [李隆基真的喜欢杨玉环嘛？](http://www.play.hengshemaoyi.cn/kongbu/8970893.htm)
-- [薛记红薯因韩国游客追捧突然走红，但国内消费者仍吐槽其价格偏高，为啥同一款产品在中韩消费者眼中评价不同？](http://www.daogukj.com/qqvbmaen/)
-- [田曦薇张凌赫 脚尖摩挲](http://www.movie.hkepx.cn/xiju/4761615.htm)
-- [存储芯片价格或将反转](http://www.play.hengshemaoyi.cn/kongbu/9689170.htm)
-- [拆迁款487万不买房住酒店](http://www.play.hengshemaoyi.cn/kongbu/5422446.htm)
-- [假如你和十万人一起剪头发【AI全民制作人】](http://www.daogukj.com/6313812)
-- [2627赛季NBA常规赛76人126:104湖人，詹姆斯布朗尼上演首次父子对决，如何评价这场比赛？](http://www.daogukj.com/wczbkkvt/)
-- [俞敏洪在冰雪大世界喊话雷军请吃饭](http://www.movie.hkepx.cn/movie/7868565.htm)
-- [金价暴跌核心原因](http://www.play.hengshemaoyi.cn/xiju/1049247.htm)
-- [30项硬举措护航民营经济](http://www.movie.hkepx.cn/xiju/9222700.htm)
-- [95后女生担心被哥嫂吃绝户立遗嘱](http://www.movie.hkepx.cn/xiju/4060100.htm)
+- [如何评价综艺《喜人奇妙夜 3》第三期（下）？](http://www.daogukj.com/7394302)
+- [【终末地】管理员：“我平等地爱着所有人！！！”](http://www.movie.hkepx.cn/movie/0790865.htm)
+- [男子徒步被困获救后需付2.7万救援费](http://www.play.hengshemaoyi.cn/kongbu/0080064.htm)
+- [华谊要拍 AI电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI电影能救华谊吗？](http://www.movie.hkepx.cn/xiju/6065240.htm)
+- [林更新虞书欣澄清恋情传闻](http://www.play.hengshemaoyi.cn/xiju/2853367.htm)
+- [TES.369断开链接](http://www.daogukj.com/thgdlrxk/)
+- [上海打车5公里加价180元仍没车](http://www.play.hengshemaoyi.cn/kongbu/8970893.htm)
+- [刘德华女儿再次现身演唱会](http://www.daogukj.com/qqvbmaen/)
+- [10元咖啡10元肠粉100块没了](http://www.movie.hkepx.cn/xiju/4761615.htm)
+- [白小纯青稚33雕稳健跨年陪看](http://www.play.hengshemaoyi.cn/kongbu/9689170.htm)
+- [一个综艺咋闹成这样了](http://www.play.hengshemaoyi.cn/kongbu/5422446.htm)
+- [3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】](http://www.daogukj.com/6313812)
+- [特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？](http://www.daogukj.com/wczbkkvt/)
+- [四川泸州市泸县发生4.5级地震](http://www.movie.hkepx.cn/movie/7868565.htm)
+- [现在就出发](http://www.play.hengshemaoyi.cn/xiju/1049247.htm)
+- [看2026中国科技高燃时刻](http://www.movie.hkepx.cn/xiju/9222700.htm)
+- [李白全新联动皮肤波风水门登场！](http://www.movie.hkepx.cn/xiju/4060100.htm)
 - [【独家】《凡人修仙传之慕兰之战》第30集【总第206集】](http://www.play.hengshemaoyi.cn/xiju/9225996.htm)
-- [中国AI公司拒绝向Anthropic授权](http://www.daogukj.com/jjlkzcvz/)
-- [乘客凌晨2点起床赶地铁22号线首发](http://www.play.hengshemaoyi.cn/kongbu/7887783.htm)
-- [铜陵一企业火灾致4人死亡](http://www.play.hengshemaoyi.cn/xiju/9323332.htm)
-- [女子一周内累计变现4公斤黄金](http://www.daogukj.com/drcaefzl/)
-- [【HP】剧版《哈利波特》纯主观剧透点评！真的不错！](http://www.movie.hkepx.cn/movie/8281256.htm)
-- [泡泡玛特旗下星星人成为羊年春晚吉祥物，如何评价这次跨界合作？](http://www.daogukj.com/rrxeunix/)
-- [2027是无春年不宜婚嫁？专家辟谣](http://www.play.hengshemaoyi.cn/xiju/6790584.htm)
-- [舅舅出4万供上学 外甥毕业拒还钱](http://www.daogukj.com/qekijaaa/)
-- [路牌为什么大多是蓝色](http://www.play.hengshemaoyi.cn/xiju/1871248.htm)
-- [信心从“向上箭头”里读出来](http://www.play.hengshemaoyi.cn/xiju/3176184.htm)
-- [这些降雪天气相关信息都是假的](http://www.play.hengshemaoyi.cn/xiju/2566087.htm)
-- [22岁乡镇女教师厕所烧炭中毒身亡](http://www.movie.hkepx.cn/xiju/1488804.htm)
-- [各地游客齐聚韶山缅怀毛泽东](http://www.movie.hkepx.cn/movie/2815069.htm)
-- [后会友期节目组太傲慢了](http://www.daogukj.com/4880877)
-- [李雪琴和刘浩存同框被网友形容一样瘦](http://www.daogukj.com/gyblgzpw/)
-- [中国人均每年吃巧克力不到100克](http://www.daogukj.com/3742193)
-- [和Links徒步三天，拍出了影视飓风最长的一期](http://www.movie.hkepx.cn/xiju/8415908.htm)
-- [创造巴基斯坦（上） 英属印度·1940](http://www.daogukj.com/yhmvbvtt/)
-- [李勒优的拼豆店比晋妈的面馆生意好](http://www.movie.hkepx.cn/xiju/0383481.htm)
-- [校方回应乡镇女教师厕所烧炭身亡](http://www.daogukj.com/4405323)
-- [真正的自我接纳，是「允许自己摆烂」，还是「逼自己变好」？](http://www.play.hengshemaoyi.cn/kongbu/8684139.htm)
-- [子弹库战国帛书《四时令》回归祖国](http://www.daogukj.com/ydbbqbuc/)
-- [“祖国会记得我们，亲人会感激我们！"](http://www.play.hengshemaoyi.cn/kongbu/1055666.htm)
-- [《旋转の餐厅》](http://www.daogukj.com/5927597)
-- [15 岁少年做 CT 后摔落身亡疑似造影剂过敏，涉事各方该承担哪些责任？](http://www.daogukj.com/3691526)
-- [PEL](http://www.movie.hkepx.cn/xiju/5241943.htm)
-- [黄多多在妈妈的镜头下更漂亮了](http://www.play.hengshemaoyi.cn/kongbu/2908196.htm)
-- [蒲公英不屈](http://www.play.hengshemaoyi.cn/kongbu/6143559.htm)
-- [探访武汉东湖宾馆毛主席故居](http://www.play.hengshemaoyi.cn/xiju/9656675.htm)
-- [有钱不敢花？专家谈消费卡壳真正原因](http://www.play.hengshemaoyi.cn/kongbu/3750114.htm)
-- [dota中一方技能无CD不耗蓝，一方出门满级6神装，哪一遍赢面更大？](http://www.daogukj.com/9555051)
-- [为啥有那么多人相信有假鸡蛋的原因](http://www.play.hengshemaoyi.cn/kongbu/3002013.htm)
+- [湖南卫视跨年陪看](http://www.daogukj.com/jjlkzcvz/)
+- [华发股份完成向控股股东 110 亿元永续债权融资，为什么是永续债而不是注资？](http://www.play.hengshemaoyi.cn/kongbu/7887783.htm)
+- [蒲公英不屈](http://www.play.hengshemaoyi.cn/xiju/9323332.htm)
+- [胡海泉被传炒股亏钱 尹正刷礼物安慰](http://www.daogukj.com/drcaefzl/)
+- [个人所得税APP更名个人税费](http://www.movie.hkepx.cn/movie/8281256.htm)
+- [22岁乡镇女教师厕所烧炭身亡](http://www.daogukj.com/rrxeunix/)
+- [安徽铜陵6人吃毒狗死亡系谣言](http://www.play.hengshemaoyi.cn/xiju/6790584.htm)
+- [减脂肪肝不用饿肚子](http://www.daogukj.com/qekijaaa/)
+- [关于《复仇者联盟 5》你最想吐槽的是什么？](http://www.play.hengshemaoyi.cn/xiju/1871248.htm)
+- [2026这些突破振奋人心](http://www.play.hengshemaoyi.cn/xiju/3176184.htm)
+- [专家辟谣2027是无春年不宜婚嫁](http://www.play.hengshemaoyi.cn/xiju/2566087.htm)
+- [四川泸州市发生4.5级地震](http://www.movie.hkepx.cn/xiju/1488804.htm)
+- [金门县新任卫生局长曾在大陆求学工作](http://www.movie.hkepx.cn/movie/2815069.htm)
+- [信奉章鱼的邪教组织，竟然227名教徒集体死亡......](http://www.daogukj.com/4880877)
+- [古巴](http://www.daogukj.com/gyblgzpw/)
+- [PEL选手挂牌名单公示](http://www.daogukj.com/3742193)
+- [《能不能放过我啊》](http://www.movie.hkepx.cn/xiju/8415908.htm)
+- [布朗尼单防詹姆斯 朱莉场边乐坏了](http://www.daogukj.com/yhmvbvtt/)
+- [父母跟子女聊天中觉得最困难的是什么？](http://www.movie.hkepx.cn/xiju/0383481.htm)
+- [国内 AI 普及率首次过半，当「会用 AI」成了职场基本盘，2027 年真正拉开差距的本事是什么？](http://www.daogukj.com/4405323)
+- [换个后视镜花了近6000元，为什么新能源车买得起修不起？](http://www.play.hengshemaoyi.cn/kongbu/8684139.htm)
+- [妈妈被孩子当众说丑崩溃流泪](http://www.daogukj.com/ydbbqbuc/)
+- [赶海看看能抓到啥好东西](http://www.play.hengshemaoyi.cn/kongbu/1055666.htm)
+- [【萌黄探秘】漩涡鸣人[阳之力]初爆料！将尾兽玉凝聚为螺旋手里剑！](http://www.daogukj.com/5927597)
+- [如何看待 BLG 夺冠五人组获得 2026 年度 LPL 最佳阵容？](http://www.daogukj.com/3691526)
+- [豆包反复提醒男子就医查出颅内出血](http://www.movie.hkepx.cn/xiju/5241943.htm)
+- [最新的1m高大雷霆龙卷风](http://www.play.hengshemaoyi.cn/kongbu/2908196.htm)
+- [侠客行](http://www.play.hengshemaoyi.cn/kongbu/6143559.htm)
+- [中国反制美国芯片法案有哪些手段](http://www.play.hengshemaoyi.cn/xiju/9656675.htm)
+- [中方敦促美方停止将科技问题政治化](http://www.play.hengshemaoyi.cn/kongbu/3750114.htm)
+- [这样的房子才是“好房子”](http://www.daogukj.com/9555051)
+- [四川泸州地震](http://www.play.hengshemaoyi.cn/kongbu/3002013.htm)
 
 </details>
 
 ## 原始来源
 
-- [SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？](https://www.zhihu.com/question/2119833953964253442)
+- [麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？](https://www.zhihu.com/question/2120075837743685781)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: a862d2980a228271deb4 -->
+<!-- content-fingerprint: a2b862bdbfee977ca44d -->
