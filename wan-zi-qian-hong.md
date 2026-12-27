@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 全国多地消费市场暖意浓
+# 如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？
 
-> 来源：今日头条热榜 · 排名：第 3 位 · 热度：6717064 · 更新：2026-12-27T13:59:15+08:00
+> 来源：知乎热榜 · 排名：第 3 位 · 热度：480 万热度 · 分类：问答 · 更新：2026-12-27T21:00:57+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“全国多地消费市场暖意浓”位列第 3 位，公开热度指标为 6717064。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？”位列第 3 位，公开热度指标为 480 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：【CNMO科技消息】近日，@中汽数研 发布的终端零售数据显示，2026年1-11月，起售价20万元以上汽车品牌销量排名中，特斯拉以44.45万辆位居第一，同比下降16.4%；小米以38.79万辆排名第二，同比增长7.3%。 CNMO科技注意到，排名第三至第五的品牌分别为宝马、理想和奥迪，累计销量依次为37.62万辆、36.24万辆和31.19万辆。其中，宝马同比下降21.4%，理想同比微增0.1%，奥迪同比下降30.4%。奔驰以29.13万辆排名第六，同比下降31.9%；问界以27.16万辆排名第七。 极氪、蔚来和丰田分列第八至第十位，销量分别为23.6
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [黑客借助AI攻击多家银企直联支付账户，有企业被盗百万元，将造成哪些影响？企业安全防护体系还能应对吗？](niao-yu-hua-xiang.md)
-- [TES.JackeyLove断开连接](shan-qing-shui-xiu.md)
-- [这种菜被称为“天然消炎药”](feng-he-ri-li.md)
-- [郑合惠子任宥纶吵着吵着亲上了](chun-nuan-hua-kai.md)
+- [勇气自心而生，怀着守护的信念抵达神通境界！](niao-yu-hua-xiang.md)
+- [“石榴姐”坐路边摊吃早餐无人识](shan-qing-shui-xiu.md)
+- [天霸](feng-he-ri-li.md)
+- [幽门螺杆菌致癌量排第一](chun-nuan-hua-kai.md)
 
 ## 站内推荐
 
-- [幽门螺杆菌致癌量排第一](https://github.com/vlo808155/hua-she-tian-zu/blob/main/san-xin-er-yi.md)
-- [上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wen-ji-qi-wu.md)
-- [马斯克明年计划采购2500亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/nan-yuan-bei-zhe.md)
-- [男子被十几年好友骗到缅甸被困79天](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zao-bi-tou-guang.md)
-- [现在就出发 资源位](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gao-zhan-yuan-zhu.md)
+- [跨年冷空气来袭 气温将大幅回落](https://github.com/vlo808155/hua-she-tian-zu/blob/main/san-xin-er-yi.md)
+- [网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wen-ji-qi-wu.md)
+- [人类明明是顶级杂食动物，胃酸接近食腐动物，为什么连生肉都不敢吃？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/nan-yuan-bei-zhe.md)
+- [TES 官宣 Jackeylove 离队，如何评价他在队的七年生涯？未来他还会继续征战赛场吗？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zao-bi-tou-guang.md)
+- [比亚迪于 12 月 27 日 19:00 举行智能化发布会，有哪些值得关注的亮点？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gao-zhan-yuan-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [这种菜被称为“天然消炎药”](http://www.play.hengshemaoyi.cn/kongbu/2243236.htm)
-- [华晨宇肋骨摔断了](http://www.movie.hkepx.cn/xiju/6258682.htm)
-- [那英唱了王菲的《主角》](http://www.daogukj.com/4199190)
-- [古巴国家主席穿军装视察武装力量](http://www.daogukj.com/ddksoogp/)
-- [怎么看马斯克公开 Grok 训练细节，22 万张 GB300 只需 20 天就能训练 3.6T模型？](http://www.daogukj.com/1151921)
-- [专家：美国AI巨头全球扫书需引起警惕](http://www.play.hengshemaoyi.cn/kongbu/6816049.htm)
-- [2026年国产电脑产业有哪些标志性进展？如何看待鸿蒙电脑累计发货量破100万？](http://www.daogukj.com/pclokhlt/)
-- [不该让奶奶看b站的](http://www.daogukj.com/1912371)
-- [乌军有新兵白发白胡须 穿拖鞋列队](http://www.daogukj.com/1276372)
-- [TES.JackeyLove断开连接](http://www.play.hengshemaoyi.cn/kongbu/3420758.htm)
-- [花椒的味道那么奇怪，为什么古代最高级别的宠爱会叫“椒房之宠”呢？](http://www.movie.hkepx.cn/xiju/9275339.htm)
-- [科学不存在了？和毕导一起找出AI视频！](http://www.play.hengshemaoyi.cn/kongbu/1292863.htm)
-- [赶海看看能抓到啥好东西](http://www.play.hengshemaoyi.cn/kongbu/1918014.htm)
-- [【亚某爆料时间】【瑶-霜冬藏】珍品传说皮肤爆料来啦~将瞬逝的美好，凝成永不凋落的花](http://www.play.hengshemaoyi.cn/xiju/0325633.htm)
-- [男子连续3个月晚饭只吃黄瓜没瘦](http://www.daogukj.com/3321605)
-- [“羡慕江浙沪独生子女”](http://www.movie.hkepx.cn/movie/8247920.htm)
-- [面对美国军事威胁，古巴已进入备战状态，古巴现有军事力量和防御体系能应对来自美国的压力吗？](http://www.play.hengshemaoyi.cn/kongbu/8269947.htm)
-- [请原地结婚](http://www.daogukj.com/7559408)
-- [公司强制每周六开会、缺会就扣钱，扣了一千多工资，法院最后判决全退了，为什么？](http://www.play.hengshemaoyi.cn/xiju/3926941.htm)
-- [瑞幸香港门店设计被嘲不懂本地文化](http://www.daogukj.com/qygrqwfc/)
-- [小狗车库被碾死主人称赔钱没多大意义](http://www.movie.hkepx.cn/movie/1898296.htm)
-- [大夫，我有病。](http://www.movie.hkepx.cn/xiju/9208788.htm)
-- [胖东来足金小羊吊坠卖爆了](http://www.play.hengshemaoyi.cn/kongbu/3841017.htm)
-- [王树国：我们太低估年轻人了](http://www.movie.hkepx.cn/movie/9300663.htm)
-- [曾辉曾因自卑主动和韩雨彤断联](http://www.play.hengshemaoyi.cn/xiju/8463817.htm)
-- [古巴国家主席：不会投降](http://www.daogukj.com/8278736)
-- [这节体育课，咱们上体育！！！](http://www.daogukj.com/8218886)
-- [张水华获福州马拉松国内第四](http://www.daogukj.com/etwnkcjm/)
-- [黑豹演员莱蒂希娅·赖特称卧推 130 公斤遭网友质疑，该成绩达成难度有多大？](http://www.daogukj.com/jbysyguh/)
-- [DeepSeek Harness](http://www.play.hengshemaoyi.cn/kongbu/9270404.htm)
-- [怎么看Hermes联创指控Anthropic强迫员工认同其理念，称其「极权邪教」，不认同就会被踢出去？](http://www.play.hengshemaoyi.cn/kongbu/1379349.htm)
-- [如何看待张雪悬赏 1000 万约孙继海与董路踢一场？口头承诺「喝麻了但算数」具备法律效力吗？](http://www.daogukj.com/9528300)
-- [雷军直播忘关礼物 脸上特效乱飞](http://www.movie.hkepx.cn/movie/6435439.htm)
-- [家里有这种插排的赶紧扔](http://www.movie.hkepx.cn/movie/4878992.htm)
-- [“西安城墙没有老砖”不实](http://www.movie.hkepx.cn/xiju/8029656.htm)
-- [这些高端食材为啥满大街都是？背后有你不知道的农业逻辑！【主播说三农】](http://www.daogukj.com/4914176)
-- [郑合惠子任宥纶吵着吵着亲上了](http://www.movie.hkepx.cn/xiju/5605421.htm)
-- [古巴称不会投降也不会措手不及](http://www.movie.hkepx.cn/xiju/8838856.htm)
-- [浙江一对楼上楼下邻居因噪音纠纷 3 年报警 250 多次，为什么会陷入长期拉锯？有啥好的解决办法吗？](http://www.movie.hkepx.cn/xiju/4562883.htm)
-- [幽门螺杆菌致癌量排第一](http://www.play.hengshemaoyi.cn/xiju/9673613.htm)
-- [进价381元的羽绒服胖东来仅售399元](http://www.daogukj.com/8978179)
-- [董子健 吴宜泽](http://www.play.hengshemaoyi.cn/kongbu/9386523.htm)
-- [男子被十几年好友骗到缅甸被困79天](http://www.movie.hkepx.cn/movie/8202567.htm)
-- [如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？](http://www.play.hengshemaoyi.cn/kongbu/7817316.htm)
-- [上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？](http://www.movie.hkepx.cn/xiju/8258278.htm)
-- [这才是水泊梁山！《水浒传》也有了黑神话式的过场动画【可灵AI动画百万挑战赛】](http://www.movie.hkepx.cn/movie/5226555.htm)
-- [TES宣布JackeyLove离队](http://www.daogukj.com/danezrrx/)
-- [古巴领导人最新发声：不会投降](http://www.play.hengshemaoyi.cn/kongbu/5916498.htm)
-- [买短途高铁蹭商务座饭将成历史](http://www.movie.hkepx.cn/xiju/2002414.htm)
-- [【五条悟子无伤宿傩】当然会赢的喵！【B站AI创造公开赛】](http://www.movie.hkepx.cn/xiju/4878037.htm)
+- [天霸](http://www.play.hengshemaoyi.cn/kongbu/2243236.htm)
+- [厦金大桥（厦门段）燃起“中国红”](http://www.movie.hkepx.cn/xiju/6258682.htm)
+- [《鬼灭之刃：无限城篇·黎明倒计时篇》一人历时5天做出103分钟大结局完整版！【年度动画巡礼】](http://www.daogukj.com/4199190)
+- [老师意外拍到两名学生并肩扫雪](http://www.daogukj.com/ddksoogp/)
+- [【纪录片】守护大三巴 01 共处之城](http://www.daogukj.com/1151921)
+- [压个纯裸配3-7倍镜M14（50W感谢 也附带装箱～）](http://www.play.hengshemaoyi.cn/kongbu/6816049.htm)
+- [bro以为自己开的是火箭（最帅的一集](http://www.daogukj.com/pclokhlt/)
+- [一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己](http://www.daogukj.com/1912371)
+- [女儿出嫁 父亲仍在旁边为她剥虾](http://www.daogukj.com/1276372)
+- [“石榴姐”坐路边摊吃早餐无人识](http://www.play.hengshemaoyi.cn/kongbu/3420758.htm)
+- [少年骑电车超速失控摔倒被碾身亡](http://www.movie.hkepx.cn/xiju/9275339.htm)
+- [外贸蓄能突围的增长答卷](http://www.play.hengshemaoyi.cn/kongbu/1292863.htm)
+- [感觉孙怡马上又要发文让吴宜泽滚了](http://www.play.hengshemaoyi.cn/kongbu/1918014.htm)
+- [医生回应女大学生感染尖锐湿疣不敢说](http://www.play.hengshemaoyi.cn/xiju/0325633.htm)
+- [泰罗 VS EX泰兰特 版权归属圆谷官方所有 内容仅供娱乐](http://www.daogukj.com/3321605)
+- [涨价、爆单 这一行业月薪过万急缺人](http://www.movie.hkepx.cn/movie/8247920.htm)
+- [哥德巴赫猜想多久会被AI解决？](http://www.play.hengshemaoyi.cn/kongbu/8269947.htm)
+- [杨超越春晚 小品](http://www.daogukj.com/7559408)
+- [捐赠藏品下落不明 上海：开展联合调查](http://www.play.hengshemaoyi.cn/xiju/3926941.htm)
+- [娃哈哈下沙基地通知员工返岗，逾期未返按旷工处理，降薪问题未解决，能以旷工为由开除吗？员工能拒绝返岗吗？](http://www.daogukj.com/qygrqwfc/)
+- [告别信 网红](http://www.movie.hkepx.cn/movie/1898296.htm)
+- [乌克兰人口较战前减少近一半](http://www.movie.hkepx.cn/xiju/9208788.htm)
+- [美军军舰被拍到出现在古巴近海，距离海滩约12公里，释放了什么信号？美古发生军事冲突的可能性有多大？](http://www.play.hengshemaoyi.cn/kongbu/3841017.htm)
+- [古巴驻法大使：我们会保卫祖国](http://www.movie.hkepx.cn/movie/9300663.htm)
+- [一口气了解2026全球经济](http://www.play.hengshemaoyi.cn/xiju/8463817.htm)
+- [抗衰老饮食“三吃七不吃”](http://www.daogukj.com/8278736)
+- [我到长春只办三件事，干饭！干饭！还是干饭！！](http://www.daogukj.com/8218886)
+- [鲁比奥为何在古巴问题上踩刹车](http://www.daogukj.com/etwnkcjm/)
+- [面对美国军事威胁，古巴已进入备战状态，古巴现有军事力量和防御体系能应对来自美国的压力吗？](http://www.daogukj.com/jbysyguh/)
+- [任珠峰被查](http://www.play.hengshemaoyi.cn/kongbu/9270404.htm)
+- [户籍显示“已死亡” 人却坐在派出所](http://www.play.hengshemaoyi.cn/kongbu/1379349.htm)
+- [张磊上海买6个苹果2178元](http://www.daogukj.com/9528300)
+- [【STN快报第8.5季32】身为一个音乐制作人，身上带扳手也是很合理的事吧](http://www.movie.hkepx.cn/movie/6435439.htm)
+- [央视暗访企业时一人跑来通风报信](http://www.movie.hkepx.cn/movie/4878992.htm)
+- [洗涤剂泡沫越多效果越好？不实](http://www.movie.hkepx.cn/xiju/8029656.htm)
+- [做题王被困在了那年苦夏【可灵AI动画百万挑战赛】](http://www.daogukj.com/4914176)
+- [幽门螺杆菌致癌量排第一](http://www.movie.hkepx.cn/xiju/5605421.htm)
+- [华晨宇肋骨摔断了](http://www.movie.hkepx.cn/xiju/8838856.htm)
+- [“我美吗” 你跑出去的那一瞬间绝美](http://www.movie.hkepx.cn/xiju/4562883.htm)
+- [跨年冷空气来袭 气温将大幅回落](http://www.play.hengshemaoyi.cn/xiju/9673613.htm)
+- [京沪高铁告别和谐号](http://www.daogukj.com/8978179)
+- [网红“欧阳户外”意外去世](http://www.play.hengshemaoyi.cn/kongbu/9386523.htm)
+- [TES 官宣 Jackeylove 离队，如何评价他在队的七年生涯？未来他还会继续征战赛场吗？](http://www.movie.hkepx.cn/movie/8202567.htm)
+- [有网友发现 2027 年日历和 2021 年一模一样，为啥会出现这种情况？有多罕见？](http://www.play.hengshemaoyi.cn/kongbu/7817316.htm)
+- [网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？](http://www.movie.hkepx.cn/xiju/8258278.htm)
+- [TES.JackeyLove断开连接](http://www.movie.hkepx.cn/movie/5226555.htm)
+- [马斯克 AI](http://www.daogukj.com/danezrrx/)
+- [江西省委原常委任珠峰被查](http://www.play.hengshemaoyi.cn/kongbu/5916498.htm)
+- [深圳100冠军因充电宝被取消成绩](http://www.movie.hkepx.cn/xiju/2002414.htm)
+- [三亚发布寒冷预警 俄游客穿短袖出门](http://www.movie.hkepx.cn/xiju/4878037.htm)
 
 </details>
 
 ## 原始来源
 
-- [全国多地消费市场暖意浓](https://www.toutiao.com/article/7723709338224689683)
+- [如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？](https://www.zhihu.com/question/2119496449226569316)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: e3bfed255684992f15e7 -->
+<!-- content-fingerprint: 87c46780eca5a40b0131 -->
