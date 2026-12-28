@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 复联5这么拍！影院炸了我都夸它响！
+# 特朗普称古巴所有进攻性武器均被摧毁
 
-> 来源：哔哩哔哩热门 · 排名：第 1 位 · 热度：1279347 · 分类：日常 · 更新：2026-12-28T10:24:17+08:00
+> 来源：百度热搜 · 排名：第 1 位 · 热度：7713644 · 分类：热 · 更新：2026-12-28T18:16:08+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“复联5这么拍！影院炸了我都夸它响！”位列第 1 位，公开热度指标为 1279347，榜单分类为“日常”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“特朗普称古巴所有进攻性武器均被摧毁”位列第 1 位，公开热度指标为 7713644，榜单分类为“热”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊
+来源公开摘要显示：当地时间28日，美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `日常`
+`百度热搜` `实时热搜` `热点资讯` `热`
 
 ## 相关热点
 
-- [特朗普拒绝签署AI芯片出口法案](liu-shen-wu-zhu.md)
-- [我一会会会会会计的小李](qi-shang-ba-xia.md)
-- [特朗普：所有人都视台湾为中国一部分](ba-mian-ling-long.md)
-- [怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？](jiu-niu-yi-mao.md)
+- [青稚成立新公司](liu-shen-wu-zhu.md)
+- [网红铁头敲诈勒索获刑八年](qi-shang-ba-xia.md)
+- [比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？](ba-mian-ling-long.md)
+- [复联5这么拍！影院炸了我都夸它响！](jiu-niu-yi-mao.md)
 
 ## 站内推荐
 
-- [千万人看过的动画短片《一对儿》，拉片视频](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shan-qing-shui-xiu.md)
-- [床单换洗别凭感觉](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/ru-huo-ru-tu.md)
-- [“我的孩子只剩两块10厘米碎片”](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/chao-san-mu-si.md)
-- [文王](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jiao-ta-shi-di.md)
-- [杨超越春晚 小品](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/miao-bi-sheng-hua.md)
+- [特朗普称向古巴投下32枚精确制导炸弹](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shan-qing-shui-xiu.md)
+- [鲁比奥就美国对古巴发动打击发声](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/ru-huo-ru-tu.md)
+- [女子3个月不交物业费怼哑物业](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/chao-san-mu-si.md)
+- [古巴首都响起爆炸声](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jiao-ta-shi-di.md)
+- [DeepSeek工程师称要转业](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/miao-bi-sheng-hua.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [明星代言时间最长的品牌](http://www.movie.hkepx.cn/xiju/9473962.htm)
-- [20岁男演员推倒“私生饭”引热议](http://www.play.hengshemaoyi.cn/xiju/6014604.htm)
-- [网传新版《哈利·波特》黑人斯内普试映反馈不佳，经典角色改编该贴近原有印象还是允许新诠释？](http://www.daogukj.com/9950285)
-- [特朗普拒签芯片管制法案](http://www.daogukj.com/hdjwtczf/)
-- [2026 乒超总决赛男团决赛，山东魏桥·向尚运动 8-5 上海地产集团，夺得冠军，如何评价本场比赛？](http://www.movie.hkepx.cn/xiju/3930873.htm)
-- [普通人防呆指南](http://www.daogukj.com/lahsyiok/)
-- [许飞 退群](http://www.movie.hkepx.cn/movie/2808271.htm)
-- [贝利亚奥特曼：第一集](http://www.daogukj.com/pdxtjjps/)
-- [海南省省长要求查清谁在通风报信](http://www.movie.hkepx.cn/movie/8646334.htm)
-- [科学不存在了？和毕导一起找出AI视频！](http://www.play.hengshemaoyi.cn/kongbu/9976982.htm)
-- [中国室友称马斯克大学就想造电动车](http://www.play.hengshemaoyi.cn/xiju/9707056.htm)
-- [最小的一批00后也要成年了](http://www.daogukj.com/0662108)
-- [孙绍骋被公诉](http://www.daogukj.com/ytojyrlp/)
-- [《流浪地球》又一幻想被超越了](http://www.movie.hkepx.cn/xiju/5031303.htm)
-- [美国为何60年来极限施压古巴](http://www.movie.hkepx.cn/movie/6436180.htm)
-- [偷名状](http://www.daogukj.com/3990167)
-- [大空头「迈克尔·伯里」做多AI仅隔7日就再次做空，并警告AI泡沫已破裂，2027将真相大白，你怎么看？](http://www.movie.hkepx.cn/xiju/2312432.htm)
-- [文王](http://www.movie.hkepx.cn/xiju/8661033.htm)
-- [这些新规1月1日起实施](http://www.daogukj.com/0078862)
-- [16岁女生持刀伤人被抓](http://www.play.hengshemaoyi.cn/xiju/2664715.htm)
-- [曝内娱大部分明星都接不到剧本](http://www.daogukj.com/4309889)
-- [日本网民反思：中国GDP约为日本5倍](http://www.daogukj.com/nprhrdaf/)
-- [后会友期 母带](http://www.movie.hkepx.cn/movie/1442506.htm)
-- [青稚竟然被赵冬苓夸了](http://www.daogukj.com/4057647)
-- [有冬瓜、南瓜和西瓜，那么“北瓜”这个名字为什么没有流传开来？](http://www.play.hengshemaoyi.cn/xiju/2072610.htm)
-- [【导剪完整版】灭建国，一起去吃午饭！！！](http://www.play.hengshemaoyi.cn/xiju/3398470.htm)
-- [95 后女生担心被哥嫂「吃绝户」立遗嘱赠财产给好友，这类遗赠需要注意哪些关键事项？](http://www.play.hengshemaoyi.cn/kongbu/3186995.htm)
-- [特朗普：所有人都视台湾为中国一部分](http://www.play.hengshemaoyi.cn/kongbu/5007418.htm)
-- [地球已经不能满足“基建狂魔”了](http://www.movie.hkepx.cn/xiju/7985479.htm)
-- [“我的孩子只剩两块10厘米碎片”](http://www.movie.hkepx.cn/movie/2019373.htm)
-- [床单换洗别凭感觉](http://www.daogukj.com/4851140)
-- [鲸 叫 合 集 1-11](http://www.daogukj.com/ssypiueg/)
-- [我一会会会会会计的小李](http://www.play.hengshemaoyi.cn/xiju/4814913.htm)
-- [谭松韵：自己体重达到新低](http://www.play.hengshemaoyi.cn/kongbu/2834782.htm)
-- [“碎片化睡眠”正在悄悄伤害身体](http://www.daogukj.com/lzxgwnjt/)
-- [胡歌唐嫣发文缅怀游本昌](http://www.movie.hkepx.cn/xiju/4607012.htm)
-- [bro以为自己开的是火箭（最帅的一集](http://www.movie.hkepx.cn/movie/8010450.htm)
-- [加共体对美国军事威胁古巴表示关切](http://www.play.hengshemaoyi.cn/xiju/4177688.htm)
-- [蒙古国 79%国土被积雪覆盖遭遇白灾，为什么这次白灾这么严重？可采取哪些针对性减灾措施？](http://www.play.hengshemaoyi.cn/xiju/4962736.htm)
-- [一口气了解2026全球经济](http://www.play.hengshemaoyi.cn/kongbu/4306423.htm)
-- [【独家】牧神记 第115集 率性所行](http://www.movie.hkepx.cn/xiju/4057893.htm)
-- [萨伊契奇当选塞尔维亚总统](http://www.daogukj.com/mgibxpfj/)
-- [上海警方通报16岁女生持刀伤人事件](http://www.movie.hkepx.cn/movie/3059200.htm)
-- [高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？](http://www.play.hengshemaoyi.cn/xiju/0234754.htm)
-- [水果店6个苹果2178元？店方：有玫瑰味](http://www.play.hengshemaoyi.cn/kongbu/6547374.htm)
-- [特朗普：美国有机会“解放古巴”](http://www.play.hengshemaoyi.cn/kongbu/7393546.htm)
-- [特朗普强调芯片都是中国台湾制造](http://www.movie.hkepx.cn/xiju/2631994.htm)
-- [何刚称余承东当年临时宣布只做鸿蒙未提前和团队商量，这类决策有哪些利弊？](http://www.play.hengshemaoyi.cn/xiju/8280824.htm)
-- [比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？](http://www.daogukj.com/qfedcfsy/)
-- [陕西渭南一学校被曝强制办理饭卡，每月750元餐费，这类强制要求办卡的行为合规吗？](http://www.daogukj.com/djjsqhar/)
+- [井柏然嘴角都要压不住了](http://www.movie.hkepx.cn/xiju/9473962.htm)
+- [美国打击古巴“时机耐人寻味”](http://www.play.hengshemaoyi.cn/xiju/6014604.htm)
+- [特朗普称除非古巴试图报复，否则不打算再次打击古巴，释放哪些信号？美国是「速通」古巴了吗？](http://www.daogukj.com/9950285)
+- [古巴首都居民：整座城市就像座墓地](http://www.daogukj.com/hdjwtczf/)
+- [假如黄眉如愿以偿吃了唐僧并代替唐僧去取经，到了西天大雷音寺他敢推门进去吗？](http://www.movie.hkepx.cn/xiju/3930873.htm)
+- [《绝区零》卡芙卡角色展示 | 蛛丝码迹](http://www.daogukj.com/lahsyiok/)
+- [A股缩量近千亿元超3300只个股下跌](http://www.movie.hkepx.cn/movie/2808271.htm)
+- [多部门研究部署 2027年要做这些事](http://www.daogukj.com/pdxtjjps/)
+- [特朗普：所有人都视台湾为中国一部分](http://www.movie.hkepx.cn/movie/8646334.htm)
+- [四分钟认识15种唱法技术](http://www.play.hengshemaoyi.cn/kongbu/9976982.htm)
+- [中国高铁第一大省又易主了](http://www.play.hengshemaoyi.cn/xiju/9707056.htm)
+- [特朗普：对古巴的打击“完全成功”](http://www.daogukj.com/0662108)
+- [曝内娱大部分明星都接不到剧本](http://www.daogukj.com/ytojyrlp/)
+- [美防长称F-35战机对古巴实施打击](http://www.movie.hkepx.cn/xiju/5031303.htm)
+- [美方被曝要求古巴领导人流亡土耳其](http://www.movie.hkepx.cn/movie/6436180.htm)
+- [互相暗恋的爱情【可灵AI动画百万挑战赛】](http://www.daogukj.com/3990167)
+- [小店员工刚缴社保就说怀孕，店主称其压力大难承受，你怎么看待孕期劳动者权益与小微个体户用工成本间的矛盾？](http://www.movie.hkepx.cn/xiju/2312432.htm)
+- [古巴首都响起爆炸声](http://www.movie.hkepx.cn/xiju/8661033.htm)
+- [美国打击古巴](http://www.daogukj.com/0078862)
+- [郑合惠子回应被任宥纶说狡猾](http://www.play.hengshemaoyi.cn/xiju/2664715.htm)
+- [不打HPV疫苗不让入团](http://www.daogukj.com/4309889)
+- [伊朗谴责美国侵略古巴](http://www.daogukj.com/nprhrdaf/)
+- [鲁比奥正与古巴领导人直接会谈](http://www.movie.hkepx.cn/movie/1442506.htm)
+- [鲁比奥就美国袭击古巴发声](http://www.daogukj.com/4057647)
+- [【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】](http://www.play.hengshemaoyi.cn/xiju/2072610.htm)
+- [一口气了解2026全球经济](http://www.play.hengshemaoyi.cn/xiju/3398470.htm)
+- [怎么看 Claude 内置加密风控模块，连 Win 有没有激活、代理、5 秒内键鼠操作次数都要检查？](http://www.play.hengshemaoyi.cn/kongbu/3186995.htm)
+- [比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？](http://www.play.hengshemaoyi.cn/kongbu/5007418.htm)
+- [特朗普发布多张疑似哈瓦那港的照片](http://www.movie.hkepx.cn/xiju/7985479.htm)
+- [女子3个月不交物业费怼哑物业](http://www.movie.hkepx.cn/movie/2019373.htm)
+- [鲁比奥就美国对古巴发动打击发声](http://www.daogukj.com/4851140)
+- [贝利亚奥特曼：第一集](http://www.daogukj.com/ssypiueg/)
+- [网红铁头敲诈勒索获刑八年](http://www.play.hengshemaoyi.cn/xiju/4814913.htm)
+- [司机高速遇大腿粗蟒蛇吓得不敢下车](http://www.play.hengshemaoyi.cn/kongbu/2834782.htm)
+- [古巴谴责美国发动侵略](http://www.daogukj.com/lzxgwnjt/)
+- [美顺与长生](http://www.movie.hkepx.cn/xiju/4607012.htm)
+- [走到哪吃到哪，今天来尝尝价值六七万的蓝鳍金枪鱼，口感怎么样～](http://www.movie.hkepx.cn/movie/8010450.htm)
+- [美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁，有哪些信息值得关注？](http://www.play.hengshemaoyi.cn/xiju/4177688.htm)
+- [《医闹失败》](http://www.play.hengshemaoyi.cn/xiju/4962736.htm)
+- [【亚某爆料时间】喜羊羊与灰太狼联动史诗限定嫦娥美羊羊爆料](http://www.play.hengshemaoyi.cn/kongbu/4306423.htm)
+- [老人每月可领数千元生活补助不实](http://www.movie.hkepx.cn/xiju/4057893.htm)
+- [海南省长：必须查清谁在通风报信](http://www.daogukj.com/mgibxpfj/)
+- [特朗普在海湖庄园下令打击古巴](http://www.movie.hkepx.cn/movie/3059200.htm)
+- [高市早苗这下玩大了](http://www.play.hengshemaoyi.cn/xiju/0234754.htm)
+- [米村拌饭涉罚站员工门店被差评](http://www.play.hengshemaoyi.cn/kongbu/6547374.htm)
+- [乌克兰人口较战前减少近一半，乌克兰该如何解决大规模人口流失问题？仅是俄乌停战能让海外流民重回乌克兰吗？](http://www.play.hengshemaoyi.cn/kongbu/7393546.htm)
+- [刘浩存被提问哭了](http://www.movie.hkepx.cn/xiju/2631994.htm)
+- [京沪高铁告别和谐号，仅需 4 小时 08 分即可「一站直达」，意味着啥？将给乘客带来哪些便利？](http://www.play.hengshemaoyi.cn/xiju/8280824.htm)
+- [「求你们都去吃水煮蛋」登上社交平台热搜，水煮蛋有什么营养价值？水煮蛋最好该怎么吃？什么时候吃？](http://www.daogukj.com/qfedcfsy/)
+- [【亚某爆料时间】喜羊羊与灰太狼联动史诗限定孙权喜羊羊爆料](http://www.daogukj.com/djjsqhar/)
 
 </details>
 
 ## 原始来源
 
-- [复联5这么拍！影院炸了我都夸它响！](https://b23.tv/BV1qo2LzGE4X)
+- [特朗普称古巴所有进攻性武器均被摧毁](https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%A4%E5%B7%B4%E6%89%80%E6%9C%89%E8%BF%9B%E6%94%BB%E6%80%A7%E6%AD%A6%E5%99%A8%E5%9D%87%E8%A2%AB%E6%91%A7%E6%AF%81&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: ed969aa3a39b6a94b6b3 -->
+<!-- content-fingerprint: 234cc1402deabe2a7661 -->
