@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 《假如你是一个成纤维细胞》主人手一痒抠下痂，你又白干了？
+# 《绝区零》世界观PV | 旧都重建计划
 
-> 来源：哔哩哔哩热门 · 排名：第 3 位 · 热度：815541 · 分类：科学科普 · 更新：2026-12-30T15:37:45+08:00
+> 来源：哔哩哔哩热门 · 排名：第 3 位 · 热度：517598 · 分类：MAD·AMV · 更新：2026-12-30T23:34:51+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“《假如你是一个成纤维细胞》主人手一痒抠下痂，你又白干了？”位列第 3 位，公开热度指标为 815541，榜单分类为“科学科普”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“《绝区零》世界观PV | 旧都重建计划”位列第 3 位，公开热度指标为 517598，榜单分类为“MAD·AMV”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-哔哩哔哩热门本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：《旧都重建计划_第8194版》 撰稿人：Ghost 再改是狗。 …因包含Youkai在内的不可抗力导致的意外状况除外。 -领衔主演- Ghost ‌ -友情参演- 艾什莉·德拉格纳 梅洛·拉蒙蒂娅 洛维塔·佩罗 海德·加德纳 莱欧希娅·艾芙海姆 蕾欧娜·诺克图雅 莉莉丝·安提赫普 —— 欢迎来到罗斯凯利法！—— ▼《绝区零》3.5版本「在我们的时代里」将于1月13日上线！ 3.5版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到共计可领取加密母带×20，参与活动还可瓜分66亿菲林！
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `科学科普`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `MAD·AMV`
 
 ## 相关热点
 
-- [美国打古巴为什么日元先崩了](feng-he-ri-li.md)
-- [沈腾贾冰早就提醒金晨祸从口出](chun-nuan-hua-kai.md)
-- [多国提醒民众备些现金](qiu-gao-qi-shuang.md)
-- [鸿门宴上樊哙生吃了一个彘肩（猪前腿），为何没有感染细菌寄生虫等？](bing-tian-xue-di.md)
+- [女子婚前隐瞒双相 丈夫起诉撤销婚姻](feng-he-ri-li.md)
+- [美顺与长生作者没等到开播](chun-nuan-hua-kai.md)
+- [女子查出肺结节未复查2年后确诊肺癌](qiu-gao-qi-shuang.md)
+- [中公教育四连跌停，公司提示退市风险，何以至此？](bing-tian-xue-di.md)
 
 ## 站内推荐
 
-- [《原神》特别EP -「雪落」MV](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
-- [她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
-- [李阳街边跪拜环卫工引争议](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
-- [民办幼儿园关了 公办园怎么接住孩子](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
-- [鸿蒙为什么能闯出来](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
+- [羊村第六季（1）](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
+- [细品一下最近的评论区，完全绷不住](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
+- [地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
+- [A股全球排名倒数第二](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
+- [伊朗喊话向美国复仇](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [可能再也没有罚酒三杯了](http://www.movie.hkepx.cn/xiju/9107169.htm)
-- [鸿门宴上樊哙生吃了一个彘肩（猪前腿），为何没有感染细菌寄生虫等？](http://www.daogukj.com/2118100)
-- [「最快女教师」韦洁婷福州马拉松再次击败张水华，如何评价本场比赛二人的表现？](http://www.daogukj.com/4008344)
-- [你能接受参加火锅婚宴吗](http://www.play.hengshemaoyi.cn/kongbu/7615028.htm)
-- [我是王八](http://www.play.hengshemaoyi.cn/xiju/6049463.htm)
-- [华为：全球AI关键供应资源争夺白热化](http://www.play.hengshemaoyi.cn/xiju/3011019.htm)
-- [江苏发布寒潮蓝色预警](http://www.daogukj.com/hszupmxe/)
-- [怎么看《纽约时报》曝 Meta 首席 AI 官闭门录音，称人类太蠢了，AI 连创业者都能取代？](http://www.daogukj.com/4064184)
-- [谭秦东账户已达年收款上限](http://www.movie.hkepx.cn/xiju/6900043.htm)
-- [【战双帕弥什】七周年纪念动画 | 群星的归宿 Your Voice](http://www.movie.hkepx.cn/movie/5643633.htm)
-- [暖心小故事3..](http://www.daogukj.com/9009599)
-- [南京警方回应「南大碎尸案」仍在持续盯办，30 年命案积案通常如何「盯办」？还有哪些破案突破口？](http://www.daogukj.com/xuhetnch/)
-- [民办幼儿园关了 公办园怎么接住孩子](http://www.movie.hkepx.cn/movie/3450692.htm)
-- [A股收盘：全市场超4100只个股下挫](http://www.play.hengshemaoyi.cn/xiju/7219122.htm)
-- [丁程鑫听到青稚名字的反应](http://www.play.hengshemaoyi.cn/xiju/0509769.htm)
-- [曝孙怡说吴宜泽比董子健好看多了](http://www.daogukj.com/5496477)
-- [95岁劳尔·卡斯特罗放话宁死不被美军俘虏，他为何此时作出强硬表态？古巴正面临怎样的内外部压力？](http://www.play.hengshemaoyi.cn/kongbu/6052650.htm)
-- [英雄城南昌今年除夕为中国“守岁”](http://www.play.hengshemaoyi.cn/kongbu/3792780.htm)
-- [特朗普为何觉得对古巴行动能成功](http://www.play.hengshemaoyi.cn/kongbu/9692275.htm)
-- [谁还在喝茅台](http://www.play.hengshemaoyi.cn/kongbu/4655475.htm)
-- [如何看待北大院士团队 Nature 子刊论文 11285 个数据可被随机数生成器逐值复现？](http://www.daogukj.com/6439972)
-- [人社部明确2027年工资发放要求](http://www.movie.hkepx.cn/movie/8714906.htm)
-- [沈阳保洁大叔视频广告报价10万起](http://www.play.hengshemaoyi.cn/xiju/8105797.htm)
-- [如何看待乾隆皇帝多次给历代书画名作加以题跋并钤盖印玺？](http://www.movie.hkepx.cn/movie/8757141.htm)
-- [🔔他予回声StarToU |「PH:X」组合PV公开](http://www.daogukj.com/eagjoiap/)
-- [刘浩存新剧被指美化“被骗嫁给傻子”](http://www.play.hengshemaoyi.cn/xiju/9146558.htm)
-- [她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】](http://www.daogukj.com/kmomqrid/)
-- [当我跳入冰海，虎鲸向我游来...](http://www.play.hengshemaoyi.cn/xiju/3904561.htm)
-- [曝孙怡发给吴宜泽的视频](http://www.daogukj.com/mxxhzzoj/)
-- [黄金保值神话破灭](http://www.daogukj.com/3878784)
-- [古巴挨炸后敢不敢收回关塔那摩](http://www.daogukj.com/zkpqzjjl/)
-- [贾冰 优级午餐肉](http://www.movie.hkepx.cn/xiju/2484261.htm)
-- [如果你是西游记中的一个角色，包括漫天神佛，取经团队，一路妖魔，你最想成为哪个角色？](http://www.movie.hkepx.cn/xiju/8693395.htm)
-- [2026,你会如何描述这一年？](http://www.play.hengshemaoyi.cn/xiju/6071215.htm)
-- [怎么看 OpenAI 翁家翌用 365 字节 Python 搞定宇树机器人转笔，成功率达 89.2%？](http://www.play.hengshemaoyi.cn/kongbu/5541435.htm)
-- [不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚](http://www.daogukj.com/6739669)
-- [怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？](http://www.movie.hkepx.cn/movie/9062101.htm)
-- [李阳街边跪拜环卫工引争议](http://www.play.hengshemaoyi.cn/kongbu/4956160.htm)
-- [央视跨年阵容官宣](http://www.movie.hkepx.cn/movie/9855909.htm)
-- [新人在海底捞花2.2万办40桌婚宴](http://www.play.hengshemaoyi.cn/xiju/2496022.htm)
-- [2027年员工工资发放时间规定](http://www.play.hengshemaoyi.cn/kongbu/7048086.htm)
-- [英伟达新模型有多厉害](http://www.daogukj.com/0803688)
-- [凌晨收到验证码卡上超10万存款被转走](http://www.play.hengshemaoyi.cn/xiju/9996924.htm)
-- [原来卡芙卡是这么捡到流萤的？！【崩铁二创】](http://www.daogukj.com/ebzzkofo/)
-- [女子遭男网友猥亵受伤次日被拉黑](http://www.daogukj.com/1982276)
-- [当上领导之后，你们是不是也逐渐会发现，必须得去为难员工才可以？](http://www.daogukj.com/5145711)
-- [日本人跑到合肥看羊羊女团](http://www.daogukj.com/9197192)
-- [为什么动物是雄孔雀开屏雄狮有鬃毛，人类却是女性跳孔雀舞留长发？](http://www.daogukj.com/ngmslwod/)
-- [舌尖上的中庭【绯铃角魔篇】【AI全民制作人】](http://www.daogukj.com/8361807)
-- [华为今年销售收入预计超1万亿](http://www.daogukj.com/vyqctkoa/)
+- [六大商业银行集体发声](http://www.movie.hkepx.cn/xiju/9107169.htm)
+- [中公教育四连跌停，公司提示退市风险，何以至此？](http://www.daogukj.com/2118100)
+- [人社部明确2027年工资发放要求](http://www.daogukj.com/4008344)
+- [婚礼怎么操办不妨新人说了算](http://www.play.hengshemaoyi.cn/kongbu/7615028.htm)
+- [身体也许受限，但热爱从不被束缚](http://www.play.hengshemaoyi.cn/xiju/6049463.htm)
+- [大疆前员工跳槽拓竹引发竞业纠纷，拓竹称承担违约金，这笔账双方是怎么算的？新东家替员工付违约金常见吗？](http://www.play.hengshemaoyi.cn/xiju/3011019.htm)
+- [2026 年 1-11 月中国汽车出口 1092 万辆增 49%，后续增长空间有多大？](http://www.daogukj.com/hszupmxe/)
+- [如何看待演员孙怡回应与吴宜泽恋情，称「我承认对他有过好感，当小三我不认」？](http://www.daogukj.com/4064184)
+- [三星堆时间管理中](http://www.movie.hkepx.cn/xiju/6900043.htm)
+- [港媒报道香港禁止尊界 V800 入境，召回完成后重启审批，具体是什么情况？](http://www.movie.hkepx.cn/movie/5643633.htm)
+- [台球厅里以赌球为生的人台球技术有多好？](http://www.daogukj.com/9009599)
+- [李阳街头下跪致敬环卫工人，网友质疑其博流量，为啥这件事会引起争议？这种 「致敬」算不算消费劳动者？](http://www.daogukj.com/xuhetnch/)
+- [A股全球排名倒数第二](http://www.movie.hkepx.cn/movie/3450692.htm)
+- [吴宜泽回应和孙怡恋情](http://www.play.hengshemaoyi.cn/xiju/7219122.htm)
+- [社保参保缴费的5个误区](http://www.play.hengshemaoyi.cn/xiju/0509769.htm)
+- [董子健评论区现状](http://www.daogukj.com/5496477)
+- [在这个小镇上，每个人都必须串康神](http://www.play.hengshemaoyi.cn/kongbu/6052650.htm)
+- [宁德时代广告商标缩到和大众一样大](http://www.play.hengshemaoyi.cn/kongbu/3792780.htm)
+- [特朗普抱怨自己做什么都得不到认可](http://www.play.hengshemaoyi.cn/kongbu/9692275.htm)
+- [99%AI开发的国产独立游戏《装备大师》发售后卖了5w+份，对此你怎么看？](http://www.play.hengshemaoyi.cn/kongbu/4655475.htm)
+- [南京警方回应「南大碎尸案」仍在持续盯办，30 年命案积案通常如何「盯办」？还有哪些破案突破口？](http://www.daogukj.com/6439972)
+- [今夜A股迎来多则利好消息](http://www.movie.hkepx.cn/movie/8714906.htm)
+- [鲁比奥或成美国对古巴动武首个输家](http://www.play.hengshemaoyi.cn/xiju/8105797.htm)
+- [你们经历最社死的事情是什么？](http://www.movie.hkepx.cn/movie/8757141.htm)
+- [在你首页上躺一会](http://www.daogukj.com/eagjoiap/)
+- [重要排名公布：中美英位居世界前三](http://www.play.hengshemaoyi.cn/xiju/9146558.htm)
+- [细品一下最近的评论区，完全绷不住](http://www.daogukj.com/kmomqrid/)
+- [手机都用不明白的人，被迫开始研究AI。#摇滚 #AI #老年 #千问 #千问健康](http://www.play.hengshemaoyi.cn/xiju/3904561.htm)
+- [丁禹兮演唱会彩排](http://www.daogukj.com/mxxhzzoj/)
+- [陈立农 三斤石斑鱼](http://www.daogukj.com/3878784)
+- [如何看待GTA6 演员称"成年人玩游戏浪费时间"，自己戏里用三年敬业演活反派、戏外坦言自己从不玩游戏？](http://www.daogukj.com/zkpqzjjl/)
+- [蒙淇淇为孙怡发声](http://www.movie.hkepx.cn/xiju/2484261.htm)
+- [根本没有这样的超次元姐妹！！【绝区零×星穹铁道】](http://www.movie.hkepx.cn/xiju/8693395.htm)
+- [伊媒：伊朗科学家遭以色列暗杀](http://www.play.hengshemaoyi.cn/xiju/6071215.htm)
+- [班主任用戒尺打伤学生眉部致其缝针，教育局已责令涉事教师道歉，将该生调到其他班，如何评价这一处理结果？](http://www.play.hengshemaoyi.cn/kongbu/5541435.htm)
+- [打假网红「铁头」敲诈勒索案二审维持原判获刑八年，该判罚的依据是什么？](http://www.daogukj.com/6739669)
+- [关于年终奖的这些事你知道吗](http://www.movie.hkepx.cn/movie/9062101.htm)
+- [地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长](http://www.play.hengshemaoyi.cn/kongbu/4956160.htm)
+- [女子公筷吃散装区面食超市整盆销毁](http://www.movie.hkepx.cn/movie/9855909.htm)
+- [多人对追梦和浓眉的交易回应](http://www.play.hengshemaoyi.cn/xiju/2496022.htm)
+- [不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚](http://www.play.hengshemaoyi.cn/kongbu/7048086.htm)
+- [教育局回应班主任用戒尺打伤学生](http://www.daogukj.com/0803688)
+- [专访吴宜泽](http://www.play.hengshemaoyi.cn/xiju/9996924.htm)
+- [【剧情】终极三国（2009）01【陈德修 / 胡宇威】](http://www.daogukj.com/ebzzkofo/)
+- [美团外卖、淘宝闪购擅自修改商家价格、上架活动被罚200万，平台为何干预商家经营？普通消费者会受何影响？](http://www.daogukj.com/1982276)
+- [英国对美动武公开说不](http://www.daogukj.com/5145711)
+- [明年首批特别国债下达](http://www.daogukj.com/9197192)
+- [怎么看《纽约时报》曝 Meta 首席 AI 官闭门录音，称人类太蠢了，AI 连创业者都能取代？](http://www.daogukj.com/ngmslwod/)
+- [🔔他予回声StarToU |「PH:X」实机舞台](http://www.daogukj.com/8361807)
+- [教师法修改明确教育惩戒权](http://www.daogukj.com/vyqctkoa/)
 
 </details>
 
 ## 原始来源
 
-- [《假如你是一个成纤维细胞》主人手一痒抠下痂，你又白干了？](https://b23.tv/BV1Kt2TzcEu7)
+- [《绝区零》世界观PV | 旧都重建计划](https://b23.tv/BV14u2kzFEwL)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 9eb8e8e6e36f2107c432 -->
+<!-- content-fingerprint: 332c94ff2e96b6d38daa -->
