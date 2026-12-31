@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 我的第一个视频
+# 卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~
 
-> 来源：哔哩哔哩热门 · 排名：第 2 位 · 热度：379483 · 分类：日常 · 更新：2026-12-31T09:59:06+08:00
+> 来源：哔哩哔哩热门 · 排名：第 2 位 · 热度：685313 · 分类：影视剪辑 · 更新：2026-12-31T17:16:40+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“我的第一个视频”位列第 2 位，公开热度指标为 379483，榜单分类为“日常”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~”位列第 2 位，公开热度指标为 685313，榜单分类为“影视剪辑”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：欢迎回来朋友们，我是小坛 没有团队，只有爸爸和妈妈 所以更新的会比较慢谢谢 ：）
+来源公开摘要显示：越做越长了，我不知道能不能把控好节奏...本来想控制再3分钟以内的，做着做着怎么就这么长了，啊啊啊啊啊！！求求大伙点个小赞吧~
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `日常`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `影视剪辑`
 
 ## 相关热点
 
-- [2026 看中国创新滚烫时刻](bai-fa-bai-zhong.md)
-- [节前市场供应丰富消费持续升温](qian-jun-wan-ma.md)
-- [2026中国经济激活“大”的潜能](wan-zi-qian-hong.md)
-- [外卖补贴「十条」落地，平台不得强制商家骑手承担补贴成本，商家、骑手和消费者将受到哪些影响？](niao-yu-hua-xiang.md)
+- [中国人的文化生活蒸蒸日上](bai-fa-bai-zhong.md)
+- [没什么能阻挡中国科技创新的脚步](qian-jun-wan-ma.md)
+- [八组数据感受中国经济脉动](wan-zi-qian-hong.md)
+- [2027年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？](niao-yu-hua-xiang.md)
 
 ## 站内推荐
 
-- [2027 你有哪些愿望](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
-- [地表最强“跨年CP”](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
-- [跨年红包](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
-- [2027年存款利率还有下降空间吗](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
-- [多地或迎今冬以来最冷白天](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
+- [【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
+- [【IGN独家】《鸣潮》共鸣者「哀莫西什」演示](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
+- [腾讯提出三大方向](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
+- [赵丽颖 浪琴](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
+- [金正恩：朝中关系发展目标“5个最”](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [打假网红「铁头」敲诈勒索案二审维持原判获刑八年，该判罚的依据是什么？](http://www.daogukj.com/8025131)
-- [地球其实是蛋糕做的](http://www.daogukj.com/1259810)
-- [春晚小品《美队与钢铁侠》-复联5 加长篇](http://www.daogukj.com/3123281)
-- [华为Mate90系列降价](http://www.movie.hkepx.cn/movie/0347416.htm)
-- [地表最强“跨年CP”](http://www.daogukj.com/mojqmowq/)
-- [这又是谁的高考对手](http://www.movie.hkepx.cn/movie/8583613.htm)
-- [女大学生住青旅 老板称陪睡可减房费](http://www.movie.hkepx.cn/movie/7389207.htm)
-- [特朗普：强烈感受到普京希望结束冲突](http://www.movie.hkepx.cn/movie/7310795.htm)
-- [湖南跨年彩排节目单](http://www.daogukj.com/7749326)
-- [多地或迎今冬以来最冷白天](http://www.daogukj.com/4323075)
-- [科技巨头承认破坏性扫描纸质书训练AI](http://www.movie.hkepx.cn/movie/9488458.htm)
-- [如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的Gemini 权重是随机数？](http://www.movie.hkepx.cn/movie/2374212.htm)
-- [“美国对古巴发动战争 法国已投降”](http://www.play.hengshemaoyi.cn/kongbu/6947357.htm)
-- [老版《西游记》好在哪里？为什么现在技术进步了反而拍不出经典来了？](http://www.play.hengshemaoyi.cn/kongbu/2337845.htm)
-- [鸿茅药酒](http://www.play.hengshemaoyi.cn/kongbu/1751815.htm)
-- [白鹿红包](http://www.movie.hkepx.cn/movie/6531033.htm)
-- [跨年晚会阵容](http://www.daogukj.com/spbreewj/)
-- [悬疑神剧，高分完结！两季剧情无缝衔接，10年伏笔回收续写！韩剧《信号》续作《第二个信号》第四期](http://www.daogukj.com/gopjchhj/)
-- [2026认真生活的人都发光](http://www.movie.hkepx.cn/xiju/5337621.htm)
-- [多地临时叫停跨年活动](http://www.daogukj.com/niwgdgqs/)
-- [细品一下最近的评论区，完全绷不住](http://www.daogukj.com/nhoydtix/)
-- [三毛演员孟智超直言收入不够生活](http://www.movie.hkepx.cn/xiju/9013758.htm)
-- [在这个小镇上，每个人都必须串康神](http://www.daogukj.com/8222516)
-- [女生1天躺20小时刷视频分不清星期几](http://www.daogukj.com/2198681)
-- [如何看待演员孙怡回应与吴宜泽恋情，称「我承认对他有过好感，当小三我不认」？](http://www.daogukj.com/qjzpvrwa/)
-- [小米SU7碰撞测试博主「原来是翔翔啊」获刑一年八个月，如何从法律角度解读？给汽车测评行业带来哪些警示？](http://www.movie.hkepx.cn/xiju/3667958.htm)
-- [“你喜欢2026年吗”](http://www.play.hengshemaoyi.cn/kongbu/4406276.htm)
-- [金正恩：2027年更重视同中国关系](http://www.movie.hkepx.cn/xiju/0423343.htm)
-- [美国对古巴本土发起军事行动，传统避险货币日元反而大幅贬值，原因是啥？日本经济和产业结构发生了哪些变化？](http://www.movie.hkepx.cn/xiju/6831166.htm)
-- [宫百万已玩上新玩具活泼不少](http://www.movie.hkepx.cn/xiju/7701717.htm)
-- [多国提醒民众备些现金](http://www.play.hengshemaoyi.cn/kongbu/6449928.htm)
-- [如何看待「大查理论」趋势？你认为对科研来说是好事还是坏事？](http://www.movie.hkepx.cn/xiju/8472152.htm)
+- [伊斯坦布尔有那么多流浪猫，那里的小鸟为什么没有灭绝?](http://www.daogukj.com/8025131)
+- [A 股 2026 年收官，如何评价 2026 年的大 A 表现？有哪些惊喜和遗憾？](http://www.daogukj.com/1259810)
+- [为什么听到以前的红歌如歌唱祖国之类的，会感觉那么有力量以及朝气蓬勃？](http://www.daogukj.com/3123281)
+- [“你喜欢2026年吗”](http://www.movie.hkepx.cn/movie/0347416.htm)
+- [【IGN独家】《鸣潮》共鸣者「哀莫西什」演示](http://www.daogukj.com/mojqmowq/)
+- [我的第一个视频](http://www.movie.hkepx.cn/movie/8583613.htm)
+- [张水华不希望再被叫最快女护士](http://www.movie.hkepx.cn/movie/7389207.htm)
+- [《Fix you》](http://www.movie.hkepx.cn/movie/7310795.htm)
+- [美方再三确认“台湾是中国的一部分”](http://www.daogukj.com/7749326)
+- [金正恩：朝中关系发展目标“5个最”](http://www.daogukj.com/4323075)
+- [“打击范围 覆盖全球”](http://www.movie.hkepx.cn/movie/9488458.htm)
+- [为什么中国人能占据着世界最好的一块土地？](http://www.movie.hkepx.cn/movie/2374212.htm)
+- [《明日方舟》SideStory「再造霸迩萨」活动宣传PV](http://www.play.hengshemaoyi.cn/kongbu/6947357.htm)
+- [王楚钦孙颖莎拟授予运动健将称号](http://www.play.hengshemaoyi.cn/kongbu/2337845.htm)
+- [湖南卫视跨年节目单](http://www.play.hengshemaoyi.cn/kongbu/1751815.htm)
+- [吴宜泽目前世界排名第一](http://www.movie.hkepx.cn/movie/6531033.htm)
+- [国防部：藏南地区是中国领土](http://www.daogukj.com/spbreewj/)
+- [[UT]在这个世界上，不是杀人，就是被杀！Opus5.6](http://www.daogukj.com/gopjchhj/)
+- [【战双帕弥什】七周年纪念动画 | 群星的归宿 Your Voice](http://www.movie.hkepx.cn/xiju/5337621.htm)
+- [财务付错款钱进对方账户被银行划走](http://www.daogukj.com/niwgdgqs/)
+- [在你首页上躺一会](http://www.daogukj.com/nhoydtix/)
+- [吴宜泽说可以为了斯诺克放弃一切](http://www.movie.hkepx.cn/xiju/9013758.htm)
+- [网友因口渴怀疑自己有胰岛素抵抗，此后满屏都是这种病，如何避免这种「算法确诊」的情况呢？](http://www.daogukj.com/8222516)
+- [李阳向环卫工下跪视频已删除](http://www.daogukj.com/2198681)
+- [特朗普禁止中国汽车进入美国市场](http://www.daogukj.com/qjzpvrwa/)
+- [多地禁烧冥币纸钱将被纠错](http://www.movie.hkepx.cn/xiju/3667958.htm)
+- [格隆汇发布《中国名山负债额 TOP 10》，牛首山以 273.6 亿居首，名山是如何负债的？](http://www.play.hengshemaoyi.cn/kongbu/4406276.htm)
+- [中方回应“特朗普签署中国汽车禁令”](http://www.movie.hkepx.cn/xiju/0423343.htm)
+- [赵丽颖浪琴九年合作到期](http://www.movie.hkepx.cn/xiju/6831166.htm)
+- [腾讯全员信](http://www.movie.hkepx.cn/xiju/7701717.htm)
+- [冬季如何呵护心脏健康](http://www.play.hengshemaoyi.cn/kongbu/6449928.htm)
+- [校招 AI 相关岗位需求大量释放，非相关专业应届生如何才能进入 AI 行业？都有哪些可行路径？](http://www.movie.hkepx.cn/xiju/8472152.htm)
 - [【剧情】终极三国（2009）01【陈德修 / 胡宇威】](http://www.daogukj.com/5336794)
-- [她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】](http://www.daogukj.com/6170092)
-- [GTA6发售后当地汽车盗窃报警降33%，同期抢劫降一半，游戏真能压住现实犯罪吗？](http://www.play.hengshemaoyi.cn/kongbu/3423964.htm)
-- [动保组织称白虎宫百万吞咽功能受损，且伤害或不可逆，单从视频能判断出它目前的健康情况如何吗？](http://www.daogukj.com/3387155)
-- [长鑫科技闯入“无人区”](http://www.movie.hkepx.cn/xiju/5963440.htm)
-- [吴宜泽女朋友](http://www.daogukj.com/9693904)
-- [[UT]在这个世界上，不是杀人，就是被杀！Opus5.6](http://www.movie.hkepx.cn/movie/9348798.htm)
-- [洪磊任外交部副部长](http://www.play.hengshemaoyi.cn/kongbu/4289735.htm)
-- [港媒报道香港禁止尊界 V800 入境，召回完成后重启审批，具体是什么情况？](http://www.play.hengshemaoyi.cn/xiju/8095324.htm)
-- [中药材打膨大剂后药效明显缩水](http://www.movie.hkepx.cn/movie/1705456.htm)
-- [欺骗中央考核巡查组 沈阳康平县通报](http://www.play.hengshemaoyi.cn/xiju/6591875.htm)
-- [古特雷斯告别纽约联合国总部](http://www.movie.hkepx.cn/xiju/4301515.htm)
-- [2027年存款利率还有下降空间吗](http://www.play.hengshemaoyi.cn/xiju/0425611.htm)
-- [陈晓最长禁食72小时](http://www.play.hengshemaoyi.cn/kongbu/4452423.htm)
-- [网上下的盗版复仇者联盟4](http://www.play.hengshemaoyi.cn/xiju/1495833.htm)
-- [2026年最后一天](http://www.movie.hkepx.cn/xiju/7431738.htm)
-- [2026 看中国创新滚烫时刻](http://www.daogukj.com/pmdpqyts/)
-- [台球厅里以赌球为生的人台球技术有多好？](http://www.movie.hkepx.cn/movie/5542629.htm)
+- [真正的埃及人怎么看《替法老疼的人》](http://www.daogukj.com/6170092)
+- [小米SU7碰撞测试博主「原来是翔翔啊」获刑一年八个月，如何从法律角度解读？给汽车测评行业带来哪些警示？](http://www.play.hengshemaoyi.cn/kongbu/3423964.htm)
+- [一对新人在海底捞办40桌婚宴只花2.2万元，酒店20桌就要16万元，年轻人的选择会改变婚宴行业吗？](http://www.daogukj.com/3387155)
+- [跨年吃12颗葡萄许愿](http://www.movie.hkepx.cn/xiju/5963440.htm)
+- [三甲医生回应84岁老太患AI精神病](http://www.daogukj.com/9693904)
+- [地球其实是蛋糕做的](http://www.movie.hkepx.cn/movie/9348798.htm)
+- [俄防长：俄军几乎完全“解放”顿巴斯](http://www.play.hengshemaoyi.cn/kongbu/4289735.htm)
+- [中方敦促美方将不支持“台独”落实](http://www.play.hengshemaoyi.cn/xiju/8095324.htm)
+- [洪磊任外交部副部长](http://www.movie.hkepx.cn/movie/1705456.htm)
+- [欠银行十几万没还用9999手机号抵债](http://www.play.hengshemaoyi.cn/xiju/6591875.htm)
+- [女子回应父亲在新房玄关燃放烟花](http://www.movie.hkepx.cn/xiju/4301515.htm)
+- [赵丽颖 浪琴](http://www.play.hengshemaoyi.cn/xiju/0425611.htm)
+- [国防部：已向日方提出严正交涉](http://www.play.hengshemaoyi.cn/kongbu/4452423.htm)
+- [羊村第六季（1）](http://www.play.hengshemaoyi.cn/xiju/1495833.htm)
+- [前额叶很多人35岁开始衰退了](http://www.movie.hkepx.cn/xiju/7431738.htm)
+- [中国人的文化生活蒸蒸日上](http://www.daogukj.com/pmdpqyts/)
+- [建行等多只红利股全年涨超30%](http://www.movie.hkepx.cn/movie/5542629.htm)
 
 </details>
 
 ## 原始来源
 
-- [我的第一个视频](https://b23.tv/BV13H21zUESU)
+- [卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~](https://b23.tv/BV1w621ziEeM)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 3a607553825be5adb91c -->
+<!-- content-fingerprint: 09677a0be6c93eb25347 -->
