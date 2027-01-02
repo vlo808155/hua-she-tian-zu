@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？
+# 美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？
 
-> 来源：知乎热榜 · 排名：第 1 位 · 热度：1155 万热度 · 分类：问答 · 更新：2027-01-02T08:47:07+08:00
+> 来源：知乎热榜 · 排名：第 1 位 · 热度：5092 万热度 · 分类：问答 · 更新：2027-01-02T15:20:07+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？”位列第 1 位，公开热度指标为 1155 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？”位列第 1 位，公开热度指标为 5092 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：国家主席习近平发表二〇二七年新年贺词
+来源公开摘要显示：央视记者当地时间1月1日获悉，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。 稍早前，伊朗首都德黑兰和第二大城市马什哈德传出若干爆炸声。消息人士称特朗普下令对伊朗发动新一轮大规模空袭
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】](wu-gu-feng-deng.md)
-- [伊朗军方：已开始反击美以军事袭击](liu-shen-wu-zhu.md)
-- [女子怀孕36周做一大桌菜老公夸厉害](qi-shang-ba-xia.md)
-- [129万抗癌针纳入医保后降价超100万](ba-mian-ling-long.md)
+- [“姑娘你爸出轨了 为了你我没离婚”](wu-gu-feng-deng.md)
+- [跨年夜1.5万一晚的酒店都被订光了](liu-shen-wu-zhu.md)
+- [喜人奇妙夜3四大喜团集结](qi-shang-ba-xia.md)
+- [王传福向经销商发放近10亿元红包](ba-mian-ling-long.md)
 
 ## 站内推荐
 
-- [美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [如何评价库洛新游《不完全燃烧》长文表示自己不是MMO是AMO？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [特朗普证实袭击伊朗：规模实属罕见](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [美以对伊朗军事行动预计持续3至7天](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [特朗普称伊朗企图暗杀美国公职人员](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [曝以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，具体情况如何？若属实对伊朗及战事走势会有怎样的影响？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [替奶蛙唐的人【鬼畜星探】](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [以媒称评估认为伊朗最高领袖遇袭身亡](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [D社曝朴宝英孔明恋爱](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [AI让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [元旦假期多个热门景点“首日即高峰”](http://www.daogukj.com/7394302)
-- [第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】](http://www.movie.hkepx.cn/movie/0790865.htm)
-- [美顺与长生被指丑化泰国人](http://www.play.hengshemaoyi.cn/kongbu/0080064.htm)
-- [美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？](http://www.movie.hkepx.cn/xiju/6065240.htm)
-- [怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？](http://www.play.hengshemaoyi.cn/xiju/2853367.htm)
+- [韦东奕7年一剑论文差点被AI抢发](http://www.daogukj.com/7394302)
+- [【独家】《凡人修仙传之慕兰之战》第31集【总第207集】](http://www.movie.hkepx.cn/movie/0790865.htm)
+- [一夜过去 伊朗局势怎么样了](http://www.play.hengshemaoyi.cn/kongbu/0080064.htm)
+- [曝以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，具体情况如何？若属实对伊朗及战事走势会有怎样的影响？](http://www.movie.hkepx.cn/xiju/6065240.htm)
+- [南大碎尸案靠谱线索有哪些?](http://www.play.hengshemaoyi.cn/xiju/2853367.htm)
 - [新年启新程 开篇先清朗](http://www.daogukj.com/thgdlrxk/)
-- [AI让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？](http://www.play.hengshemaoyi.cn/kongbu/8970893.htm)
-- [美官员：对伊新一轮打击将持续数天](http://www.daogukj.com/qqvbmaen/)
-- [特朗普发表声明](http://www.movie.hkepx.cn/xiju/4761615.htm)
-- [女子怀孕36周做一大桌菜老公夸厉害](http://www.play.hengshemaoyi.cn/kongbu/9689170.htm)
-- [原主人否认虐待「宫百万」，称「保护组织负责人经常撒谎」，双方各执一词，真相究竟如何？你相信哪一方说辞？](http://www.play.hengshemaoyi.cn/kongbu/5422446.htm)
-- [跟B友汇报下，小漠已经上线了！](http://www.daogukj.com/6313812)
-- [羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？](http://www.daogukj.com/wczbkkvt/)
-- [专家：台湾地区绝无“单独海域主权”](http://www.movie.hkepx.cn/movie/7868565.htm)
-- [杨紫跨年夜台上变装原来是这样](http://www.play.hengshemaoyi.cn/xiju/1049247.htm)
-- [足迹2026](http://www.movie.hkepx.cn/xiju/9222700.htm)
-- [伊朗已导弹回击敌方目标](http://www.movie.hkepx.cn/xiju/4060100.htm)
-- [【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】](http://www.play.hengshemaoyi.cn/xiju/9225996.htm)
-- [皮卡晨50万年薪入职新景区](http://www.daogukj.com/jjlkzcvz/)
-- [漠河-44.2℃极寒天气现云海奇观](http://www.play.hengshemaoyi.cn/kongbu/7887783.htm)
-- [邓超昨天发疯今天拄拐](http://www.play.hengshemaoyi.cn/xiju/9323332.htm)
-- [被警方悬赏10万的伤人致死男子已投案](http://www.daogukj.com/drcaefzl/)
-- [美以行动代号“真正同盟”](http://www.movie.hkepx.cn/movie/8281256.htm)
-- [[大电影]朋友说我的家像后室…](http://www.daogukj.com/rrxeunix/)
-- [爸爸去哪儿杨阳洋官宣恋情](http://www.play.hengshemaoyi.cn/xiju/6790584.htm)
-- [“不倒翁小姐姐”正式演出 年薪50万](http://www.daogukj.com/qekijaaa/)
-- [【4K 60帧】怪盗团发来预告信！希林娜依·高唱响《女神异闻录5》经典战歌《Life Will Change》【2026B站跨年晚会单品】](http://www.play.hengshemaoyi.cn/xiju/1871248.htm)
-- [满怀热爱期许 追逐荣光梦想](http://www.play.hengshemaoyi.cn/xiju/3176184.htm)
+- [【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】](http://www.play.hengshemaoyi.cn/kongbu/8970893.htm)
+- [为什么草原只长草不长树呢？为什么会出现这种情况？](http://www.daogukj.com/qqvbmaen/)
+- [郭富城小女儿说不要再拍我了](http://www.movie.hkepx.cn/xiju/4761615.htm)
+- [喜人奇妙夜3四大喜团集结](http://www.play.hengshemaoyi.cn/kongbu/9689170.htm)
+- [怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？](http://www.play.hengshemaoyi.cn/kongbu/5422446.htm)
+- [贾玲 如果把我换成马丽呢](http://www.daogukj.com/6313812)
+- [当蜘蛛侠的能力终于配得上他的责任【鬼畜星探】](http://www.daogukj.com/wczbkkvt/)
+- [羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？](http://www.movie.hkepx.cn/movie/7868565.htm)
+- [国足终于不是养老院了](http://www.play.hengshemaoyi.cn/xiju/1049247.htm)
+- [元旦消费市场热力全开](http://www.movie.hkepx.cn/xiju/9222700.htm)
+- [凡人修仙传动漫第207集观众满意吗？](http://www.movie.hkepx.cn/xiju/4060100.htm)
+- [“姑娘你爸出轨了 为了你我没离婚”](http://www.play.hengshemaoyi.cn/xiju/9225996.htm)
+- [蔡磊表示单基因渐冻症被攻克](http://www.daogukj.com/jjlkzcvz/)
+- [国补没了 手机为何反而降价](http://www.play.hengshemaoyi.cn/kongbu/7887783.htm)
+- [一夜之间伊朗发生了什么](http://www.play.hengshemaoyi.cn/xiju/9323332.htm)
+- [鉴于ChatGPT频繁重置，这是否意味着算力成本已大幅降低？](http://www.daogukj.com/drcaefzl/)
+- [91岁老人谈长寿：身体好是吃出来的](http://www.movie.hkepx.cn/movie/8281256.htm)
+- [《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】](http://www.daogukj.com/rrxeunix/)
+- [杨阳洋脖子上好多草莓印](http://www.play.hengshemaoyi.cn/xiju/6790584.htm)
+- [伊朗最高国家安全委员会副秘书身亡](http://www.daogukj.com/qekijaaa/)
+- [伊朗向以色列发射超30枚弹道导弹](http://www.play.hengshemaoyi.cn/xiju/1871248.htm)
+- [各地新年仪式感“溢出屏幕”](http://www.play.hengshemaoyi.cn/xiju/3176184.htm)
 - [我有一个超能力，可以身体互换90秒](http://www.play.hengshemaoyi.cn/xiju/2566087.htm)
-- [伊朗最高领袖位于马什哈德的地堡遭袭](http://www.movie.hkepx.cn/xiju/1488804.htm)
-- [为什么很多真品瓷器上印有“大明康熙年制“？](http://www.movie.hkepx.cn/movie/2815069.htm)
-- [苗苗把空地种成了可食花园](http://www.daogukj.com/4880877)
-- [如何评价张子枫、马嘉祺主演的科幻剧《我们生活在南京》？](http://www.daogukj.com/gyblgzpw/)
-- [美国对伊朗发动大规模空袭](http://www.daogukj.com/3742193)
-- [循环歌单|【寂寞烟火】|“【众志成城の小曲】”](http://www.movie.hkepx.cn/xiju/8415908.htm)
-- [华为智选车产品总监回应尚界将退出鸿蒙智行，称是造谣，这类传言为何会出现？](http://www.daogukj.com/yhmvbvtt/)
-- [沈腾贾玲一出现瞬间破防](http://www.movie.hkepx.cn/xiju/0383481.htm)
-- [《真正の信息位》](http://www.daogukj.com/4405323)
-- [特朗普证实袭击伊朗：规模实属罕见](http://www.play.hengshemaoyi.cn/kongbu/8684139.htm)
-- [邓超拄拐现身上海](http://www.daogukj.com/ydbbqbuc/)
-- [我有一个超能力，按住这本书，我的声音就会变成字](http://www.play.hengshemaoyi.cn/kongbu/1055666.htm)
-- [普通人生活存档指南](http://www.daogukj.com/5927597)
-- [本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？](http://www.daogukj.com/3691526)
-- [睡觉并非越早越好](http://www.movie.hkepx.cn/xiju/5241943.htm)
-- [国际油价暴涨](http://www.play.hengshemaoyi.cn/kongbu/2908196.htm)
-- [替奶蛙唐的人【鬼畜星探】](http://www.play.hengshemaoyi.cn/kongbu/6143559.htm)
-- [特朗普下令对伊朗发动大规模空袭](http://www.play.hengshemaoyi.cn/xiju/9656675.htm)
-- [我们看到的星星是几百万年前发出的光吗？](http://www.play.hengshemaoyi.cn/kongbu/3750114.htm)
-- [2027年这些民生福利沉甸甸](http://www.daogukj.com/9555051)
-- [一夜之间伊朗发生了什么](http://www.play.hengshemaoyi.cn/kongbu/3002013.htm)
+- [直击美以重启对伊朗大规模空袭](http://www.movie.hkepx.cn/xiju/1488804.htm)
+- [为什么我看鲁提辖拳打镇关西会觉得后者罪不至死？](http://www.movie.hkepx.cn/movie/2815069.htm)
+- [哈梅内伊](http://www.daogukj.com/4880877)
+- [消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？](http://www.daogukj.com/gyblgzpw/)
+- [韩国人在海底捞0元吃番茄锅](http://www.daogukj.com/3742193)
+- [特朗普视重启伊朗战事为“最后一击”](http://www.movie.hkepx.cn/xiju/8415908.htm)
+- [美军两艘航母对伊朗开展军事行动](http://www.daogukj.com/yhmvbvtt/)
+- [特朗普笑看马斯克被孩子拍打脑袋](http://www.movie.hkepx.cn/xiju/0383481.htm)
+- [黎巴嫩总理呼吁黎各方保持冷静](http://www.daogukj.com/4405323)
+- [以媒称评估认为伊朗最高领袖遇袭身亡](http://www.play.hengshemaoyi.cn/kongbu/8684139.htm)
+- [王钰栋与父亲抵达上海浦东机场](http://www.daogukj.com/ydbbqbuc/)
+- [《割猪草》作者带学生登上央视跨年晚会](http://www.play.hengshemaoyi.cn/kongbu/1055666.htm)
+- [微醺的姐 自信的超 憋笑的妹](http://www.daogukj.com/5927597)
+- [为什么今年很有年味呢，因为这些全都是我们00后的童年【AI全民制作人】](http://www.daogukj.com/3691526)
+- [比特币、多只个股暗盘直线跳水](http://www.movie.hkepx.cn/xiju/5241943.htm)
+- [电影无名之辈票房破亿](http://www.play.hengshemaoyi.cn/kongbu/2908196.htm)
+- [普通人生活存档指南](http://www.play.hengshemaoyi.cn/kongbu/6143559.htm)
+- [以色列一地导弹碎片像雨般往下掉](http://www.play.hengshemaoyi.cn/xiju/9656675.htm)
+- [黑龙江塔河卖豆腐车冻成冰车](http://www.play.hengshemaoyi.cn/kongbu/3750114.htm)
+- [电视剧亮剑中如果谢宝庆一伙弄死的不是魏和尚而是老师长会怎么样？](http://www.daogukj.com/9555051)
+- [美以为何选在此时发动斩首式空袭](http://www.play.hengshemaoyi.cn/kongbu/3002013.htm)
 
 </details>
 
 ## 原始来源
 
-- [听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？](https://www.zhihu.com/question/2122045653853409331)
+- [美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？](https://www.zhihu.com/question/2122273599398614875)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: d2e364d38e220400d976 -->
+<!-- content-fingerprint: 45b8c65b7e45097284d5 -->
